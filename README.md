@@ -6,31 +6,22 @@
 
 <sub>Tên trên Steam: <b>PUKEY GODDESS SHOT TRICK</b></sub>
 
-**Bản dịch cộng đồng có chọn cách xưng hô.**
-Bạn chọn Femme xưng gì và gọi bạn là gì, hoặc gọi thẳng tên bạn.
+Bản dịch tiếng Việt **miễn phí**, cho phép **tự chọn cách xưng hô**.
 
-[**🌐 Mở bản web**](https://drunkedgodess.lynxmyth.dev) &nbsp;·&nbsp; [**⬇️ Tải trình cài .exe**](../../releases/latest) &nbsp;·&nbsp; [Cài thủ công](#cai-thu-cong)
+[🌐 Bản web](https://drunkedgodess.lynxmyth.dev) &nbsp;·&nbsp; [⬇️ Trình cài .exe](../../releases/latest) &nbsp;·&nbsp; [Cài thủ công](#cai-thu-cong)
 
 </div>
 
 ---
 
-## ✨ Có gì đặc biệt
+## Giới thiệu
 
-- **Dịch kiểu localize, không dịch máy.** Femme nói chuyện tự nhiên, trêu chọc, tán tỉnh và lầy lội như bản gốc.
-- **5 cách Femme xưng hô:**
-  - **Tôi**: chuẩn như bản gốc
-  - **Tui**: như "Tôi" nhưng gần gũi hơn
-  - **Tui (lố)**: nghịch, lầy lội, localize nhiều hơn
-  - **Chị**: đàn chị lả lơi
-  - **Em**: ngọt ngào, nũng nịu
-- **8 cách Femme gọi bạn:**
-  - **Fem 1, Masc 1, Neu 1**: ba bộ đại từ khác nhau. Lời gọi thân mật "Darling" được dịch ra, ví dụ "người đẹp", "tình yêu".
-  - **Fem 2, Masc 2, Neu 2**: đại từ như bản 1 nhưng giữ nguyên chữ **"Darling"**.
-  - **Gọi tên 1** và **Gọi tên 2**: Femme gọi thẳng tên bạn. *"Lynx muốn chơi tiếp không?"*
-- **Xem câu mẫu trước khi cài.** Bấm thử từng tổ hợp, câu thoại trong bong bóng đổi theo ngay.
-- **Tối đa 8 tổ hợp cùng lúc** trong menu Ngôn ngữ của game. Muốn đổi cách xưng hô thì chọn mục khác ngay trong game, không cần cài lại.
-- **Không sửa file gốc của game.** Mod nằm riêng trong thư mục `~mods`, gỡ lúc nào cũng được.
+Bản Việt hoá miễn phí do người chơi làm. Bạn có thể chọn:
+
+- **Femme xưng:** Tôi, Tui, Tui (lố), Chị hoặc Em.
+- **Femme gọi bạn:** Fem, Masc, Neu, hoặc gọi bằng tên bạn. Bản 1 dịch chữ "Darling", bản 2 giữ nguyên.
+
+Có thể thêm vài cách xưng hô vào menu Ngôn ngữ trong game để đổi qua lại. Mod nằm riêng trong thư mục `~mods`, không sửa file gốc của game.
 
 ## 🖥️ Trình cài (.exe)
 
