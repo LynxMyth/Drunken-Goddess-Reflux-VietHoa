@@ -1,0 +1,95 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (15 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_GREED01_000]
+ja = "強欲の魂Ⅰ"
+en = "Greedy Soul Ⅰ"
+vi = "Linh Hồn Tham Lam Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_GREED01_010]
+ja = "余のちからを望むならば、\n『強欲の罪』を認め、告白するがよい。"
+en = "If you desire Our power,\nadmit the Sin of Greed and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy thừa nhận 『Tội Tham Lam』 và xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GREED01_020]
+ja = "罪を抱える者よ。その罪に免じて、余の魂を委ねよう。\n一息に飲み干すがよい。"
+en = "You who bear sin. In consideration of that sin, We shall entrust Our soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ mang tội. Nể tội ấy, ta sẽ ban linh hồn của ta cho ngươi.\nHãy uống cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GREED02_000]
+ja = "強欲の魂Ⅱ"
+en = "Greedy Soul Ⅱ"
+vi = "Linh Hồn Tham Lam Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_GREED02_010]
+ja = "余のちからを望むならば、\n『強欲の罪』を求め、告白するがよい。"
+en = "If you desire Our power,\ncovet the Sin of Greed and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy truy cầu 『Tội Tham Lam』 và xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GREED02_020]
+ja = "罪を重ねる者よ。その罪に免じて、余の魂を委ねよう。\n一息に飲み干すがよい。"
+en = "You who pile sin upon sin. In consideration of that sin, We shall entrust Our soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ chồng chất tội lỗi. Nể tội ấy, ta sẽ ban linh hồn của ta cho ngươi.\nHãy uống cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GREED03_000]
+ja = "強欲の魂Ⅲ"
+en = "Greedy Soul Ⅲ"
+vi = "Linh Hồn Tham Lam Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_GREED03_010]
+ja = "余のちからを望むならば、\n『強欲の罪』を貪り、告白するがよい。"
+en = "If you desire Our power,\ndevour the Sin of Greed and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy ngấu nghiến 『Tội Tham Lam』 và xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GREED03_020]
+ja = "罪を貪る者よ。その罪に免じて、余の魂を委ねよう。\n一息に飲み干すがよい。"
+en = "You who devour sin. In consideration of that sin, We shall entrust Our soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ ngấu nghiến tội lỗi. Nể tội ấy, ta sẽ ban linh hồn của ta cho ngươi.\nHãy uống cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GREED04_000]
+ja = "強欲の魂Ⅳ"
+en = "Greedy Soul Ⅳ"
+vi = "Linh Hồn Tham Lam Ⅳ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_GREED04_010]
+ja = "余のちからを望むならば、\nもはや贖えぬ『強欲の罪』を告白するがよい。"
+en = "If you desire Our power,\nconfess the Sin of Greed that can no longer be redeemed."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy xưng ra 『Tội Tham Lam』 đã không thể chuộc lại."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GREED04_020]
+ja = "罪を信仰する者よ。その罪に免じて、余の魂を委ねよう。\n一息に飲み干すがよい。"
+en = "You who make a faith of sin. In consideration of that sin, We shall entrust Our soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ tôn thờ tội lỗi. Nể tội ấy, ta sẽ ban linh hồn của ta cho ngươi.\nHãy uống cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_GREED05_000]
+ja = "強欲の魂Ⅴ"
+en = "Greedy Soul Ⅴ"
+vi = "Linh Hồn Tham Lam Ⅴ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_GREED05_010]
+ja = "余のちからを望むならば、\n魂に刻まれた『強欲の罪』を告白するがよい。"
+en = "If you desire Our power,\nconfess the Sin of Greed carved into your soul."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy xưng ra 『Tội Tham Lam』 khắc sâu trong linh hồn ngươi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_GREED05_020]
+ja = "罪の崇拝者よ。その罪に免じて、余の魂を委ねよう。\n一息に飲み干すがよい。"
+en = "You who worship sin. In consideration of that sin, We shall entrust Our soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ sùng bái tội lỗi. Nể tội ấy, ta sẽ ban linh hồn của ta cho ngươi.\nHãy uống cạn một hơi."
+nguoi_noi = "Linh hồn"

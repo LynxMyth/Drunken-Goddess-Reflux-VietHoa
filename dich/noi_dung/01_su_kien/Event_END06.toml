@@ -1,0 +1,18 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (2 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END06_000]
+ja = "え！　ダーリン！？"
+en = "Oh! Darling?!"
+vi = "Hả! {{Yeu}}!?"
+
+[EVE_END06_010]
+ja = "……死んでくれるのは嬉しいけど、\nひとりで逝っちゃうのは、ちょっとカッコ悪いよ……？"
+en = "I'm glad you died for me, but\ngoing off all by yourself is kinda lame, you know?"
+vi = "……{{Goi}} chịu chết vì tôi, tôi vui lắm đấy,\nnhưng đi một mình thì chẳng ngầu chút nào đâu nhé……?"
+"Tui (kiểu 2)" = "……Chết vì tui thì tui mừng,\nmà đi một mình thì hơi quê á nha……?"
+"Chị" = "……{{Goi}} chịu chết vì chị, chị vui lắm,\nnhưng đi một mình thì chẳng đẹp mặt chút nào đâu nhé……?"
+"Em" = "……{{Goi}} chết vì em thì em mừng lắm,\nnhưng đi một mình thì hơi kỳ à nha……?"

@@ -1,0 +1,46 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (8 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_D-LOW_PHASE000_000]
+ja = "んー？"
+en = "Hmm?"
+vi = "Ưm?"
+
+[BATTLE_D-LOW_PHASE000_010]
+ja = "うーん。"
+en = "Hmm."
+vi = "Ừm."
+
+[BATTLE_D-LOW_PHASE000_020]
+ja = "むぅ〜。"
+en = "Meh."
+vi = "Hừm~."
+
+[BATTLE_D-LOW_PHASE000_030]
+ja = "あ〜。"
+en = "Aww."
+vi = "Ôi~."
+
+[BATTLE_D-LOW_PHASE040_000]
+ja = "あ”ー？"
+en = "Huh?"
+vi = "Hả~?"
+
+[BATTLE_D-LOW_PHASE040_010]
+ja = "むー？"
+en = "Mm?"
+vi = "Hử?"
+
+[BATTLE_D-LOW_PHASE040_020]
+ja = "みずか〜？"
+en = "Just water?"
+vi = "Nước lọc hả~?"
+
+[BATTLE_D-LOW_PHASE040_030]
+ja = "微妙〜。"
+en = "So lame."
+vi = "Chán~."
+"Tui (kiểu 2)" = "Nhạt thếch~."

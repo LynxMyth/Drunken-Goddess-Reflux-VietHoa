@@ -1,0 +1,437 @@
+# Ngữ cảnh: Mô tả các Trick (chiêu) trong ván đấu.
+# Người nói chủ yếu: giao diện
+# Nguồn trong game: DA_LocalizeTextData_Trick (72 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SYS_00TRK_PV_00]
+ja = "アイスピックで酔い覚まし"
+en = "Sober up with an ice pick"
+vi = "Tỉnh Rượu Bằng Dùi Đá"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_PV_01]
+ja = "酔い度が3下がる"
+en = "Reduces intoxication by 3"
+vi = "Giảm 3 Độ Say"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_00_01]
+ja = "Lv. 1"
+en = "Lv. 1"
+vi = "Lv. 1"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_00_02]
+ja = "Lv. 2"
+en = "Lv. 2"
+vi = "Lv. 2"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_00_03]
+ja = "Lv. 3"
+en = "Lv. 3"
+vi = "Lv. 3"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_00_04]
+ja = "Lv. MAX"
+en = "Lv. MAX"
+vi = "Lv. MAX"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_01_00]
+ja = "チェック"
+en = "Check"
+vi = "Soi Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_01_01]
+ja = "火をつけて、グラスひとつの中身を確認する"
+en = "Light a fire to check the contents of a glass."
+vi = "Châm lửa, soi bên trong một ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_01_02]
+ja = "火をつけて、グラスひとつの中身を確認する\n30%の確率でランダムにもうひとつ確認する"
+en = "Light a fire to check the contents of a glass.\n30% chance to check another random glass."
+vi = "Châm lửa, soi bên trong một ly\n30% xác suất soi thêm một ly ngẫu nhiên khác"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_01_03]
+ja = "火をつけて、グラスひとつの中身を確認する\n60%の確率でランダムにもうひとつ確認する"
+en = "Light a fire to check the contents of a glass.\n60% chance to check another random glass."
+vi = "Châm lửa, soi bên trong một ly\n60% xác suất soi thêm một ly ngẫu nhiên khác"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_01_04]
+ja = "火をつけて、グラスひとつの中身を確認する\n90%の確率でランダムにもうひとつ確認する"
+en = "Light a fire to check the contents of a glass.\n90% chance to check another random glass."
+vi = "Châm lửa, soi bên trong một ly\n90% xác suất soi thêm một ly ngẫu nhiên khác"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_02_00]
+ja = "トゥーハンド"
+en = "Double-Fist"
+vi = "Hai Tay Hai Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_02_01]
+ja = "グラスをふたつ選んで飲む\n※使うと即座にグラス選択フェーズへ"
+en = "Choose two glasses to drink.\nUsing this card will immediately start the glass selection phase."
+vi = "Chọn hai ly để uống\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_02_02]
+ja = "グラスをふたつ選んで飲む。10%の確率で酔い度上昇値が半減する\n※使うと即座にグラス選択フェーズへ"
+en = "Choose two glasses to drink. 10% chance to halve your intoxication gain from them.\nUsing this card will immediately start the glass selection phase."
+vi = "Chọn hai ly để uống. 10% xác suất mức tăng Độ Say giảm một nửa\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_02_03]
+ja = "グラスをふたつ選んで飲む。25%の確率で酔い度上昇値が半減する\n※使うと即座にグラス選択フェーズへ"
+en = "Choose two glasses to drink. 25% chance to halve your intoxication gain from them.\nUsing this card will immediately start the glass selection phase."
+vi = "Chọn hai ly để uống. 25% xác suất mức tăng Độ Say giảm một nửa\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_02_04]
+ja = "グラスをふたつ選んで飲む。50%の確率で酔い度上昇値が半減する\n※使うと即座にグラス選択フェーズへ"
+en = "Choose two glasses to drink. 50% chance to halve your intoxication gain from them.\nUsing this card will immediately start the glass selection phase."
+vi = "Chọn hai ly để uống. 50% xác suất mức tăng Độ Say giảm một nửa\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_03_00]
+ja = "クールダウン"
+en = "Cool Off"
+vi = "Hạ Nhiệt"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_03_01]
+ja = "アイスピックでクールダウン\n自分の酔い度を -8し、酔い度上限を恒常的に -3 する"
+en = "Use an ice pick to cool off.\nReduce your intoxication by 8. Reduce your max intoxication by 3"
+vi = "Dùng dùi đá để hạ nhiệt\nGiảm Độ Say của bản thân 8, giảm vĩnh viễn Độ Say Tối Đa 3"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_03_02]
+ja = "アイスピックでクールダウン\n自分の酔い度を -8し、酔い度上限を恒常的に -2 する"
+en = "Use an ice pick to cool off.\nReduce your intoxication by 8. Reduce your max intoxication by 2."
+vi = "Dùng dùi đá để hạ nhiệt\nGiảm Độ Say của bản thân 8, giảm vĩnh viễn Độ Say Tối Đa 2"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_03_03]
+ja = "アイスピックでクールダウン\n自分の酔い度を -8し、酔い度上限を恒常的に -1 する"
+en = "Use an ice pick to cool off.\nReduce your intoxication by 8. Reduce your max intoxication by 1."
+vi = "Dùng dùi đá để hạ nhiệt\nGiảm Độ Say của bản thân 8, giảm vĩnh viễn Độ Say Tối Đa 1"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_03_04]
+ja = "アイスピックでクールダウン\n自分の酔い度を -10し、酔い度上限を恒常的に -1 する"
+en = "Use an ice pick to cool off.\nReduce your intoxication by 10. Reduce your max intoxication by 1."
+vi = "Dùng dùi đá để hạ nhiệt\nGiảm Độ Say của bản thân 10, giảm vĩnh viễn Độ Say Tối Đa 1"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_04_00]
+ja = "悪魔の祝福"
+en = "Demon's Blessing"
+vi = "Ác Quỷ Ban Phước"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_04_01]
+ja = "悪魔にお祈り\n選んだグラスひとつの度数が2倍になる"
+en = "Pray to the demon.\nDoubles the ABV of one glass of your choice."
+vi = "Cầu nguyện với ác quỷ\nĐộ Cồn của một ly bạn chọn tăng gấp đôi"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_04_02]
+ja = "悪魔にお祈り\n選んだグラスひとつの度数が3倍になる"
+en = "Pray to the demon.\nTriples the ABV of one glass of your choice."
+vi = "Cầu nguyện với ác quỷ\nĐộ Cồn của một ly bạn chọn tăng gấp ba"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_04_03]
+ja = "悪魔にお祈り\n選んだグラスひとつの度数が4倍になる"
+en = "Pray to the demon.\nQuadruples the ABV of one glass of your choice."
+vi = "Cầu nguyện với ác quỷ\nĐộ Cồn của một ly bạn chọn tăng gấp bốn"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_04_04]
+ja = "悪魔にお祈り\n選んだグラスひとつの度数が5倍になる"
+en = "Pray to the demon.\nQuintuples the ABV of one glass of your choice."
+vi = "Cầu nguyện với ác quỷ\nĐộ Cồn của một ly bạn chọn tăng gấp năm"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_05_00]
+ja = "錯乱の鐘"
+en = "Bell of Confusion"
+vi = "Chuông Loạn Trí"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_05_01]
+ja = "錯乱したファムが2杯飲む。50%の確率で失敗する\n※即座にグラス選択へ移行"
+en = "Femme gets confused and drinks 2 glasses. 50% chance to fail.\nUsing this card will immediately start the glass selection phase."
+vi = "Femme loạn trí uống 2 ly. 50% xác suất thất bại\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_05_02]
+ja = "錯乱したファムが2杯飲む。30%の確率で失敗する\n※即座にグラス選択へ移行"
+en = "Femme gets confused and drinks 2 glasses. 30% chance to fail.\nUsing this card will immediately start the glass selection phase."
+vi = "Femme loạn trí uống 2 ly. 30% xác suất thất bại\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_05_03]
+ja = "錯乱したファムが2杯飲む。10%の確率で失敗する\n※即座にグラス選択へ移行"
+en = "Femme gets confused and drinks 2 glasses. 10% chance to fail.\nUsing this card will immediately start the glass selection phase."
+vi = "Femme loạn trí uống 2 ly. 10% xác suất thất bại\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_05_04]
+ja = "錯乱したファムが2杯飲む。必ず成功する\n※即座にグラス選択へ移行"
+en = "Femme gets confused and drinks 2 glasses. Always succeeds.\nUsing this card will immediately start the glass selection phase."
+vi = "Femme loạn trí uống 2 ly. Luôn thành công\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_06_00]
+ja = "ブレイクスルー"
+en = "Breakthrough"
+vi = "Đập Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_06_01]
+ja = "叩き割ってグラス選択をスキップする\n※即座にグラス選択へ移行"
+en = "Smash a glass of your choice. You no longer get to pick your glass.\nUsing this card will immediately start the glass selection phase."
+vi = "Đập vỡ ly để bỏ qua bước chọn ly\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_06_02]
+ja = "叩き割ってグラス選択をスキップする。ドロー時に50%の確率でチェックを1枚獲得する\n※即座にグラス選択へ移行"
+en = "Smash a glass of your choice. You no longer get to pick your glass. 50% chance to gain a Check during the draw phase.\nUsing this card will immediately start the glass selection phase."
+vi = "Đập vỡ ly để bỏ qua bước chọn ly. Khi rút bài, 50% xác suất nhận 1 thẻ Soi Ly\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_06_03]
+ja = "叩き割ってグラス選択をスキップする。ドロー時にチェックを1枚獲得する\n※即座にグラス選択へ移行"
+en = "Smash a glass of your choice. You no longer get to pick your glass. Gain a Check during the draw phase.\nUsing this card will immediately start the glass selection phase."
+vi = "Đập vỡ ly để bỏ qua bước chọn ly. Khi rút bài, nhận 1 thẻ Soi Ly\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_06_04]
+ja = "叩き割ってグラス選択をスキップする。ドロー時にチェックを2枚獲得する\n※使うと即座にグラス選択フェーズへ"
+en = "Smash a glass of your choice. You no longer get to pick your glass. Gain 2 Checks during the draw phase.\nUsing this card will immediately start the glass selection phase."
+vi = "Đập vỡ ly để bỏ qua bước chọn ly. Khi rút bài, nhận 2 thẻ Soi Ly\n※Dùng xong chuyển ngay sang bước chọn ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_07_00]
+ja = "ドーピング"
+en = "Doping"
+vi = "Doping"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_07_01]
+ja = "飲んだグラスの数だけ悪魔の肝臓 Lv. 1をドローできる\n※悪魔の肝臓は酔い度上昇値を -1する"
+en = "Draw a \"Demon's Liver Lv. 1\" for each glass you've drunk.\nEach \"Demon's Liver Lv. 1\" reduces intoxication gain by 1."
+vi = "Rút 1 thẻ Gan Ác Quỷ Lv. 1 cho mỗi ly đã uống\n※Gan Ác Quỷ Lv. 1 giảm mức tăng Độ Say 1"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_07_02]
+ja = "飲んだグラスの数だけ悪魔の肝臓 Lv. 2をドローできる\n※悪魔の肝臓 Lv. 2は酔い度上昇値を -2する"
+en = "Draw a \"Demon's Liver Lv. 2\" for each glass you've drunk.\nEach \"Demon's Liver Lv. 2\" reduces intoxication gain by 2."
+vi = "Rút 1 thẻ Gan Ác Quỷ Lv. 2 cho mỗi ly đã uống\n※Gan Ác Quỷ Lv. 2 giảm mức tăng Độ Say 2"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_07_03]
+ja = "飲んだグラスの数だけ悪魔の肝臓 Lv. 3をドローできる\n※悪魔の肝臓 Lv. 3は酔い度上昇値を -3する"
+en = "Draw a \"Demon's Liver Lv. 3\" for each glass you've drunk.\nEach \"Demon's Liver Lv. 3\" reduces intoxication gain by 3."
+vi = "Rút 1 thẻ Gan Ác Quỷ Lv. 3 cho mỗi ly đã uống\n※Gan Ác Quỷ Lv. 3 giảm mức tăng Độ Say 3"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_07_04]
+ja = "飲んだグラスの数だけ悪魔の肝臓 Lv. MAXをドローできる\n※悪魔の肝臓 Lv. MAXは酔い度上昇値を -4する"
+en = "Draw a \"Demon's Liver Lv. MAX\" for each glass you've drunk.\nEach \"Demon's Liver Lv. MAX\" reduces intoxication gain by 4."
+vi = "Rút 1 thẻ Gan Ác Quỷ Lv. MAX cho mỗi ly đã uống\n※Gan Ác Quỷ Lv. MAX giảm mức tăng Độ Say 4"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_08_00]
+ja = "天国地獄"
+en = "Heaven or Hell"
+vi = "Thiên Đường Địa Ngục"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_08_01]
+ja = "コイントスの表裏でグラスひとつをお水かヘルスピリタスに変化させる"
+en = "Flip a coin to turn one glass into either Water or Hellspirytus."
+vi = "Tung đồng xu, tuỳ mặt sấp hay ngửa mà biến một ly thành Nước Lọc hoặc Hellspirytus"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_08_02]
+ja = "コイントスの表裏でグラスひとつをお水かヘルスピリタスに変化させる\n※コインの回転速度が50%になる"
+en = "Flip a coin to turn one glass into either Water or Hellspirytus.\nThe coin spins at 50% speed."
+vi = "Tung đồng xu, tuỳ mặt sấp hay ngửa mà biến một ly thành Nước Lọc hoặc Hellspirytus\n※Đồng xu xoay với tốc độ 50%"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_08_03]
+ja = "コイントスの表裏でグラスひとつをお水かヘルスピリタスに変化させる\n※コインの回転速度が25%になる"
+en = "Flip a coin to turn one glass into either Water or Hellspirytus.\nThe coin spins at 25% speed."
+vi = "Tung đồng xu, tuỳ mặt sấp hay ngửa mà biến một ly thành Nước Lọc hoặc Hellspirytus\n※Đồng xu xoay với tốc độ 25%"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_08_04]
+ja = "コイントスの表裏でグラスひとつをお水かヘルスピリタスに変化させる\n※コインの回転速度が10%になる"
+en = "Flip a coin to turn one glass into either Water or Hellspirytus.\nThe coin spins at 10% speed."
+vi = "Tung đồng xu, tuỳ mặt sấp hay ngửa mà biến một ly thành Nước Lọc hoặc Hellspirytus\n※Đồng xu xoay với tốc độ 10%"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_09_00]
+ja = "ピューキーキス"
+en = "Pukey Kiss"
+vi = "Pukey Kiss"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_09_01]
+ja = "このターンの酔い度上昇をすべてファム・スールに転嫁\n※即座にグラス選択へ移行。次のドロー後、手札は0枚になる"
+en = "Shifts this turn's intoxication gain onto Femme Soule and moves straight to glass selection; after the next draw, your hand will be empty."
+vi = "Chuyển toàn bộ phần Độ Say tăng trong lượt này sang Femme Soule. ※Chuyển ngay sang bước chọn ly. Sau lần rút bài tiếp theo, bài trên tay còn 0 thẻ"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_09_02]
+ja = "このターンの酔い度上昇をすべてファム・スールに転嫁\n※即座にグラス選択へ移行。次のドロー後、手札はチェック1枚のみになる"
+en = "Shifts this turn's intoxication gain onto Femme Soule and moves straight to glass selection; after the next draw, your hand will hold only 1 Check."
+vi = "Chuyển toàn bộ phần Độ Say tăng trong lượt này sang Femme Soule. ※Chuyển ngay sang bước chọn ly. Sau lần rút bài tiếp theo, bài trên tay chỉ còn 1 thẻ Soi Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_09_03]
+ja = "このターンの酔い度上昇をすべてファム・スールに転嫁\n※即座にグラス選択へ移行。次のドロー後、手札はチェック2枚のみになる"
+en = "Shifts this turn's intoxication gain onto Femme Soule and moves straight to glass selection; after the next draw, your hand will hold only 2 Checks."
+vi = "Chuyển toàn bộ phần Độ Say tăng trong lượt này sang Femme Soule. ※Chuyển ngay sang bước chọn ly. Sau lần rút bài tiếp theo, bài trên tay chỉ còn 2 thẻ Soi Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_09_04]
+ja = "このターンの酔い度上昇をすべてファム・スールに転嫁\n※即座にグラス選択へ移行。次のドロー後、手札はチェック3枚のみになる"
+en = "Shifts this turn's intoxication gain onto Femme Soule and moves straight to glass selection; after the next draw, your hand will hold only 3 Checks."
+vi = "Chuyển toàn bộ phần Độ Say tăng trong lượt này sang Femme Soule. ※Chuyển ngay sang bước chọn ly. Sau lần rút bài tiếp theo, bài trên tay chỉ còn 3 thẻ Soi Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_10_00]
+ja = "リセットショット"
+en = "Resetting Shot"
+vi = "Ly Làm Lại"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_10_01]
+ja = "手札の酩酊トリックカードが出現可能なランダムなものに変化する"
+en = "Drunken Deception cards in your hand will turn into random ones from the current card pool."
+vi = "Các thẻ Mánh Say trên tay biến thành thẻ ngẫu nhiên có thể xuất hiện"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_10_02]
+ja = "手札の酩酊トリックカードが出現可能なランダムなものに変化する\n25%の確率でチェックを1枚獲得する"
+en = "Drunken Deception cards in your hand will turn into random ones from the current card pool.\n25% chance to also gain a Check."
+vi = "Các thẻ Mánh Say trên tay biến thành thẻ ngẫu nhiên có thể xuất hiện\n25% xác suất nhận 1 thẻ Soi Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_10_03]
+ja = "手札の酩酊トリックカードが出現可能なランダムなものに変化する\n50%の確率でチェックを1枚獲得する"
+en = "Drunken Deception cards in your hand will turn into random ones from the current card pool.\n50% chance to also gain a Check."
+vi = "Các thẻ Mánh Say trên tay biến thành thẻ ngẫu nhiên có thể xuất hiện\n50% xác suất nhận 1 thẻ Soi Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_10_04]
+ja = "手札の酩酊トリックカードが出現可能なランダムなものに変化する\nチェックを必ず1枚獲得する"
+en = "Drunken Deception cards in your hand will turn into random ones from the current card pool.\nAlso gain a Check."
+vi = "Các thẻ Mánh Say trên tay biến thành thẻ ngẫu nhiên có thể xuất hiện\nChắc chắn nhận 1 thẻ Soi Ly"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_101_00_01]
+ja = "悪魔の肝臓 Lv. 1"
+en = "Demon's Liver Lv. 1"
+vi = "Gan Ác Quỷ Lv. 1"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_101_00_02]
+ja = "悪魔の肝臓 Lv. 2"
+en = "Demon's Liver Lv. 2"
+vi = "Gan Ác Quỷ Lv. 2"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_101_00_03]
+ja = "悪魔の肝臓 Lv. 3"
+en = "Demon's Liver Lv. 3"
+vi = "Gan Ác Quỷ Lv. 3"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_101_00_04]
+ja = "悪魔の肝臓 Lv. MAX"
+en = "Demon's Liver Lv. MAX"
+vi = "Gan Ác Quỷ Lv. MAX"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_101_01]
+ja = "グラスを飲んだときの酔い度上昇値を -1する\n※2ターンで消滅する"
+en = "When you drink a glass, your intoxication gain is reduced by 1.\nThis card disappears after two turns."
+vi = "Mỗi khi uống một ly, giảm mức tăng Độ Say 1\n※Biến mất sau 2 lượt"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_101_02]
+ja = "グラスを飲んだときの酔い度上昇値を -2する\n※2ターンで消滅する"
+en = "When you drink a glass, your intoxication gain is reduced by 2.\nThis card disappears after two turns."
+vi = "Mỗi khi uống một ly, giảm mức tăng Độ Say 2\n※Biến mất sau 2 lượt"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_101_03]
+ja = "グラスを飲んだときの酔い度上昇値を -3する\n※2ターンで消滅する"
+en = "When you drink a glass, your intoxication gain is reduced by 3.\nThis card disappears after two turns."
+vi = "Mỗi khi uống một ly, giảm mức tăng Độ Say 3\n※Biến mất sau 2 lượt"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_101_04]
+ja = "グラスを飲んだときの酔い度上昇値を -4する\n※2ターンで消滅する"
+en = "When you drink a glass, your intoxication gain is reduced by 4.\nThis card disappears after two turns."
+vi = "Mỗi khi uống một ly, giảm mức tăng Độ Say 4\n※Biến mất sau 2 lượt"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_201_00_01]
+ja = "悪酔い Lv. 1"
+en = "Bad Buzz Lv. 1"
+vi = "Say Khướt Lv. 1"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_201_00_02]
+ja = "悪酔い Lv. 2"
+en = "Bad Buzz Lv. 2"
+vi = "Say Khướt Lv. 2"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_201_00_03]
+ja = "悪酔い Lv. 3"
+en = "Bad Buzz Lv. 3"
+vi = "Say Khướt Lv. 3"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_201_00_04]
+ja = "悪酔い Lv. MAX"
+en = "Bad Buzz Lv. MAX"
+vi = "Say Khướt Lv. MAX"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_201_01]
+ja = "グラスを飲んだときの酔い度上昇値を +1する\n※2ターンで消滅する"
+en = "When you drink a glass, your intoxication gain is increased by 1.\nThis card disappears after two turns."
+vi = "Mỗi khi uống một ly, tăng mức tăng Độ Say thêm 1\n※Biến mất sau 2 lượt"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_201_02]
+ja = "グラスを飲んだときの酔い度上昇値を +2する\n※2ターンで消滅する"
+en = "When you drink a glass, your intoxication gain is increased by 2.\nThis card disappears after two turns."
+vi = "Mỗi khi uống một ly, tăng mức tăng Độ Say thêm 2\n※Biến mất sau 2 lượt"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_201_03]
+ja = "グラスを飲んだときの酔い度上昇値を +3する\n※2ターンで消滅する"
+en = "When you drink a glass, your intoxication gain is increased by 3.\nThis card disappears after two turns."
+vi = "Mỗi khi uống một ly, tăng mức tăng Độ Say thêm 3\n※Biến mất sau 2 lượt"
+nguoi_noi = "Hệ thống"
+
+[SYS_00TRK_201_04]
+ja = "グラスを飲んだときの酔い度上昇値を +4する\n※2ターンで消滅する"
+en = "When you drink a glass, your intoxication gain is increased by 4.\nThis card disappears after two turns."
+vi = "Mỗi khi uống một ly, tăng mức tăng Độ Say thêm 4\n※Biến mất sau 2 lượt"
+nguoi_noi = "Hệ thống"

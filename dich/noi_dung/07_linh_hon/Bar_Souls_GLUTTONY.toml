@@ -1,0 +1,95 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (15 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_GLUTTONY01_000]
+ja = "暴食の魂Ⅰ"
+en = "Gluttonous Soul Ⅰ"
+vi = "Linh Hồn Phàm Ăn Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_GLUTTONY01_010]
+ja = "オイラのちからを望むならば、\n『暴食の罪』を認め、告白しな。"
+en = "Want my power, pal?\nThen own up to the Sin of Gluttony and confess."
+vi = "Muốn sức mạnh của ta hả?\nVậy thì nhận 『Tội Phàm Ăn』 rồi xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GLUTTONY01_020]
+ja = "罪を抱える者よ。その罪に免じて、オイラの魂を委ねてやるよ。\n一息に飲み干しちまいな。"
+en = "You who bear sin. For that sin, I'll hand my soul over to you.\nChug it down in one go."
+vi = "Hỡi kẻ mang tội. Nể tội ấy, ta sẽ giao linh hồn của ta cho ngươi.\nNốc cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GLUTTONY02_000]
+ja = "暴食の魂Ⅱ"
+en = "Gluttonous Soul Ⅱ"
+vi = "Linh Hồn Phàm Ăn Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_GLUTTONY02_010]
+ja = "オイラのちからを望むならば、\n『暴食の罪』を味わい、告白しな。"
+en = "Want my power, pal?\nThen savor the Sin of Gluttony and confess."
+vi = "Muốn sức mạnh của ta hả?\nVậy thì nếm 『Tội Phàm Ăn』 rồi xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GLUTTONY02_020]
+ja = "罪を重ねる者よ。その罪に免じて、オイラの魂を委ねてやるよ。\n一息に飲み干しちまいな。"
+en = "You who pile sin upon sin. For that sin, I'll hand my soul over to you.\nChug it down in one go."
+vi = "Hỡi kẻ chồng chất tội lỗi. Nể tội ấy, ta sẽ giao linh hồn của ta cho ngươi.\nNốc cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GLUTTONY03_000]
+ja = "暴食の魂Ⅲ"
+en = "Gluttonous Soul Ⅲ"
+vi = "Linh Hồn Phàm Ăn Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_GLUTTONY03_010]
+ja = "オイラのちからを望むならば、\n『暴食の罪』を喰らい、告白しな。"
+en = "Want my power, pal?\nThen gorge on the Sin of Gluttony and confess."
+vi = "Muốn sức mạnh của ta hả?\nVậy thì ngốn sạch 『Tội Phàm Ăn』 rồi xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GLUTTONY03_020]
+ja = "罪を喰らう者よ。その罪に免じて、オイラの魂を委ねてやるよ。\n一息に飲み干しちまいな。"
+en = "You who gorge on sin. For that sin, I'll hand my soul over to you.\nChug it down in one go."
+vi = "Hỡi kẻ ngốn tội lỗi. Nể tội ấy, ta sẽ giao linh hồn của ta cho ngươi.\nNốc cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GLUTTONY04_000]
+ja = "暴食の魂Ⅳ"
+en = "Gluttonous Soul Ⅳ"
+vi = "Linh Hồn Phàm Ăn Ⅳ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_GLUTTONY04_010]
+ja = "オイラのちからを望むならば、\nもはや贖えぬ『暴食の罪』を告白しな。"
+en = "Want my power, pal?\nThen confess the Sin of Gluttony that can no longer be redeemed."
+vi = "Muốn sức mạnh của ta hả?\nVậy thì xưng ra 『Tội Phàm Ăn』 đã không thể chuộc lại."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_GLUTTONY04_020]
+ja = "罪を信仰する者よ。その罪に免じて、オイラの魂を委ねてやるよ。\n一息に飲み干しちまいな。"
+en = "You who make a faith of sin. For that sin, I'll hand my soul over to you.\nChug it down in one go."
+vi = "Hỡi kẻ tôn thờ tội lỗi. Nể tội ấy, ta sẽ giao linh hồn của ta cho ngươi.\nNốc cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_GLUTTONY05_000]
+ja = "暴食の魂Ⅴ"
+en = "Gluttonous Soul Ⅴ"
+vi = "Linh Hồn Phàm Ăn Ⅴ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_GLUTTONY05_010]
+ja = "オイラのちからを望むならば、\n魂に刻まれた『暴食の罪』を告白しな。"
+en = "Want my power, pal?\nThen confess the Sin of Gluttony carved into your soul."
+vi = "Muốn sức mạnh của ta hả?\nVậy thì xưng ra 『Tội Phàm Ăn』 khắc sâu trong linh hồn ngươi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_GLUTTONY05_020]
+ja = "罪の崇拝者よ。その罪に免じて、オイラの魂を委ねてやるよ。\n一息に飲み干しちまいな。"
+en = "You who worship sin. For that sin, I'll hand my soul over to you.\nChug it down in one go."
+vi = "Hỡi kẻ sùng bái tội lỗi. Nể tội ấy, ta sẽ giao linh hồn của ta cho ngươi.\nNốc cạn một hơi đi."
+nguoi_noi = "Linh hồn"

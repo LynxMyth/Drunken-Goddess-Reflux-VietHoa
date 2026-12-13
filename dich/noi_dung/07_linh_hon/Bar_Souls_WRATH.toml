@@ -1,0 +1,95 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (15 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_WRATH01_000]
+ja = "憤怒の魂Ⅰ"
+en = "Wrathful Soul Ⅰ"
+vi = "Linh Hồn Phẫn Nộ Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_WRATH01_010]
+ja = "オレのちからを望むならば、\n『憤怒の罪』を認め、告白しろ。"
+en = "You want my power?\nThen admit the Sin of Wrath and confess."
+vi = "Muốn sức mạnh của ta thì\nnhận 『Tội Phẫn Nộ』 rồi xưng tội ra."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_WRATH01_020]
+ja = "罪を抱える者よ。その罪に免じて、オレの魂を委ねてやろう。\n一息に飲み干せ。"
+en = "You who bear sin. For that sin, I'll hand my soul over to you.\nDrink it down in one go."
+vi = "Hỡi kẻ mang tội. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nNốc cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_WRATH02_000]
+ja = "憤怒の魂Ⅱ"
+en = "Wrathful Soul Ⅱ"
+vi = "Linh Hồn Phẫn Nộ Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_WRATH02_010]
+ja = "オレのちからを望むならば、\n『憤怒の罪』を讃え、告白しろ。"
+en = "You want my power?\nThen glorify the Sin of Wrath and confess."
+vi = "Muốn sức mạnh của ta thì\ntôn vinh 『Tội Phẫn Nộ』 rồi xưng tội ra."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_WRATH02_020]
+ja = "罪を重ねる者よ。その罪に免じて、オレの魂を委ねてやろう。\n一息に飲み干せ。"
+en = "You who pile sin upon sin. For that sin, I'll hand my soul over to you.\nDrink it down in one go."
+vi = "Hỡi kẻ chồng chất tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nNốc cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_WRATH03_000]
+ja = "憤怒の魂Ⅲ"
+en = "Wrathful Soul Ⅲ"
+vi = "Linh Hồn Phẫn Nộ Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_WRATH03_010]
+ja = "オレのちからを望むならば、\n『憤怒の罪』に燃え、告白しろ。"
+en = "You want my power?\nThen burn with the Sin of Wrath and confess."
+vi = "Muốn sức mạnh của ta thì\nbùng cháy cùng 『Tội Phẫn Nộ』 rồi xưng tội ra."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_WRATH03_020]
+ja = "罪に燃える者よ。その罪に免じて、オレの魂を委ねてやろう。\n一息に飲み干せ。"
+en = "You who burn with sin. For that sin, I'll hand my soul over to you.\nDrink it down in one go."
+vi = "Hỡi kẻ bùng cháy trong tội. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nNốc cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_WRATH04_000]
+ja = "憤怒の魂Ⅳ"
+en = "Wrathful Soul Ⅳ"
+vi = "Linh Hồn Phẫn Nộ Ⅳ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_WRATH04_010]
+ja = "オレのちからを望むならば、\nもはや贖えぬ『憤怒の罪』を告白しろ。"
+en = "You want my power?\nThen confess the Sin of Wrath that can no longer be redeemed."
+vi = "Muốn sức mạnh của ta thì\nxưng ra 『Tội Phẫn Nộ』 đã không thể chuộc lại."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_WRATH04_020]
+ja = "罪を信仰する者よ。その罪に免じて、オレの魂を委ねてやろう。\n一息に飲み干せ。"
+en = "You who make a faith of sin. For that sin, I'll hand my soul over to you.\nDrink it down in one go."
+vi = "Hỡi kẻ tôn thờ tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nNốc cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_WRATH05_000]
+ja = "憤怒の魂Ⅴ"
+en = "Wrathful Soul Ⅴ"
+vi = "Linh Hồn Phẫn Nộ Ⅴ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_WRATH05_010]
+ja = "オレのちからを望むならば、\n魂に刻まれた『憤怒の罪』を告白しろ。"
+en = "You want my power?\nThen confess the Sin of Wrath carved into your soul."
+vi = "Muốn sức mạnh của ta thì\nxưng ra 『Tội Phẫn Nộ』 khắc sâu trong linh hồn ngươi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_WRATH05_020]
+ja = "罪の崇拝者よ。その罪に免じて、オレの魂を委ねてやろう。\n一息に飲み干せ。"
+en = "You who worship sin. For that sin, I'll hand my soul over to you.\nDrink it down in one go."
+vi = "Hỡi kẻ sùng bái tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nNốc cạn một hơi."
+nguoi_noi = "Linh hồn"

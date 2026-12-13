@@ -1,0 +1,198 @@
+# Ngữ cảnh: Các mẩu trò chuyện của Femme ở quầy bar (mỗi mẩu 2 câu _000 và _010), chia theo giai đoạn PHASE.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_BarTalk (26 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BAR_TALK_PHASE030_000_000]
+ja = "ダーリン。あなた、もしかして自分が天国に行けるとでも思ってるの？"
+en = "You don't really think you're going to Heaven, do you, Darling?"
+vi = "{{Yeu}} nè, chẳng lẽ {{goi}} tưởng mình được lên Thiên Đường hả trời?"
+"Chị" = "{{Yeu}} nè, chẳng lẽ {{goi}} tưởng mình lên Thiên Đường được hả?"
+"Em" = "{{Yeu}} ơi, chẳng lẽ {{goi}} nghĩ mình được lên Thiên Đường hả?"
+
+[BAR_TALK_PHASE030_000_010]
+ja = "違うよね？\nうん。だから、地獄で、幸せにしてあげるから。"
+en = "Of course not, right?\nGood. So I'll make you happy here in Hell."
+vi = "Đâu có phải vậy, đúng không?\nỪm, thế nên tôi sẽ làm {{goi}} hạnh phúc ngay dưới Địa Ngục này."
+"Tui (kiểu 2)" = "Đâu có phải vậy, đúng hông?\nỪm. Nên tui sẽ cho {{goi}} sướng dưới Địa Ngục này luôn."
+"Chị" = "Đâu có phải thế, đúng không?\nỪ. Nên chị sẽ làm {{goi}} hạnh phúc ngay dưới Địa Ngục này."
+"Em" = "Hông phải vậy, đúng hông?\nỪm. Nên em sẽ làm {{goi}} hạnh phúc ở Địa Ngục này nha."
+
+[BAR_TALK_PHASE030_010_000]
+ja = "あなたが、あなただけが、わたしのダーリン。"
+en = "You, and only you, are my Darling."
+vi = "{{Goi}} đó, chỉ mình {{goi}} thôi, là {{yeu_tan}} của tôi."
+"Tui (kiểu 2)" = "{{Goi}}, chỉ mình {{goi}} thôi, là {{yeu}} của tui."
+"Chị" = "{{Goi}}, chỉ mình {{goi}} thôi, là {{yeu}} của chị."
+"Em" = "{{Goi}}, chỉ mình {{goi}} thôi, là {{yeu}} của em."
+
+[BAR_TALK_PHASE030_010_010]
+ja = "それは、あなたの魂が証明してくれてるの。\nわたしは悪魔だから。あなたの魂の美しさがわかるの。"
+en = "Your soul proves it.\nI'm a demon. I know how beautiful your soul is."
+vi = "Linh hồn của {{goi}} làm chứng luôn đó.\nTôi là ác quỷ mà, nhìn một phát là biết linh hồn {{goi}} đẹp cỡ nào."
+"Tui (kiểu 2)" = "Linh hồn của {{goi}} làm chứng luôn đó.\nTui là ác quỷ mà, nhìn một phát là biết linh hồn {{goi}} đẹp cỡ nào."
+"Chị" = "Linh hồn của {{goi}} làm chứng luôn đó.\nChị là ác quỷ mà, nhìn một phát là biết linh hồn {{goi}} đẹp cỡ nào."
+"Em" = "Linh hồn của {{goi}} chứng minh hết rồi á.\nEm là ác quỷ mà, nhìn là biết linh hồn {{goi}} đẹp cỡ nào."
+
+[BAR_TALK_PHASE030_020_000]
+ja = "地獄から出られたとしても、地獄がなくなるわけじゃないんだよ。"
+en = "Even if you get out of Hell, that doesn't mean Hell will disappear."
+vi = "Dù {{goi}} có chuồn khỏi Địa Ngục thì Địa Ngục cũng đâu có biến mất."
+"Em" = "Dù {{goi}} có thoát khỏi Địa Ngục, Địa Ngục cũng hông biến mất đâu."
+
+[BAR_TALK_PHASE030_020_010]
+ja = "あなたは地獄と、わたしと、仲良くするしかないの。"
+en = "You have no choice but to get along with Hell. And with me."
+vi = "{{Goi}} chỉ còn nước chơi thân với Địa Ngục, với cả tôi thôi."
+"Tui (kiểu 2)" = "{{Goi}} chỉ còn nước chơi thân với Địa Ngục, với cả tui thôi."
+"Chị" = "{{Goi}} chỉ còn nước chơi thân với Địa Ngục, với cả chị thôi."
+"Em" = "{{Goi}} chỉ còn cách chơi thân với Địa Ngục, với cả em thôi á."
+
+[BAR_TALK_PHASE030_030_000]
+ja = "ダーリン、恋は盲目って言うでしょ？"
+en = "They say love is blind, right, Darling?"
+vi = "{{Yeu}} nè, người ta bảo yêu là mù quáng, đúng không?"
+"Em" = "{{Yeu}} ơi, người ta nói yêu là mù quáng đúng hông?"
+
+[BAR_TALK_PHASE030_030_010]
+ja = "でも、わたしはあなたのこと、ちゃーんと見えてるよ。\n……あなた以外が見えないだけ！"
+en = "But I can see you perfectly well.\nIt's everyone else I can't see!"
+vi = "Mà tôi thấy {{goi}} rõ mồn một nha.\n……Chỉ là ngoài {{goi}} ra tôi mù tịt thôi!"
+"Tui (kiểu 2)" = "Mà tui thấy {{goi}} rõ mồn một nha.\n……Chỉ là ngoài {{goi}} ra tui mù tịt thôi!"
+"Chị" = "Mà chị thấy {{goi}} rõ mồn một nha.\n……Chỉ là ngoài {{goi}} ra chị mù tịt thôi!"
+"Em" = "Nhưng em thấy {{goi}} rõ mồn một à.\n……Chỉ là hông thấy ai ngoài {{goi}} thôi!"
+
+[BAR_TALK_PHASE030_040_000]
+ja = "絶対に、絶対に、絶対に祓わせないんだから。"
+en = "I will never, ever, ever let you exorcise me."
+vi = "Tuyệt đối, tuyệt đối, tuyệt đối không cho {{goi}} trừ tà tôi đâu nha."
+"Tui (kiểu 2)" = "Tuyệt đối, tuyệt đối, tuyệt đối không cho {{goi}} trừ tà tui đâu nha."
+"Chị" = "Tuyệt đối, tuyệt đối, tuyệt đối không cho {{goi}} trừ tà chị đâu nha."
+"Em" = "Tuyệt đối, tuyệt đối, tuyệt đối hông cho {{goi}} trừ tà em đâu á."
+
+[BAR_TALK_PHASE030_040_010]
+ja = "わたしがいないと、あなたは駄目なんだから。"
+en = "You can't manage without me."
+vi = "Không có tôi là {{goi}} hỏng bét luôn đó."
+"Tui (kiểu 2)" = "Không có tui là {{goi}} dở sống dở chết liền đó."
+"Chị" = "Không có chị là {{goi}} hỏng bét luôn đó."
+"Em" = "Hông có em là {{goi}} hỏng hết trơn à."
+
+[BAR_TALK_PHASE030_050_000]
+ja = "ぜ〜んぶ食べちゃいたいくらい大好き。"
+en = "I love you so much I could eat you aaall up."
+vi = "Tôi mê {{goi}} tới mức muốn ăn hếếết luôn~"
+"Tui (kiểu 2)" = "Tui mê {{goi}} tới mức muốn ăn hếếết luôn á~"
+"Chị" = "Chị mê {{goi}} tới mức muốn ăn hếếết từng chút một~"
+"Em" = "Em thương {{goi}} tới mức muốn ăn hếếết luôn á~"
+
+[BAR_TALK_PHASE030_050_010]
+ja = "文字通りの意味でだよ。"
+en = "I mean that literally."
+vi = "Nghĩa đen đó nha, không phải nói chơi đâu."
+"Chị" = "Nghĩa đen đó nha."
+"Em" = "Theo nghĩa đen luôn á."
+
+[BAR_TALK_PHASE030_060_000]
+ja = "ダーリン。わたしからは、逃げられない。"
+en = "You can't run from me, Darling."
+vi = "{{Yeu}} ơi, {{goi}} không trốn khỏi tôi được đâu."
+"Tui (kiểu 2)" = "{{Yeu}} ơi, {{goi}} hổng chạy khỏi tui được đâu."
+"Chị" = "{{Yeu}} ơi, {{goi}} không trốn khỏi chị được đâu."
+"Em" = "{{Yeu}} ơi, {{goi}} hông trốn khỏi em được đâu."
+
+[BAR_TALK_PHASE030_060_010]
+ja = "ニンゲンは知ってるはずだよ。\n悪魔からは、逃げるものじゃないって。"
+en = "Humans should know by now.\nYou don't run from a demon."
+vi = "Con người chắc biết rồi hen.\nGặp ác quỷ thì đừng dại mà chạy."
+"Chị" = "Con người chắc biết rồi hen.\nGặp ác quỷ thì đừng có dại mà chạy."
+"Em" = "Con người chắc biết rồi mà.\nGặp ác quỷ thì đừng có chạy nha."
+
+[BAR_TALK_PHASE030_070_000]
+ja = "わたし、あなたと乾杯できて幸せだよ。"
+en = "Sharing a toast with you makes me happy."
+vi = "Được cụng ly với {{goi}}, tôi sướng muốn xỉu."
+"Tui (kiểu 2)" = "Được dzô với {{goi}}, tui sướng muốn xỉu."
+"Chị" = "Được cụng ly với {{goi}}, chị sướng muốn xỉu."
+"Em" = "Được cụng ly với {{goi}}, em hạnh phúc lắm á."
+
+[BAR_TALK_PHASE030_070_010]
+ja = "この時間がずっと続くように、早く死んで。死んでよ。"
+en = "So hurry up and die, and this will last forever. Die for me."
+vi = "Để giây phút này kéo dài mãi mãi, chết lẹ đi. Chết đi mà."
+"Tui (kiểu 2)" = "Để lúc này kéo dài tới muôn đời, chết lẹ đi. Chết đi mà."
+"Chị" = "Để giây phút này kéo dài mãi mãi, chết lẹ đi. Chết vì chị đi mà."
+"Em" = "Để lúc này kéo dài mãi mãi, mau chết đi. Chết đi mà, chết đi nha."
+
+[BAR_TALK_PHASE030_080_000]
+ja = "わたしね、ダーリンのことなら、何でも信じてあげたいの。"
+en = "You know, Darling, I want to believe anything you tell me."
+vi = "Nói nghe nè, {{goi}} nói gì tôi cũng muốn tin hết."
+"Tui (kiểu 2)" = "Nói nghe nè, {{goi}} nói gì tui cũng muốn tin hết trơn."
+"Chị" = "Nói nghe nè, {{goi}} nói gì chị cũng muốn tin hết."
+"Em" = "Em nói nè, {{goi}} nói gì em cũng muốn tin hết á."
+
+[BAR_TALK_PHASE030_080_010]
+ja = "でも、地獄を閉ざしたいっていうのは、聞き間違いだよね？　ね？"
+en = "But I must have misheard the part about closing Hell, right? Right?"
+vi = "Mà vụ muốn đóng cửa Địa Ngục chắc tôi nghe nhầm hen? Hen? Hen?"
+"Tui (kiểu 2)" = "Mà vụ muốn đóng cửa Địa Ngục chắc tui nghe nhầm hen? Hen? Hen?"
+"Chị" = "Mà vụ muốn đóng cửa Địa Ngục chắc chị nghe nhầm hen? Hen? Hen?"
+"Em" = "Mà chuyện muốn đóng cửa Địa Ngục chắc em nghe nhầm thôi, đúng hông? Đúng hông?"
+
+[BAR_TALK_PHASE030_090_000]
+ja = "わたしね、ダーリンが幸せなら、それでいいと思ってるんだ。"
+en = "You know, Darling, as long as you're happy, that's enough for me."
+vi = "Nói nghe nè, chỉ cần {{goi}} vui là tôi mãn nguyện rồi."
+"Tui (kiểu 2)" = "Nói nghe nè, chỉ cần {{goi}} vui là tui mãn nguyện rồi."
+"Chị" = "Nói nghe nè, chỉ cần {{goi}} vui là chị mãn nguyện rồi."
+"Em" = "Em nói nè, chỉ cần {{goi}} hạnh phúc là em mãn nguyện rồi á."
+
+[BAR_TALK_PHASE030_090_010]
+ja = "だからダーリンも、わたしが幸せなら、それでいいよね？\n……えへへ、意見が一致したね！　死のう？"
+en = "So as long as I'm happy, that's enough for you too, right?\nEhehe! We're in agreement! Let's die, okay?"
+vi = "Vậy thì chỉ cần tôi vui là {{goi}} cũng mãn nguyện, đúng không?\n……Hì hì, hai đứa mình hợp ý nhau ghê! Chết chung nha?"
+"Tui (kiểu 2)" = "Vậy thì chỉ cần tui vui là {{goi}} cũng mãn nguyện hen?\n……Hì hì, hai đứa mình hợp cạ ghê! Chết chung hông?"
+"Chị" = "Vậy thì chỉ cần chị vui là {{goi}} cũng mãn nguyện, đúng không?\n……Hì hì, hai đứa mình hợp ý nhau ghê! Chết chung nha?"
+"Em" = "Vậy thì chỉ cần em hạnh phúc là {{goi}} cũng mãn nguyện, đúng hông?\n……Hì hì, hai đứa mình hợp ý nhau rồi! Cùng chết nha?"
+
+[BAR_TALK_PHASE030_100_000]
+ja = "「堕落」って、悪いことみたいに言われるよね。"
+en = "People make \"falling into depravity\" sound like such a bad thing."
+vi = "Người ta cứ nói \"sa đọa\" như thể đó là chuyện tày trời."
+"Em" = "Người ta cứ nói \"sa đọa\" như thể đó là chuyện xấu á."
+
+[BAR_TALK_PHASE030_100_010]
+ja = "でも、ダーリンは落ちた先でわたしと出会えたんだから……。\nふふ、むしろ大当たりじゃない？"
+en = "But you found me at the bottom of that fall, Darling...\nHee hee! Sounds more like you hit the jackpot!"
+vi = "Mà {{goi}} té xuống rồi lại gặp được tôi mà……\nHí hí, vậy là trúng số độc đắc chứ còn gì nữa?"
+"Tui (kiểu 2)" = "Mà {{goi}} té xuống đáy rồi gặp được tui mà……\nHí hí, vậy là trúng số độc đắc chứ còn gì nữa?"
+"Chị" = "Mà {{goi}} té xuống rồi lại gặp được chị mà……\nHí hí, vậy là trúng số độc đắc chứ còn gì nữa?"
+"Em" = "Nhưng {{goi}} rơi xuống rồi gặp được em mà……\nHí hí, vậy là trúng số độc đắc chứ bộ?"
+
+[BAR_TALK_PHASE030_110_000]
+ja = "ダーリン！　浮気って、どこからが浮気なのかな？"
+en = "Where do you draw the line on cheating, Darling?"
+vi = "{{Yeu}} ơi! Mà thế nào mới tính là léng phéng sau lưng hen?"
+"Em" = "{{Yeu}} ơi! Mà ngoại tình là tính từ đâu vậy ta?"
+
+[BAR_TALK_PHASE030_110_010]
+ja = "よそのグラスと目が合ったら？　それとも、グラスのほうがダーリンを見てたら？"
+en = "If you lock eyes with a drink that isn't mine? Or if it's the drink that's eyeing you?"
+vi = "Nếu {{goi}} liếc mắt đưa tình với ly của người khác thì sao? Hay là ly nó nhìn {{goi}} trước?"
+"Em" = "Nếu {{goi}} nhìn nhau với ly khác thì sao? Hay là cái ly đó nhìn {{goi}} trước?"
+
+[BAR_TALK_PHASE030_120_000]
+ja = "ダーリン。わたし、今日から心の広い悪魔になるよ。"
+en = "Starting today, I'm going to be a generous demon, Darling."
+vi = "{{Yeu}} nè, từ hôm nay tôi làm ác quỷ rộng lượng nha."
+"Tui (kiểu 2)" = "{{Yeu}} nè, từ hôm nay tui làm ác quỷ rộng lượng nha."
+"Chị" = "{{Yeu}} nè, từ hôm nay chị làm ác quỷ rộng lượng nha."
+"Em" = "{{Yeu}} ơi, từ hôm nay em sẽ là ác quỷ rộng lượng á."
+
+[BAR_TALK_PHASE030_120_010]
+ja = "逃げてもいいよ。三歩まで。四歩目からは地獄の追いかけっこ選手権だからね。"
+en = "You can run away. Three steps. On the fourth, it's the Hell Tag Championships."
+vi = "{{Goi}} cứ chạy đi, tối đa ba bước thôi nha. Qua bước thứ tư là giải vô địch rượt bắt của Địa Ngục đó."
+"Em" = "{{Goi}} cứ chạy đi nha. Tối đa ba bước thôi. Từ bước thứ tư là giải vô địch đuổi bắt Địa Ngục á."

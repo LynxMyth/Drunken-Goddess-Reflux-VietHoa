@@ -1,0 +1,39 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (6 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_230_000]
+ja = "……ぐ……ぎぃ……。"
+en = "Gh... Ngh..."
+vi = "……Ư…… hự……"
+
+[EVE_230_010]
+ja = "……おろろ……ろろ……。"
+en = "Bleurgh... urgh..."
+vi = "……Ọc…… ọe……"
+
+[EVE_230_020]
+ja = "ろ…………。"
+en = "Urgh..."
+vi = "Ọ…………"
+
+[EVE_230_030]
+ja = "ダメ。もう、吐き出せるものも、ないみたい。"
+en = "No good. Looks like there's nothing left to throw up."
+vi = "Hết nổi rồi. Hình như chẳng còn gì để ói ra nữa."
+"Tui (kiểu 2)" = "Toang rồi. Hình như hết cái để ói luôn rồi."
+"Em" = "Hổng được rồi. Hình như hông còn gì để ói nữa."
+
+[EVE_230_040]
+ja = "……わたしじゃ、あなたに、勝てない……。"
+en = "I can't... beat you..."
+vi = "……{{Xung}} không thể…… thắng {{goi}}……"
+"Em" = "……Em hông thể…… thắng {{goi}}……"
+
+[EVE_230_050]
+ja = "もう悪魔のちからじゃ――地獄のお酒じゃ、\nあなたの魂を死なせることも救うこともできないみたい。"
+en = "It seems a demon's power—Hell's liquor—\ncan no longer kill your soul, or save it."
+vi = "Sức mạnh của ác quỷ――Rượu Địa Ngục――\nhình như không còn giết nổi, mà cũng chẳng cứu nổi linh hồn {{goi}} nữa rồi."
+"Tui (kiểu 2)" = "Sức của ác quỷ――Rượu Địa Ngục――\nhình như hết giết nổi hay cứu nổi linh hồn {{goi}} rồi."

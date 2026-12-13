@@ -1,0 +1,43 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (5 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_021_000]
+ja = "……あれあれ？　わたしの勝ち〜〜？"
+en = "What's this...? Did I just win?"
+vi = "……Ơ kìa? Tôi thắng rồi hả~~?"
+"Tui (kiểu 2)" = "……Ủa ủa? Tui thắng rồi hả~~?"
+"Chị" = "……Ơ kìa? Chị thắng rồi hả~~?"
+"Em" = "……Ủa? Em thắng rồi hả~~?"
+
+[EVE_021_010]
+ja = "限界？　逝きたい？　耐えられないの？\nいいよ。ぜ〜んぶ吐き出して、いいからね？"
+en = "At your limit? Want to finish? Can't take it any longer?\nThat's fine. You can let it all out, every last drop, okay?"
+vi = "Hết chịu nổi rồi hả? Muốn ra rồi hả?\nĐược mà. Cứ nôn ra hết đi, tôi không chê đâu nha?"
+"Tui (kiểu 2)" = "Tới giới hạn rồi hả? Muốn lên đỉnh rồi? Hết chịu nổi?\nOk luôn. Phun ra hết đi, tui không chê đâu nha?"
+"Chị" = "Tới giới hạn rồi à? Muốn ra rồi? Không chịu nổi nữa?\nĐược mà. Cứ nôn ra hết đi, chị cho phép."
+"Em" = "Tới giới hạn rồi hả? Muốn ra rồi? Hông chịu nổi nữa hả?\nKhông sao đâu. Nôn ra hết đi nha, em cho mà."
+
+[EVE_021_020]
+ja = "まだ吐き出したりないなんて、\nさすがはわたしのダーリン。"
+en = "Still haven't gotten it all out yet?\nThat's my Darling, all right."
+vi = "Vẫn chưa nôn đủ nữa à,\nđúng là {{yeu}} của tôi."
+"Tui (kiểu 2)" = "Chưa ói đã đời nữa hả,\nđỉnh thật đó {{yeu}} của tui."
+"Chị" = "Còn chưa nôn đủ nữa à,\nđúng là {{yeu}} của chị."
+"Em" = "Còn chưa nôn đủ nữa hả,\nđúng là {{yeu}} của em!"
+
+[EVE_021_030]
+ja = "でも、大丈夫だよ。満足いくまで、\n何回でもつきあってあげるから。"
+en = "But don't worry. I'll go as many rounds\nas it takes to satisfy you."
+vi = "Nhưng đừng lo. Tôi sẽ chơi cùng {{goi}}\nbao nhiêu hiệp cũng được, tới khi thoả mãn."
+"Tui (kiểu 2)" = "Mà đừng lo. Tui chơi cùng {{goi}}\nbao nhiêu hiệp cũng được, tới khi đã mới thôi."
+"Chị" = "Nhưng đừng lo. Chị chơi với {{goi}}\nbao nhiêu hiệp cũng được, đến khi thoả mãn."
+"Em" = "Nhưng đừng lo nha. Em chơi với {{goi}}\nbao nhiêu hiệp cũng được, tới khi thoả mãn luôn."
+
+[EVE_021_040]
+ja = "――最後の一杯まで、\n刺激的なプレイを愉しもうね。"
+en = "Right down to the last glass,\nlet's enjoy the thrill of the game."
+vi = "――Tới ly cuối cùng luôn,\nmình chơi cho thật bốc lửa nha."
+"Tui (kiểu 2)" = "――Tới ly chót luôn,\nmình chơi cho bốc nha."

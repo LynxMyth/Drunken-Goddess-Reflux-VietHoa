@@ -1,0 +1,321 @@
+# Ngữ cảnh: Các mẩu trò chuyện của Femme ở quầy bar (mỗi mẩu 2 câu _000 và _010), chia theo giai đoạn PHASE.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_BarTalk (52 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BAR_TALK_PHASE000_000_000]
+ja = "ダーリンは、パンデモニウムでうさぎを見たことある？\nあのうさぎって……。"
+en = "Darling, have you ever seen a bunny in Pandemonium?\nThat bunny..."
+vi = "{{Goi}} từng thấy con thỏ ở Pandemonium chưa nè?\nCon thỏ đó á……"
+
+[BAR_TALK_PHASE000_000_010]
+ja = "一体、なんなんだろうね？"
+en = "What on earth is it, anyway?"
+vi = "Rốt cuộc nó là con gì vậy ta?"
+
+[BAR_TALK_PHASE000_010_000]
+ja = "あなたと乾杯できる、この時間がしあわせ。"
+en = "These moments, sharing a toast with you... they make me happy."
+vi = "Được cụng ly với {{goi}} thế này, tôi vui lắm đó."
+"Tui (kiểu 2)" = "Được dzô với {{goi}} thế này, tui sướng hết sức."
+"Chị" = "Những lúc được cạn ly với {{goi}} thế này, chị thấy hạnh phúc."
+"Em" = "Được cạn ly với {{goi}} thế này, em thấy hạnh phúc ghê."
+
+[BAR_TALK_PHASE000_010_010]
+ja = "こんなこと、ほかの誰にも言わないよ。\nわたし、安い悪魔じゃないんだから。"
+en = "I don't say that to just anyone, you know.\nI'm not some cheap demon."
+vi = "Mấy lời này tôi đâu có nói với ai khác.\nTôi không phải ác quỷ rẻ tiền đâu."
+"Tui (kiểu 2)" = "Mấy lời này tui đâu có nói với ai khác.\nTui đâu phải ác quỷ dễ dãi!"
+"Chị" = "Mấy lời này chị đâu có nói với ai khác đâu.\nChị không phải ác quỷ rẻ tiền đâu nhé."
+"Em" = "Mấy lời này em đâu có nói với ai khác đâu.\nEm đâu phải ác quỷ rẻ tiền đâu nha."
+
+[BAR_TALK_PHASE000_020_000]
+ja = "ダーリン。ダーリン。ダーリン。"
+en = "Darling. Darling. Darling."
+vi = "{{Yeu_tan}} ơi. {{Yeu_tan}} ơi. {{Yeu_tan}} ơi."
+"Tui (kiểu 2)" = "{{Yeu}} ơi. {{Yeu}} ơi. {{Yeu}} ơi."
+
+[BAR_TALK_PHASE000_020_010]
+ja = "えへへ、ちょっと呼んでみただけ。\nだ〜いすきだよ。"
+en = "Ehehe! I just felt like saying your name.\nI looove you."
+vi = "Hì hì, tôi gọi thử thôi mà.\nThương {{goi}} nhiều lắm luôn đó."
+"Tui (kiểu 2)" = "Hì hì, gọi chơi thôi à.\nThương {{goi}} bự chảng luôn."
+"Chị" = "Hì hì, chị chỉ gọi thử thôi.\nChị yêu {{goi}} nhất trên đời."
+"Em" = "Hì hì, em gọi thử thôi mà.\nEm yêu {{goi}} nhiều lắm luôn á."
+
+[BAR_TALK_PHASE000_030_000]
+ja = "乾杯って、不思議だよね。ひとりでもお酒は飲めるのに。"
+en = "Toasting is funny, isn't it? You can drink perfectly well on your own."
+vi = "Cạn ly cũng lạ ha. Một mình cũng uống rượu được mà."
+"Tui (kiểu 2)" = "Cái vụ dzô dzô này lạ ghê ha. Ngồi nhậu một mình cũng được mà."
+
+[BAR_TALK_PHASE000_030_010]
+ja = "ふたりでグラスを合わせるだけで、このひとときがより美味しくなるんだから。"
+en = "But just clinking our glasses together makes the moment taste even sweeter."
+vi = "Vậy mà hai đứa chạm ly một cái là khoảnh khắc này ngon hẳn lên liền."
+"Tui (kiểu 2)" = "Mà hai đứa cụng ly cái keng là hổng hiểu sao ngon hẳn lên."
+
+[BAR_TALK_PHASE000_040_000]
+ja = "ダーリン、苦手なお酒はある？"
+en = "Are there any drinks you don't like, Darling?"
+vi = "{{Yeu}} ơi, có loại rượu nào {{goi}} không ưa không?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, có loại rượu nào uống vô là muốn ói hông?"
+
+[BAR_TALK_PHASE000_040_010]
+ja = "好きなものだけじゃなくて、嫌いなものも知りたいな。"
+en = "I want to know what you hate, too. Not just what you love."
+vi = "Không chỉ món {{goi}} thích, tôi còn muốn biết cả món {{goi}} ghét nữa á."
+"Tui (kiểu 2)" = "Đâu phải chỉ biết món thích, tui muốn biết cả món ghét nữa á."
+"Chị" = "Không chỉ thứ {{goi}} thích, chị còn muốn biết cả thứ {{goi}} ghét nữa."
+"Em" = "Không chỉ món {{goi}} thích, em còn muốn biết món {{goi}} ghét nữa nha."
+
+[BAR_TALK_PHASE000_050_000]
+ja = "『休肝日』って、肝臓を休ませる日ってことだよね？"
+en = "Everyone says your liver needs a day off now and then, right?"
+vi = "『Ngày nghỉ gan』 nghĩa là ngày cho cái gan nghỉ ngơi, đúng không?"
+
+[BAR_TALK_PHASE000_050_010]
+ja = "せっかくの休みなんだから、楽しく飲まないと嘘だよね！"
+en = "But what's a day off without a nice drink to enjoy it?"
+vi = "Được nghỉ hẳn một ngày mà không uống cho vui thì phí lắm nha!"
+"Tui (kiểu 2)" = "Được nghỉ mà hổng nhậu cho đã thì phí cả ngày nghỉ ha!"
+
+[BAR_TALK_PHASE000_060_000]
+ja = "地獄のお酒はお気に召した？"
+en = "Is Hell's liquor to your liking?"
+vi = "Rượu Địa Ngục có hợp khẩu vị {{goi}} không nè?"
+"Tui (kiểu 2)" = "Rượu Địa Ngục có đô không, hợp khẩu vị hông?"
+
+[BAR_TALK_PHASE000_060_010]
+ja = "罪こそが、蜜の味。\nとくべつなスピリットを原料にしているからね。"
+en = "Sin tastes sweeter than honey.\nWe make it with some very special spirits, you see."
+vi = "Tội lỗi mới là vị mật ngọt đó.\nTại nguyên liệu là mấy “spirit” rất đặc biệt mà."
+ghi_chu = "スピリット chơi chữ: spirit (rượu mạnh) và linh hồn. Giữ nguyên 'spirit' trong ngoặc kép."
+
+[BAR_TALK_PHASE000_070_000]
+ja = "がんばることも、まともなことも、悪くはないよ。\nでも、がんばらないことも、狂ってることも、悪くはないよね。"
+en = "There's nothing wrong with working hard or being sensible.\nBut there's nothing wrong with taking it easy or going crazy, either."
+vi = "Cố gắng hay sống đàng hoàng thì cũng đâu có gì xấu.\nMà không cố gắng, hay điên điên khùng khùng, cũng đâu có gì xấu, đúng không?"
+"Tui (kiểu 2)" = "Cày cuốc hay sống đàng hoàng thì cũng đâu có gì sai.\nMà lười biếng hay dở hơi cũng đâu có gì sai hen?"
+
+[BAR_TALK_PHASE000_070_010]
+ja = "あなたは、あなたのままで、なにも悪くない。"
+en = "There's nothing wrong with you, just the way you are."
+vi = "{{Goi}} cứ là chính {{goi}} đi, chẳng có gì sai hết á."
+
+[BAR_TALK_PHASE000_080_000]
+ja = "あの奥の部屋には、あんまり入ってほしくないな。"
+en = "I'd rather you didn't go into that back room."
+vi = "Tôi không muốn {{goi}} vào căn phòng trong cùng đó đâu nha."
+"Tui (kiểu 2)" = "Tui hổng muốn {{goi}} bước vô căn phòng trong cùng đó đâu."
+"Chị" = "Chị không muốn {{goi}} vào căn phòng trong cùng đó lắm đâu."
+"Em" = "Em hông muốn {{goi}} vô căn phòng trong cùng đó đâu."
+
+[BAR_TALK_PHASE000_080_010]
+ja = "見られたくないものがあるの。今のわたしには、もう似合わないもの。"
+en = "There are things I don't want you to see. Things that don't suit who I am anymore."
+vi = "Trong đó có mấy thứ tôi không muốn cho {{goi}} thấy. Giờ không còn hợp với tôi nữa rồi."
+"Tui (kiểu 2)" = "Trong đó có đồ tui hổng muốn cho ai thấy. Giờ tui hổng còn hợp mấy món đó nữa."
+"Chị" = "Trong đó có những thứ chị không muốn bị nhìn thấy. Giờ không còn hợp với chị nữa rồi."
+"Em" = "Trong đó có mấy thứ em hông muốn cho {{goi}} thấy. Giờ hông còn hợp với em nữa rồi."
+
+[BAR_TALK_PHASE000_090_000]
+ja = "お酒は飲んでも飲まれるな、って言うけど……。"
+en = "They say you should drink the liquor, not let the liquor drink you..."
+vi = "Người ta hay nói uống rượu thì đừng để rượu uống mình mà……"
+
+[BAR_TALK_PHASE000_090_010]
+ja = "ダーリン、わたしになら飲まれても良いと思わない？"
+en = "But you wouldn't mind letting me drink you up, would you, Darling?"
+vi = "Mà {{yeu_tan}} ơi, nếu là tôi thì để tôi nuốt chửng {{goi}} cũng đâu có sao, phải không?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, nếu là tui thì cho tui nuốt trọn {{goi}} luôn cũng được hen?"
+"Chị" = "{{Yeu}} ơi, nếu là chị thì để chị nuốt trọn {{goi}} cũng được, đúng không?"
+"Em" = "{{Yeu}} ơi, nếu là em thì cho em nuốt trọn {{goi}} cũng được hông?"
+
+[BAR_TALK_PHASE000_100_000]
+ja = "ニンゲンはそれぞれの地獄を頭のなかに飼ってるの。\nそして、地獄に応じた悪魔がいるの。"
+en = "Humans keep their own little Hells inside their heads.\nAnd each Hell has a demon to match."
+vi = "Con người ai cũng nuôi một Địa Ngục riêng trong đầu.\nMà mỗi Địa Ngục lại có một ác quỷ đi kèm nữa."
+
+[BAR_TALK_PHASE000_100_010]
+ja = "お酒であったり、恋愛であったり、\n電波であったり……いろいろとね？"
+en = "Drink, romance,\nradio waves... all sorts, you know?"
+vi = "Có thể là rượu, là tình yêu,\nlà mấy tín hiệu điên điên trong đầu…… đủ thứ hết, ha?"
+
+[BAR_TALK_PHASE000_110_000]
+ja = "ねぇ、ダーリン。わたし、気づいちゃった。"
+en = "Hey, Darling, I've just realized something."
+vi = "Nè, {{yeu}} ơi, tôi phát hiện ra một chuyện rồi nha."
+"Tui (kiểu 2)" = "Nè, {{yeu}} ơi, tui phát hiện ra chuyện này nè."
+"Chị" = "Này {{yeu}} ơi, chị nhận ra một chuyện rồi đó."
+"Em" = "Nè, {{yeu}} ơi, em phát hiện ra chuyện này rồi nè."
+
+[BAR_TALK_PHASE000_110_010]
+ja = "お酒を注ぐとグラスが重くなるのに、飲むと気持ちが軽くなるのって、この世の神秘だよね。"
+en = "Pouring a drink makes your glass heavier, but drinking it makes your heart lighter.\nOne of life's great mysteries."
+vi = "Rót rượu vào thì ly nặng lên, mà uống vào thì lòng lại nhẹ tênh. Đúng là bí ẩn của vũ trụ ha."
+
+[BAR_TALK_PHASE000_120_000]
+ja = "ダーリン、ハッピーアワーって知ってる？"
+en = "Have you heard of happy hour, Darling?"
+vi = "{{Yeu}} ơi, {{goi}} có biết happy hour không?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, biết happy hour hông?"
+
+[BAR_TALK_PHASE000_120_010]
+ja = "パンデモニウムは２４時間ハッピーアワーだよ？　毎日ハッピー！"
+en = "That's one happy hour, right? Repeat it twenty-four times, and every day's a happy day!"
+vi = "Pandemonium là happy hour 24 tiếng luôn đó! Ngày nào cũng happy!"
+
+[BAR_TALK_PHASE000_130_000]
+ja = "ダーリン！　お酒って「寝かせる」と美味しくなるんだって。"
+en = "Darling! They say liquor tastes better if you let it rest."
+vi = "{{Yeu}} ơi! Nghe nói rượu mà cho “ngủ” một thời gian thì sẽ ngon hơn đó nha!"
+
+[BAR_TALK_PHASE000_130_010]
+ja = "わたしも――寝れば寝るほど、魅力的な悪魔になるかも？"
+en = "So if I get lots of beauty sleep, maybe I'll be an even more irresistible demon?"
+vi = "Vậy tôi cũng —— ngủ càng nhiều, chắc càng thành ác quỷ mê người hơn ha?"
+"Tui (kiểu 2)" = "Dzậy tui cũng —— ngủ càng nhiều chắc càng thành ác quỷ mê hồn ha?"
+"Chị" = "Vậy chị cũng —— càng ngủ nhiều, chắc càng thành ác quỷ quyến rũ nhỉ?"
+"Em" = "Vậy em cũng —— ngủ càng nhiều, chắc càng thành ác quỷ quyến rũ hơn nha?"
+
+[BAR_TALK_PHASE000_140_000]
+ja = "一日一杯が目標？"
+en = "Aiming for one drink a day?"
+vi = "Mỗi ngày một ly là đủ hả?"
+
+[BAR_TALK_PHASE000_140_010]
+ja = "……よし！　一杯目のノルマ達成！　次の一杯に進もー！"
+en = "All right! Quota met! On to the next one!"
+vi = "……Được rồi! Xong chỉ tiêu ly đầu tiên! Sang ly tiếp theo thôi nào!"
+
+[BAR_TALK_PHASE000_150_000]
+ja = "うぇいうぇいうぇいうぇーい！　うぇーい！"
+en = "Whoo whoo whoo whooo! Whooo!"
+vi = "Yeah yeah yeah yeahhh! Yeahhh!"
+
+[BAR_TALK_PHASE000_150_010]
+ja = "……ねぇ、ダーリン。「うぇい」って、いったいなんなの？"
+en = "Hey, Darling... what does \"whoo\" even mean?"
+vi = "……Nè, {{yeu}} ơi, “Yeah” rốt cuộc là cái gì vậy ta?"
+
+[BAR_TALK_PHASE000_160_000]
+ja = "ダーリン、ストレートって、正直者のお酒なんだよね？"
+en = "Drinking straight is for straight shooters, right, Darling?"
+vi = "{{Yeu}} ơi, uống “thẳng” là kiểu uống của người thật thà, đúng không?"
+
+[BAR_TALK_PHASE000_160_010]
+ja = "じゃあ、わたしもストレートに言うね！　だぁい好き！"
+en = "Then I'll tell it to you straight, too! I looove you!"
+vi = "Vậy tôi cũng nói thẳng luôn nha! Thương {{goi}} nhất trên đời!"
+"Tui (kiểu 2)" = "Dzậy tui cũng nói thẳng luôn! Thương {{goi}} dữ lắm luôn á!"
+"Chị" = "Vậy chị cũng nói thẳng luôn nhé! Yêu {{goi}} nhất trên đời!"
+"Em" = "Vậy em cũng nói thẳng luôn nha! Em thương {{goi}} nhứt trên đời!"
+
+[BAR_TALK_PHASE000_170_000]
+ja = "ちょい飲みって、ちょっとだけ飲むことなんでしょ？"
+en = "A quick drink means you only have a little, right?"
+vi = "Uống lai rai là chỉ uống chút chút thôi, đúng không?"
+
+[BAR_TALK_PHASE000_170_010]
+ja = "じゃあ、ちょっとをいっぱい集めたら……いっぱい飲める！　数学！"
+en = "So if I have lots of quick drinks... that adds up to a lot! Math!"
+vi = "Vậy gom thật nhiều cái “chút chút” lại…… là uống được thật nhiều! Toán học đó nha!"
+"Tui (kiểu 2)" = "Dzậy gom thiệt nhiều cái “chút xíu” lại…… là nhậu được cả đống! Toán học nha!"
+
+[BAR_TALK_PHASE000_180_000]
+ja = "ダーリン。二日酔いって、二日目になるから起こるんだよね？"
+en = "A hangover only happens the morning after, right, Darling?"
+vi = "{{Yeu}} ơi, say rượu hôm sau là do sang ngày thứ hai mới bị, đúng không?"
+
+[BAR_TALK_PHASE000_180_010]
+ja = "つまり今日を終わらせなければいいんだよ。ふふ、これで無限に乾杯できるね！"
+en = "So we just have to keep today from ending. Hee hee! Now we can toast forever!"
+vi = "Vậy thì đừng cho hôm nay kết thúc là xong. Hì hì, thế là mình cạn ly mãi luôn!"
+"Tui (kiểu 2)" = "Dzậy chỉ cần đừng cho hôm nay kết thúc là xong. Hì hì, dzô vô tận luôn nha!"
+
+[BAR_TALK_PHASE000_190_000]
+ja = "ダーリン、三択問題だよ。\nわたしのこと、好き？　大好き？　それとも愛してる？"
+en = "Here's a multiple-choice question, Darling.\nDo you like me? Really like me? Or love me?"
+vi = "{{Yeu}} ơi, câu hỏi ba đáp án nè.\n{{Goi}} thích tôi? Mê tôi? Hay là yêu tôi luôn?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, câu trắc nghiệm ba đáp án nè.\nThích tui? Mê tui? Hay là thương tui tới chết?"
+"Chị" = "{{Yeu}} ơi, câu hỏi ba lựa chọn nè.\n{{Goi}} thích chị? Rất thích chị? Hay là yêu chị?"
+"Em" = "{{Yeu}} ơi, câu trắc nghiệm ba đáp án nè.\n{{Goi}} thích em? Rất thích em? Hay là yêu em?"
+
+[BAR_TALK_PHASE000_190_010]
+ja = "……あれ？　全部正解だった？"
+en = "Oh? Were all the answers right?"
+vi = "……Ủa? Đáp án nào cũng đúng à?"
+
+[BAR_TALK_PHASE000_200_000]
+ja = "ニンゲンの頭の中では、天使と悪魔が常にケンカしてるんでしょ？"
+en = "There's always an angel and a demon fighting inside every human's head, right?"
+vi = "Trong đầu loài người, thiên thần với ác quỷ lúc nào cũng cãi nhau, đúng không?"
+
+[BAR_TALK_PHASE000_200_010]
+ja = "天使は「もう一杯！」、悪魔は「もう二杯！」って、ね。"
+en = "The angel says, \"One more drink!\" And the demon says, \"Two more drinks!\""
+vi = "Thiên thần thì “Thêm một ly nữa!”, ác quỷ thì “Thêm hai ly nữa!”, đại loại vậy đó."
+
+[BAR_TALK_PHASE000_210_000]
+ja = "お酒は節度を持って飲みましょうって言うけど……。"
+en = "They say to drink in moderation..."
+vi = "Người ta bảo uống rượu phải có chừng mực mà……"
+
+[BAR_TALK_PHASE000_210_010]
+ja = "ねぇ、ダーリン。節度ってどこに売ってるの？"
+en = "Hey, Darling, where can I buy some moderation?"
+vi = "Này {{yeu}}, chừng mực bán ở đâu vậy?"
+"Tui (kiểu 2)" = "Nè {{yeu}}, “chừng mực” bán ở chợ nào dzậy?"
+
+[BAR_TALK_PHASE000_220_000]
+ja = "ダーリンは、お酒の弱点って知ってる？"
+en = "Do you know liquor's one weakness, Darling?"
+vi = "{{Goi}} biết điểm yếu của rượu là gì không?"
+
+[BAR_TALK_PHASE000_220_010]
+ja = "飲めばなくなる！　つまり、わたしはお酒より強い！"
+en = "Drink it, and it's gone! That means I'm stronger than liquor!"
+vi = "Uống vào là hết sạch! Vậy là tôi mạnh hơn rượu rồi nha!"
+"Tui (kiểu 2)" = "Nhậu vô là hết sạch! Tức là tui đỉnh hơn rượu!"
+"Chị" = "Uống vào là hết sạch! Nghĩa là chị mạnh hơn rượu!"
+"Em" = "Uống vô là hết sạch! Nghĩa là em mạnh hơn rượu luôn!"
+
+[BAR_TALK_PHASE000_230_000]
+ja = "「乾杯！」って言いすぎて、ゲシュタルト崩壊してきたんだよね。\nなにか別のコールを思いつければいいんだけど……。"
+en = "I've said \"Cheers!\" so much the word's starting to lose all meaning.\nIf only I could come up with something else to say..."
+vi = "Hô “Cạn ly!” nhiều quá, nghe lạ hoắc luôn rồi.\nGiá mà nghĩ ra được câu hô nào khác ha……"
+"Tui (kiểu 2)" = "Hô “Dzô!” nhiều quá nên giờ nghe hổng ra chữ gì luôn.\nPhải nghĩ ra câu hô nào khác mới được……"
+
+[BAR_TALK_PHASE000_230_010]
+ja = "りむ・で・らてんと！　とか？\nあはは。これじゃ別の悪魔の決め台詞になっちゃうね。"
+en = "Rim de Lacent! How about that?\nAhaha. That'd be another demon's catchphrase."
+vi = "Rim de Lacent! Hay thế nhỉ?\nA ha ha. Vậy thì thành câu thoại của ác quỷ khác mất."
+ghi_chu = "りむ・で・らてんと: câu thoại đặc trưng của một ác quỷ khác (nhân vật cùng series). Giữ nguyên dạng Latinh 'Rim de Lacent'."
+
+[BAR_TALK_PHASE000_240_000]
+ja = "ウイスキーには「天使の分け前」っていうものがあるんだって。"
+en = "Apparently, whisky has something called the \"angel's share.\""
+vi = "Nghe nói whisky có cái gọi là “phần của thiên thần” đó."
+
+[BAR_TALK_PHASE000_240_010]
+ja = "……悪魔の取り分は！？"
+en = "Where's the demon's share?!"
+vi = "……Vậy phần của ác quỷ đâu!?"
+
+[BAR_TALK_PHASE000_250_000]
+ja = "昔のわたしはニンゲンの祈りに応えるのがお仕事だったんだ。"
+en = "It used to be my job to answer human prayers."
+vi = "Hồi xưa việc của tôi là đáp lại lời cầu nguyện của con người."
+"Tui (kiểu 2)" = "Hồi xưa việc của tui là đáp lại lời cầu nguyện của con người."
+"Chị" = "Ngày xưa, việc của chị là đáp lại lời cầu nguyện của loài người."
+"Em" = "Hồi xưa việc của em là đáp lại lời cầu nguyện của loài người."
+
+[BAR_TALK_PHASE000_250_010]
+ja = "だからダーリンの願い事は、聞く前にわかっちゃう！\n……わたしといたい、でしょ？"
+en = "So I know what you wish for before you even ask, Darling!\nYou want to stay with me, right?"
+vi = "Nên điều ước của {{goi}}, tôi biết trước khi nghe luôn á!\n……{{Goi}} muốn ở bên tôi, đúng không?"
+"Tui (kiểu 2)" = "Nên điều ước của {{goi}}, tui đoán trúng phóc trước khi nghe!\n……Muốn dính với tui hoài chứ gì?"
+"Chị" = "Nên điều ước của {{goi}}, chị biết trước khi nghe luôn!\n……{{Goi}} muốn ở bên chị, đúng không?"
+"Em" = "Nên điều ước của {{goi}}, em biết trước khi nghe luôn á!\n……{{Goi}} muốn ở bên em, đúng hông?"

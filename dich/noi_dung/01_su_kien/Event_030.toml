@@ -1,0 +1,69 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (9 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_030_000]
+ja = "……あれ？　あれあれあれあれ〜……？\n鍵、見つけちゃったんだ……。"
+en = "Oh? Well, well, well...\nSo you went and found a key..."
+vi = "……Ơ? Ơ ơ ơ ơ kìa~……?\nTìm ra chìa khoá rồi hả……"
+"Tui (kiểu 2)" = "……Ủa? Ủa ủa ủa ủa~……?\nLòi ra cái chìa khoá rồi hả trời……"
+
+[EVE_030_010]
+ja = "……まぁ。そんな粗末な鍵ひとつじゃ、\nわたしをどうにもできないけど……。"
+en = "Not that one shabby little key\ncan do anything to me..."
+vi = "……Mà thôi. Một cái chìa khoá xập xệ vậy\nthì làm gì được tôi đâu……"
+"Tui (kiểu 2)" = "……Mà thôi. Một cái chìa khoá xập xệ vậy\nthì làm gì được tui……"
+"Chị" = "……Mà thôi. Chỉ một cái chìa khoá tồi tàn thế\nthì cũng chẳng làm gì được chị……"
+"Em" = "……Mà thôi. Chỉ một cái chìa khoá tồi tàn thế\nthì cũng chẳng làm gì được em……"
+
+[EVE_030_020]
+ja = "でも――でもでも、\nダーリンはわたしのダーリンだもんね？"
+en = "But... but still,\nyou're my Darling. You're mine, right?"
+vi = "Nhưng―― nhưng mà nhưng mà,\n{{Goi}} là {{yeu_tan}} của riêng tôi mà, đúng không?"
+"Tui (kiểu 2)" = "Mà―― mà mà mà,\n{{Goi}} là {{yeu}} của riêng tui chứ gì?"
+"Chị" = "Nhưng――nhưng mà,\n{{Goi}} là {{yeu}} của riêng chị mà, đúng không?"
+"Em" = "Nhưng――nhưng mà nhưng mà,\n{{Goi}} là {{yeu}} của riêng em mà, đúng hông?"
+
+[EVE_030_030]
+ja = "あなたは現実がイヤだから、憂鬱だから、\n逃げたいから、こんな地獄でお酒を飲んでるんだもの。"
+en = "You're drinking in Hell because you hate reality,\nbecause you're miserable, because you want to escape."
+vi = "Tại {{goi}} ghét đời thực, buồn chán,\nmuốn trốn nên mới ngồi nhậu ở Địa Ngục thế này mà."
+"Tui (kiểu 2)" = "Tại {{goi}} ghét đời thực, buồn thúi ruột,\nmuốn trốn nên mới ngồi nhậu ở Địa Ngục chứ gì."
+
+[EVE_030_040]
+ja = "だから、まだまだ、乾杯したりないよね？\nもっともっと、わたしと地獄を味わいたいよね？"
+en = "So we haven't said cheers nearly enough times yet.\nYou want to taste more of Hell with me, don't you?"
+vi = "Nên là, cạn ly chưa đã đâu ha?\n{{Goi}} muốn nếm Địa Ngục với tôi nhiều hơn nữa mà, đúng không?"
+"Tui (kiểu 2)" = "Cho nên là, dzô chưa đã đâu ha?\n{{Goi}} muốn nhậu Địa Ngục với tui nhiều hơn nữa chứ gì?"
+"Chị" = "Nên là, vẫn chưa cạn ly đã đâu, đúng không?\n{{Goi}} muốn nếm Địa Ngục cùng chị nhiều hơn nữa mà."
+"Em" = "Nên là, vẫn chưa nâng ly đã đâu, đúng hông?\n{{Goi}} muốn nếm Địa Ngục cùng em nhiều hơn nữa mà."
+
+[EVE_030_045]
+ja = "もっと乾杯したい"
+en = "Let's say cheers again!"
+vi = "Muốn cạn ly thêm"
+nguoi_noi = "Người chơi"
+
+[EVE_030_050]
+ja = "あぁ。ダーリン。うれしい！\nとっておきの地獄を堪能させてあげるから！"
+en = "Ahh, Darling. I'm so happy!\nI've got a special taste of Hell in store for you!"
+vi = "Aah, {{yeu_tan}}. Vui quá!\nTôi cho {{goi}} nếm Địa Ngục xịn nhất luôn!"
+"Tui (kiểu 2)" = "Á, {{yeu}}. Sướng quá trời!\nTui cho {{goi}} nếm Địa Ngục xịn nhất luôn!"
+"Chị" = "Ahh, {{yeu}}. Chị vui quá!\nChị sẽ cho {{goi}} nếm trải Địa Ngục đặc biệt nhất!"
+"Em" = "Ahh, {{yeu}}. Em vui quá!\nEm sẽ cho {{goi}} nếm Địa Ngục đặc biệt nhất luôn!"
+
+[EVE_030_055]
+ja = "もう嫌だ"
+en = "I've had enough."
+vi = "Thôi đủ rồi"
+nguoi_noi = "Người chơi"
+
+[EVE_030_060]
+ja = "うそつき。現実よりも、\nわたしといっしょの地獄のほうが、幸せのくせに。"
+en = "Liar. You know you're happier\nin Hell with me than back in reality."
+vi = "Xạo ghê. Ở Địa Ngục với tôi\nrõ ràng sướng hơn ngoài đời nhiều mà."
+"Tui (kiểu 2)" = "Xạo. Rõ ràng ở Địa Ngục với tui\nsướng hơn ngoài đời nhiều."
+"Chị" = "Nói dối. Rõ ràng ở Địa Ngục với chị\n{{goi}} hạnh phúc hơn thực tại mà."
+"Em" = "Xạo hà. Rõ ràng ở Địa Ngục với em\n{{goi}} hạnh phúc hơn thực tại mà."

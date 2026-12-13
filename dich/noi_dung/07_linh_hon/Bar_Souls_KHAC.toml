@@ -1,0 +1,239 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (39 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_SPECIAL_SILVER01_000]
+ja = "白銀の魂"
+en = "Silver Soul"
+vi = "Linh Hồn Bạch Ngân"
+nguoi_noi = "Hệ thống"
+
+[SOULS_SPECIAL_SILVER01_010]
+ja = "ワタシはオマエの一部。オマエが忘れた罪の欠片。\n飲み込む勇気があるならば、『鍵』を与えよう。"
+en = "I am a part of you. A fragment of a sin you forgot.\nIf you have the courage to swallow me, I shall grant you the Key."
+vi = "Ta là một phần của ngươi. Mảnh vụn tội lỗi ngươi đã quên.\nNếu đủ dũng khí nuốt xuống, ta sẽ ban cho ngươi 『Chìa Khoá』."
+nguoi_noi = "Linh hồn"
+
+[SOULS_SPECIAL_SILVER01_020]
+ja = "悔い改めよ、天の国は近づいた"
+en = "Repent, for the kingdom of heaven is at hand."
+vi = "Hãy ăn năn, vì Nước Trời đã đến gần."
+nguoi_noi = "Linh hồn"
+
+[SOULS_SPECIAL_GOLD01_000]
+ja = "黄金の魂"
+en = "Golden Soul"
+vi = "Linh Hồn Hoàng Kim"
+nguoi_noi = "Hệ thống"
+
+[SOULS_SPECIAL_GOLD01_010]
+ja = "ワタシはオマエの一部。赦されなかった罪の欠片。\n飲み込む勇気があるならば、『鍵』を与えよう。"
+en = "I am a part of you. A fragment of a sin that was never forgiven.\nIf you have the courage to swallow me, I shall grant you the Key."
+vi = "Ta là một phần của ngươi. Mảnh vụn tội lỗi chưa từng được tha thứ.\nNếu đủ dũng khí nuốt xuống, ta sẽ ban cho ngươi 『Chìa Khoá』."
+nguoi_noi = "Linh hồn"
+
+[SOULS_SPECIAL_GOLD01_020]
+ja = "汝の罪は、赦された。"
+en = "Thy sins are forgiven."
+vi = "Tội của ngươi đã được tha thứ."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_MISER01_000]
+ja = "守銭奴の魂"
+en = "Miser's Soul"
+vi = "Linh Hồn Hà Tiện"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_MISER01_010]
+ja = "ワシのちからを望むならば、\n金への執着を認め、告白せい。"
+en = "If you want my power, youngster,\nadmit your fixation on money and confess."
+vi = "Muốn sức mạnh của ta thì\nthừa nhận mình ham tiền đến mê muội và xưng ra đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_MISER01_020]
+ja = "金に囚われる者よ。その執着に免じて、ワシの魂を委ねてやろう。\n一息に飲み干すのじゃ。"
+en = "You who are chained to money. In light of that fixation, I'll entrust my soul to you.\nDrink it down in one breath, go on."
+vi = "Hỡi kẻ bị đồng tiền giam cầm. Nể sự cố chấp ấy, ta sẽ trao linh hồn cho ngươi.\nNốc cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_REJECTION01_000]
+ja = "拒絶する魂"
+en = "Intolerant Soul"
+vi = "Linh Hồn Khước Từ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_REJECTION01_010]
+ja = "我輩のちからを望むならば、\n不寛容の罪を認め、告白せよ。"
+en = "If you seek my power,\nadmit the sin of intolerance and confess."
+vi = "Nếu ngươi muốn sức mạnh của ta,\nhãy thừa nhận tội bất khoan dung và xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_REJECTION01_020]
+ja = "拒絶を抱える者よ。その狭量さに免じて、我輩の魂を委ねよう。\n一息に飲み干せ。"
+en = "You who reject others. In light of that narrowness of mind, I shall entrust my soul to you.\nDrink it down in one breath."
+vi = "Hỡi kẻ ôm lòng khước từ. Nể sự hẹp hòi ấy, ta sẽ trao linh hồn cho ngươi.\nUống cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_DRUNKARD01_000]
+ja = "酔いどれの魂"
+en = "Drunkard's Soul"
+vi = "Linh Hồn Bợm Nhậu"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_DRUNKARD01_010]
+ja = "……ちからを……望むのなら、\n酒に溺れた罪を認め、告白しなさい……。"
+en = "If you... want power,\nadmit the sin of drowning in drink and confess..."
+vi = "……Nếu ngươi… muốn sức mạnh,\nhãy thừa nhận tội đắm chìm trong rượu và xưng ra……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_DRUNKARD01_020]
+ja = "酒に溺れる者よ。その弱さに免じて……魂を委ねましょう。\n一息に飲み干しなさい……オロロ。"
+en = "You who drown in drink. In light of that weakness... I'll entrust my soul to you.\nDrink it down in one breath... Bleeeurgh."
+vi = "Hỡi kẻ đắm chìm trong rượu. Nể sự yếu đuối ấy…… ta sẽ trao linh hồn.\nHãy uống cạn một hơi…… Ọe."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_BLESSED01_000]
+ja = "祝福された魂"
+en = "Blessed Soul"
+vi = "Linh Hồn Được Ban Phước"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_BLESSED01_010]
+ja = "祝福のちからを望むならば、\n犯した罪への懺悔を告白なさいませ。"
+en = "If you desire the power of blessing,\nkindly confess your repentance for the sins you have committed."
+vi = "Nếu ngươi khao khát sức mạnh của phước lành,\nxin hãy xưng ra lời sám hối cho những tội đã phạm."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_BLESSED01_020]
+ja = "懺悔に免じて、わたくしの魂を委ねましょう。\nこの祝福を一息に飲み干しなさいませ。"
+en = "In honor of your repentance, I shall entrust my soul to you.\nKindly drink this blessing down in one breath."
+vi = "Nể lời sám hối ấy, ta xin trao linh hồn của ta.\nHãy uống cạn lời ban phước này một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_CHARITY01_000]
+ja = "慈愛ある魂"
+en = "Benevolent Soul"
+vi = "Linh Hồn Bác Ái"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_CHARITY01_010]
+ja = "慈愛のちからを望むならば、\n犯した罪への懺悔を告白しておくれ。"
+en = "If you desire the power of benevolence,\nconfess your repentance for the sins you have committed, child."
+vi = "Nếu ngươi muốn sức mạnh của lòng bác ái,\nhãy xưng ra lời sám hối cho những tội đã phạm."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_CHARITY01_020]
+ja = "懺悔に免じて、わらわの魂を委ねよう。\nこの慈愛を一息に飲み干すがよい。"
+en = "In honor of your repentance, I shall entrust my soul to you.\nDrink this benevolence down in one breath."
+vi = "Nể lời sám hối ấy, ta xin trao linh hồn của ta.\nHãy uống cạn lòng bác ái này một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_HOPE01_000]
+ja = "希望ある魂"
+en = "Hopeful Soul"
+vi = "Linh Hồn Hy Vọng"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_HOPE01_010]
+ja = "希望のちからを望むならば、\n犯した罪への懺悔を告白しなさい。"
+en = "If you desire the power of hope,\nconfess your repentance for the sins you have committed."
+vi = "Nếu ngươi muốn sức mạnh của hy vọng,\nhãy xưng ra lời sám hối cho những tội đã phạm."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_HOPE01_020]
+ja = "懺悔に免じて、わたしの魂を委ねます。\nこの希望を一息に飲み干しなさい。"
+en = "In honor of your repentance, I entrust my soul to you.\nDrink this hope down in one breath."
+vi = "Nể lời sám hối ấy, ta xin trao linh hồn của ta.\nHãy uống cạn hy vọng này một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_FAITH01_000]
+ja = "信仰ある魂"
+en = "Faithful Soul"
+vi = "Linh Hồn Đức Tin"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_FAITH01_010]
+ja = "信仰のちからを望むならば、\n犯した罪への懺悔を告白せよ。"
+en = "If you desire the power of faith,\nconfess your repentance for the sins you have committed."
+vi = "Nếu ngươi muốn sức mạnh của đức tin,\nhãy xưng ra lời sám hối cho những tội đã phạm."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_FAITH01_020]
+ja = "懺悔に免じて、我が魂を委ねよう。\n信仰のために一息に飲み干せ。"
+en = "In honor of your repentance, I entrust my soul to you.\nFor faith, drink it down in one breath."
+vi = "Nể lời sám hối ấy, ta sẽ trao linh hồn của ta.\nVì đức tin, hãy uống cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRUDENCE01_000]
+ja = "思慮ある魂"
+en = "Prudent Soul"
+vi = "Linh Hồn Thận Trọng"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_PRUDENCE01_010]
+ja = "思慮するちからを望むならば、\n犯した罪への懺悔を告白するがいい。"
+en = "If you desire the power of prudence,\nconfess your repentance for the sins you have committed."
+vi = "Nếu ngươi muốn sức mạnh của sự thận trọng,\nhãy xưng ra lời sám hối cho những tội đã phạm."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRUDENCE01_020]
+ja = "懺悔に免じて、この魂を委ねよう。\n思慮したうえで飲み干したまえ。"
+en = "In honor of your repentance, I entrust this soul to you.\nThink it through, then drink it down."
+vi = "Nể lời sám hối ấy, ta sẽ trao linh hồn này.\nHãy cân nhắc kỹ rồi mới uống."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_JUSTICE01_000]
+ja = "正義ある魂"
+en = "Just Soul"
+vi = "Linh Hồn Chính Nghĩa"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_JUSTICE01_010]
+ja = "正義のちからを望むならば、\n犯した罪への懺悔を告白するがよい！"
+en = "If you desire the power of justice,\nconfess your repentance for the sins you have committed!"
+vi = "Nếu ngươi muốn sức mạnh của chính nghĩa,\nhãy xưng ra lời sám hối cho những tội đã phạm!"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_JUSTICE01_020]
+ja = "懺悔に免じて、ワタシの魂を委ねよう！\n正義のため、一気に飲み干すのだ！"
+en = "In honor of your repentance, I entrust my soul to you!\nFor justice, drink it down in one gulp!"
+vi = "Nể lời sám hối ấy, ta sẽ trao linh hồn của ta!\nVì chính nghĩa, hãy nốc cạn một hơi!"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_COURAGE01_000]
+ja = "勇気ある魂"
+en = "Courageous Soul"
+vi = "Linh Hồn Dũng Cảm"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_COURAGE01_010]
+ja = "勇気のちからを望むならば、\n犯した罪への懺悔を告白されよ。"
+en = "If you desire the power of courage,\nconfess your repentance for the sins you have committed."
+vi = "Nếu ngươi muốn sức mạnh của lòng dũng cảm,\nhãy xưng ra lời sám hối cho những tội đã phạm."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_COURAGE01_020]
+ja = "懺悔に免じて、我が魂を委ねよう。\n勇気をもって、一息に飲み干されよ。"
+en = "In honor of your repentance, I entrust my soul to you.\nWith courage, drink it down in one breath."
+vi = "Nể lời sám hối ấy, ta sẽ trao linh hồn của ta.\nHãy mang theo dũng khí mà uống cạn một hơi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ORDER01_000]
+ja = "秩序ある魂"
+en = "Disciplined Soul"
+vi = "Linh Hồn Trật Tự"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_ORDER01_010]
+ja = "ちからに秩序を望むならば、\n犯した罪への懺悔を告白せよ。"
+en = "If you desire order in your power,\nconfess your repentance for the sins you have committed."
+vi = "Nếu ngươi muốn một sức mạnh có trật tự,\nhãy xưng ra lời sám hối cho những tội đã phạm."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ORDER01_020]
+ja = "懺悔に免じて、当方の魂を委ねよう。\n秩序をもって、飲み干されよ。"
+en = "In honor of your repentance, this soul is hereby entrusted to you.\nDrink it down in due order."
+vi = "Nể lời sám hối ấy, ta sẽ trao linh hồn của ta.\nHãy uống cạn trong trật tự."
+nguoi_noi = "Linh hồn"

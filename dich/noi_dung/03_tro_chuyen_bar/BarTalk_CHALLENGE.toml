@@ -1,0 +1,356 @@
+# Ngữ cảnh: Các mẩu trò chuyện của Femme ở quầy bar (mỗi mẩu 2 câu _000 và _010), chia theo giai đoạn PHASE.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_BarTalk (54 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BAR_TALK_CHALLENGE_000_000]
+ja = "ダーリンには、わたしを欲張りにする才能があるね。"
+en = "You have a knack for making me greedy, Darling."
+vi = "Cái tài của {{goi}} là biến tôi thành kẻ tham lam đấy."
+"Tui (kiểu 2)" = "Cái tài của {{goi}} là làm tui tham lam hết biết luôn á."
+"Chị" = "Giỏi thật đấy, {{goi}} làm chị tham lam hết cả lên."
+"Em" = "Giỏi ghê á, {{goi}} làm em tham lam muốn chết luôn~"
+
+[BAR_TALK_CHALLENGE_000_010]
+ja = "好きになるだけじゃ足りなくて、好きになってほしくなっちゃう。"
+en = "Loving you isn't enough. I can't help wanting you to love me back."
+vi = "Chỉ thích {{goi}} thôi thì chưa đủ, tôi còn muốn {{goi}} thích lại tôi nữa."
+"Tui (kiểu 2)" = "Tui thích {{goi}} thôi chưa đủ, tui còn đòi {{goi}} thích lại nữa nè."
+"Chị" = "Chị thích {{goi}} thôi thì chưa đủ, chị còn muốn {{goi}} thích lại chị cơ."
+"Em" = "Em thích {{goi}} thôi chưa đủ, em còn muốn {{goi}} thích lại em nữa cơ~"
+
+[BAR_TALK_CHALLENGE_010_000]
+ja = "現実って、おかしいよね。"
+en = "Reality's got it all wrong, hasn't it?"
+vi = "Đời thực kỳ cục thật đấy nhỉ."
+
+[BAR_TALK_CHALLENGE_010_010]
+ja = "悪魔のわたしにはわかるのに。\nあなたの魂が、こんなにも綺麗だってこと。"
+en = "Even a demon like me can see\nhow beautiful your soul is."
+vi = "Ác quỷ như tôi còn nhìn ra được mà.\nLinh hồn của {{goi}} đẹp nhường này cơ mà."
+"Tui (kiểu 2)" = "Ác quỷ như tui còn nhìn ra nữa mà.\nLinh hồn {{goi}} đẹp dữ thần luôn."
+"Chị" = "Ác quỷ như chị còn nhìn ra được mà.\nLinh hồn của {{goi}} đẹp nhường này cơ mà."
+"Em" = "Ác quỷ như em còn nhìn ra được mà.\nLinh hồn của {{goi}} đẹp lắm lắm luôn đó~"
+
+[BAR_TALK_CHALLENGE_020_000]
+ja = "ダーリンのこと、知りたいな。ひとつわかったら、きっと、もっと知りたくなるんだろうね。"
+en = "I want to know all about you, Darling.\nI bet every little thing I learn will just make me want to know more."
+vi = "Tôi muốn biết nhiều hơn về {{goi}}. Biết một chút là lại thèm biết thêm, cho coi."
+"Tui (kiểu 2)" = "Tui muốn biết hết về {{goi}} luôn. Biết một cái là thèm biết thêm cái nữa, cho coi."
+"Chị" = "Chị muốn biết về {{goi}} nhiều hơn. Biết được chút xíu thôi là chị lại càng thèm biết thêm đấy."
+"Em" = "Em muốn biết thêm về {{goi}} cơ. Biết một chút là lại muốn biết thêm nữa, cho coi~"
+
+[BAR_TALK_CHALLENGE_020_010]
+ja = "全部わかったら？　えへへ。その全部を、大好きになりたいな。"
+en = "And once I know everything? Ehehe! I want to love every bit of it."
+vi = "Biết hết rồi thì sao hả? Hì hì. Thì tôi yêu tất tần tật luôn."
+"Tui (kiểu 2)" = "Biết hết rồi hả? Hì hì. Thì tui yêu luôn cả đống đó chứ sao."
+"Chị" = "Biết hết rồi thì sao hả? Hì hì. Thì chị yêu hết, từng chút một."
+"Em" = "Biết hết rồi thì sao hả? Hì hì. Thì em yêu hết luôn, từng chút một nha~"
+
+[BAR_TALK_CHALLENGE_030_000]
+ja = "ダーリンへの愛情、ちょっと濃すぎるかな？　でも、薄めたくないんだよね。"
+en = "Is my love for you a little too strong, Darling? I don't want to water it down, though."
+vi = "Tình cảm {{xung}} dành cho {{goi}} có đậm quá không nhỉ? Nhưng {{xung}} không muốn pha loãng đâu."
+"Tui (kiểu 2)" = "Tình tui dành cho {{goi}} có hơi đậm đặc quá hông? Mà tui hổng muốn pha loãng đâu nha."
+"Chị" = "Tình chị dành cho {{goi}} có đậm quá không nhỉ? Mà chị đâu muốn pha loãng."
+"Em" = "Tình em dành cho {{goi}} có đậm quá hông ta? Mà em hông muốn pha loãng đâu à~"
+
+[BAR_TALK_CHALLENGE_030_010]
+ja = "わたしを原液で味わって欲しいから。"
+en = "I want you to savor me undiluted."
+vi = "Vì tôi muốn {{goi}} nếm tôi nguyên chất."
+"Tui (kiểu 2)" = "Tại tui muốn {{goi}} nhâm nhi tui nguyên chất, không pha đá."
+"Chị" = "Vì chị muốn {{goi}} nếm chị nguyên chất cơ."
+"Em" = "Vì em muốn {{goi}} nếm em nguyên chất á~"
+
+[BAR_TALK_CHALLENGE_040_000]
+ja = "わたしの前では、かっこつけなくてもいいんだよ。"
+en = "You don't have to try to look cool around me, you know."
+vi = "Trước mặt tôi, {{goi}} không cần làm màu đâu."
+"Tui (kiểu 2)" = "Trước mặt tui khỏi cần làm màu nha {{goi}}."
+"Chị" = "Trước mặt chị, {{goi}} không cần làm màu đâu."
+"Em" = "Trước mặt em, {{goi}} không cần làm màu đâu mà~"
+
+[BAR_TALK_CHALLENGE_040_010]
+ja = "……かっこよく見えちゃうのは、わたしの都合だから。"
+en = "If you look cool to me anyway, that's on me."
+vi = "……Còn {{goi}} nhìn vẫn ngầu là tại tôi mê thôi mà."
+"Tui (kiểu 2)" = "……Còn {{goi}} nhìn vẫn ngầu thì tại tui mê chứ bộ."
+"Chị" = "……Còn chuyện {{goi}} trông vẫn ngầu thì tại chị mê thôi."
+"Em" = "……Còn {{goi}} nhìn vẫn ngầu là tại em mê hà~"
+
+[BAR_TALK_CHALLENGE_080_000]
+ja = "お酒は百薬の長って言うよね……。"
+en = "They call liquor the best of a hundred medicines..."
+vi = "Người ta bảo rượu là thần dược trăm bệnh nhỉ……"
+
+[BAR_TALK_CHALLENGE_080_010]
+ja = "つまり、お酒を百種類混ぜたら最強のお薬になるってことじゃない？"
+en = "So if we mix a hundred kinds of liquor, wouldn't that make the strongest medicine of all?"
+vi = "Vậy nghĩa là trộn trăm loại rượu lại thì ra thuốc mạnh nhất còn gì?"
+
+[BAR_TALK_CHALLENGE_081_000]
+ja = "わたし、ボトルキープするの得意なの。"
+en = "I'm really good at holding my liquor."
+vi = "Tôi giỏi khoản gửi chai lắm đó."
+"Tui (kiểu 2)" = "Tui gửi chai giỏi lắm nha."
+"Chị" = "Chị gửi chai giỏi lắm đấy."
+"Em" = "Em gửi chai giỏi lắm luôn á."
+
+[BAR_TALK_CHALLENGE_081_010]
+ja = "一晩で何本でも、ボトルの中身をわたしのなかに保管できちゃうから。"
+en = "I can hold any number of bottles in a single night. Every last drop, right here inside me."
+vi = "Một đêm bao nhiêu chai cũng được, tôi cất hết vào người, không sót giọt nào."
+"Tui (kiểu 2)" = "Một đêm bao nhiêu chai cũng được, tui cất hết vô trong người, không sót giọt nào."
+"Chị" = "Một đêm bao nhiêu chai cũng được, chị cất hết vào trong chị, không sót giọt nào."
+"Em" = "Một đêm bao nhiêu chai cũng được, em cất hết vào trong em, không sót giọt nào á~"
+
+[BAR_TALK_CHALLENGE_082_000]
+ja = "空きっ腹にお酒は良くないって知ってる？"
+en = "Did you know it's bad to drink on an empty stomach?"
+vi = "Biết không, uống rượu lúc bụng đói là không tốt đó?"
+
+[BAR_TALK_CHALLENGE_082_010]
+ja = "ダーリン。お酒でお腹いっぱいにしてから飲もうね。"
+en = "Let's fill up on liquor before we drink, Darling."
+vi = "{{Yeu}} ơi, mình nhồi rượu cho no bụng rồi uống tiếp nha."
+
+[BAR_TALK_CHALLENGE_083_000]
+ja = "酔いが回るって言うでしょ？"
+en = "They say a drink can make your head spin, right?"
+vi = "Người ta nói rượu vào là đầu óc quay cuồng, đúng không?"
+
+[BAR_TALK_CHALLENGE_083_010]
+ja = "反対向きにぐるぐる回れば元に戻ると思わない？"
+en = "So if you spin round and round the other way, wouldn't that undo it?"
+vi = "Vậy quay vòng vòng ngược lại thì phải trở về như cũ chứ nhỉ?"
+
+[BAR_TALK_CHALLENGE_084_000]
+ja = "ダーリン、飲みニケーションって知ってる？"
+en = "Ever heard of \"booze bonding,\" Darling?"
+vi = "{{Yeu}} ơi, {{goi}} có biết \"nhậu kết thân\" không?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, \"nhậu kết thân\" biết hông? Nhậu đâu có tình đó!"
+
+[BAR_TALK_CHALLENGE_084_010]
+ja = "つまり、飲めば飲むほど仲良し！\nじゃあ、結婚まであと何杯かな？"
+en = "The more we drink, the closer we get!\nSo how many drinks till we get married?"
+vi = "Tức là uống càng nhiều càng thân!\nVậy còn mấy ly nữa là mình cưới nhau nhỉ?"
+"Tui (kiểu 2)" = "Tức là nhậu càng nhiều càng thân!\nVậy còn mấy chầu nữa là mình cưới nhau đây?"
+
+[BAR_TALK_CHALLENGE_085_000]
+ja = "二日酔いは昨日の自分からの贈り物……。"
+en = "A hangover is a gift from yesterday's you..."
+vi = "Nôn nao sáng hôm sau là quà của chính mình hôm qua gửi tới……"
+
+[BAR_TALK_CHALLENGE_085_010]
+ja = "返品！ 返品を要求しまーす！"
+en = "Return to sender! I want a refund!"
+vi = "Trả hàng! Tôi đòi trả hàng nha!"
+"Tui (kiểu 2)" = "Trả hàng! Tui đòi hoàn tiền!"
+"Chị" = "Trả hàng! Chị đòi trả hàng nha!"
+"Em" = "Trả hàng! Em đòi trả hàng à!"
+
+[BAR_TALK_CHALLENGE_086_000]
+ja = "わたし、飲み込みが早いんだ。"
+en = "I absorb new things like a sponge."
+vi = "Tôi nuốt nhanh lắm đó."
+"Tui (kiểu 2)" = "Tui nuốt nhanh lắm nha."
+"Chị" = "Chị nuốt nhanh lắm đấy."
+"Em" = "Em nuốt nhanh lắm luôn á."
+
+[BAR_TALK_CHALLENGE_086_010]
+ja = "お酒に限るけどね！"
+en = "Only when it's liquor, though!"
+vi = "Mà chỉ riêng rượu thôi nha!"
+
+[BAR_TALK_CHALLENGE_087_000]
+ja = "乾杯！ 完敗！ もう一回乾杯！"
+en = "Toast! We're toast! One more toast!"
+vi = "Cạn ly! Cạn túi! Cạn ly thêm lần nữa!"
+"Tui (kiểu 2)" = "Dzô! Thua sạch! Dzô thêm lần nữa!"
+
+[BAR_TALK_CHALLENGE_087_010]
+ja = "負けても勝っても、乾杯できるなんて、地獄って天国だよね！"
+en = "Win or lose, we still get to toast. Hell really is Heaven!"
+vi = "Thắng hay thua gì cũng được cạn ly, Địa Ngục đúng là Thiên Đường mà!"
+"Tui (kiểu 2)" = "Thắng thua gì cũng dzô được, Địa Ngục đúng là Thiên Đường luôn!"
+
+[BAR_TALK_CHALLENGE_088_000]
+ja = "どんどこどんどこ！ どんどこどーん！"
+en = "Dum-daka dum-daka! Dum-daka duuum!"
+vi = "Tùng cắc tùng cắc! Tùng cắc tùng tùng!"
+
+[BAR_TALK_CHALLENGE_088_010]
+ja = "えへへ。なんかこう、地獄のお祭りっぽくない？"
+en = "Ehehe! Doesn't it have that Hell festival feel?"
+vi = "Hì hì. Nghe có không khí lễ hội Địa Ngục không nè?"
+
+[BAR_TALK_CHALLENGE_089_000]
+ja = "わたし、酔っても絶対に記憶なくさないんだよ！"
+en = "I never, ever black out when I'm drunk!"
+vi = "Tôi say cỡ nào cũng không bao giờ mất trí nhớ đâu nha!"
+"Tui (kiểu 2)" = "Tui xỉn cỡ nào cũng hổng bao giờ đứt phim nha!"
+"Chị" = "Chị say cỡ nào cũng tuyệt đối không mất trí nhớ đâu nha!"
+"Em" = "Em say cỡ nào cũng hông bao giờ đứt phim đâu à!"
+
+[BAR_TALK_CHALLENGE_089_010]
+ja = "なくした記憶なんて覚えてないから！"
+en = "Because I don't remember ever blacking out!"
+vi = "Tại mất rồi thì tôi nhớ kiểu gì được!"
+"Tui (kiểu 2)" = "Vì đứt phim rồi thì tui nhớ cái gì nữa mà biết đứt!"
+"Chị" = "Vì trí nhớ đã mất thì chị nhớ làm sao được!"
+"Em" = "Vì mất rồi thì em nhớ sao được hông~!"
+
+[BAR_TALK_CHALLENGE_090_000]
+ja = "お酒を飲むと、同じ話を何回もしちゃう人いるよね。"
+en = "Some people tell the same story over and over when they drink."
+vi = "Có những người uống rượu vào là kể đi kể lại một chuyện nhỉ."
+
+[BAR_TALK_CHALLENGE_090_010]
+ja = "ところでダーリン、この話何回目だろう？"
+en = "By the way, Darling, how many times have I told you this one?"
+vi = "Nhân tiện, {{yeu}}, chuyện này tôi kể mấy lần rồi ta?"
+"Tui (kiểu 2)" = "Mà {{yeu}} ơi, chuyện này tui kể mấy lần rồi ta?"
+"Chị" = "Nhân tiện, {{yeu}}, chuyện này chị kể mấy lần rồi nhỉ?"
+"Em" = "Mà {{yeu}} ơi, chuyện này em kể mấy lần rồi ta?"
+
+[BAR_TALK_CHALLENGE_091_000]
+ja = "わたしは、酔っぱらってもまっすぐ歩けるタイプなんだよ。"
+en = "I'm the sort who can walk in a straight line, even when I'm drunk."
+vi = "Tôi thuộc típ say rồi vẫn đi thẳng được đó."
+"Tui (kiểu 2)" = "Tui thuộc típ xỉn rồi vẫn đi thẳng băng nha."
+"Chị" = "Chị thuộc típ say rồi vẫn đi thẳng được đấy."
+"Em" = "Em thuộc típ say rồi vẫn đi thẳng được á."
+
+[BAR_TALK_CHALLENGE_091_010]
+ja = "でも、進行方向は選べません。ご容赦ください。"
+en = "Direction of travel cannot be selected, however. Thank you for your understanding."
+vi = "Có điều, hướng đi thì không chọn được. Xin thông cảm."
+
+[BAR_TALK_CHALLENGE_092_000]
+ja = "ダーリン、わたしたちって相性ぴったりだよね？"
+en = "We're a perfect match, aren't we, Darling?"
+vi = "{{Yeu}} ơi, hai đứa mình hợp nhau khỏi chê đúng không?"
+
+[BAR_TALK_CHALLENGE_092_010]
+ja = "だってダーリンは飲む係で、わたしも飲む係。完全分業制だね。"
+en = "You're in charge of drinking, and I'm in charge of drinking. A perfect division of labor."
+vi = "Tại {{goi}} lo khoản uống, tôi cũng lo khoản uống. Phân công hoàn hảo luôn nhỉ, {{yeu}}?"
+"Tui (kiểu 2)" = "Tại {{goi}} lo khoản nhậu, tui cũng lo khoản nhậu. Phân công hoàn hảo, khỏi ai làm gì khác!"
+"Chị" = "Vì {{goi}} lo khoản uống, chị cũng lo khoản uống. Phân công hoàn hảo luôn."
+"Em" = "Vì {{goi}} lo khoản uống, em cũng lo khoản uống. Phân công hoàn hảo luôn nè~"
+
+[BAR_TALK_CHALLENGE_093_000]
+ja = "ダーリン！　わたし、今日はもうダメかもしれない……。"
+en = "Darling! I think I might be done for tonight..."
+vi = "{{Yeu}}! Hôm nay chắc tôi gục mất rồi……"
+"Tui (kiểu 2)" = "{{Yeu}} ơi! Hôm nay chắc tui xỉu thiệt rồi……"
+"Chị" = "{{Yeu}}! Hôm nay chắc chị gục mất rồi……"
+"Em" = "{{Yeu}} ơi! Hôm nay chắc em gục mất rồi……"
+
+[BAR_TALK_CHALLENGE_093_010]
+ja = "お酒が……お酒が美味しすぎる……。これは深刻な事態かも？"
+en = "The liquor... it tastes too good... This could be serious."
+vi = "Rượu…… rượu ngon quá đi mất…… Chuyện này căng rồi đó nha?"
+"Tui (kiểu 2)" = "Rượu…… rượu ngon quá trời quá đất…… Chuyện này căng thiệt à nha?"
+
+[BAR_TALK_CHALLENGE_094_000]
+ja = "ダーリンへの愛情は、カロリーゼロ。"
+en = "My love for you has zero calories, Darling."
+vi = "Tình cảm {{xung}} dành cho {{goi}} là không calo đó."
+"Tui (kiểu 2)" = "Tình tui dành cho {{goi}} zero calo nha."
+"Chị" = "Tình chị dành cho {{goi}} không có calo đâu."
+"Em" = "Tình em dành cho {{goi}} zero calo luôn á."
+
+[BAR_TALK_CHALLENGE_094_010]
+ja = "つまり、いくら摂取しても大丈夫。無限飲み放題ってこと。"
+en = "So you can have as much as you like. An endless open bar."
+vi = "Nghĩa là nạp bao nhiêu cũng không sao. Nhậu thả ga không giới hạn luôn."
+
+[BAR_TALK_CHALLENGE_095_000]
+ja = "ダーリンのハートを射止めたいなぁ……。"
+en = "I'd love to aim straight for your heart, Darling..."
+vi = "Tôi muốn bắn trúng tim {{goi}} quá……"
+"Tui (kiểu 2)" = "Tui muốn bắn trúng tim {{goi}} ghê……"
+"Chị" = "Chị muốn bắn trúng tim {{goi}} quá……"
+"Em" = "Em muốn bắn trúng tim {{goi}} quá à……"
+
+[BAR_TALK_CHALLENGE_095_010]
+ja = "でも、あなたのハートってどこにあるんだろ？\n肝臓ならわかるんだけどなぁ。"
+en = "But where is your heart, anyway?\nI only know where to find your liver."
+vi = "Mà trái tim {{goi}} nằm ở đâu nhỉ?\nGan thì tôi biết chỗ rồi đó."
+"Tui (kiểu 2)" = "Mà tim {{goi}} nằm đâu ta?\nGan thì tui biết chỗ à nha."
+"Chị" = "Mà trái tim {{goi}} nằm ở đâu nhỉ?\nGan thì chị biết chỗ rồi đấy."
+"Em" = "Mà tim {{goi}} nằm đâu ta?\nGan thì em biết chỗ hà~"
+
+[BAR_TALK_CHALLENGE_096_000]
+ja = "酒は憂いを払う玉箒って言うんだって！"
+en = "They say liquor's a jeweled broom that sweeps your worries away!"
+vi = "Nghe nói rượu là cây chổi ngọc quét sạch ưu phiền đó!"
+
+[BAR_TALK_CHALLENGE_096_010]
+ja = "ふふ、なに言ってるのかわからないよね。"
+en = "Hee hee. No idea what that's supposed to mean, huh?"
+vi = "Hì hì, nghe chả hiểu gì đúng không?"
+
+[BAR_TALK_CHALLENGE_097_000]
+ja = "恋に落ちるのと、酔って倒れるのって、ちょっと似てるよね。"
+en = "Falling in love and falling over drunk... they're kinda similar, aren't they?"
+vi = "Phải lòng ai với say gục xuống đất, nghe cũng hơi giống nhau nhỉ."
+
+[BAR_TALK_CHALLENGE_097_010]
+ja = "どっちもダーリンのせい、ってことにしていい？"
+en = "Can I blame you for both, Darling?"
+vi = "Hai chuyện đó, tôi đổ hết cho {{goi}} được không?"
+"Tui (kiểu 2)" = "Hai vụ đó, tui đổ thừa {{goi}} hết được hông?"
+"Chị" = "Cả hai, chị đổ tại {{goi}} hết nhé?"
+"Em" = "Cả hai luôn, em đổ tại {{goi}} hết được hông á?"
+
+[BAR_TALK_CHALLENGE_099_000]
+ja = "ダーリン、わたし、お酒の悪魔を引退したらどうなるのかな？"
+en = "What would happen if I retired from being the demon of drink, Darling?"
+vi = "{{Yeu}} ơi, nếu tôi nghỉ làm ác quỷ rượu thì sẽ ra sao nhỉ?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, nếu tui giải nghệ ác quỷ rượu thì sẽ ra sao ta?"
+"Chị" = "{{Yeu}} ơi, nếu chị nghỉ làm ác quỷ rượu thì sẽ ra sao nhỉ?"
+"Em" = "{{Yeu}} ơi, nếu em nghỉ làm ác quỷ rượu thì sẽ ra sao ta?"
+
+[BAR_TALK_CHALLENGE_099_010]
+ja = "ただの女の子になっちゃう？　……えへへ、それならダーリンのお嫁さんに就職しようかな！"
+en = "Would I just be an ordinary girl? Ehehe... Then I could get a new job as your wife!"
+vi = "Thành con gái bình thường luôn hả?　……Hì hì, vậy tôi đi xin việc làm vợ của {{goi}} cho rồi!"
+"Tui (kiểu 2)" = "Thành con gái bình thường hả?　……Hì hì, vậy tui đi xin việc làm vợ của {{goi}} luôn!"
+"Chị" = "Thành cô gái bình thường hả?　……Hì hì, vậy chị đi xin làm vợ của {{goi}} luôn nhé!"
+"Em" = "Thành con gái bình thường hả?　……Hì hì, vậy em đi xin việc làm vợ của {{goi}} luôn nha!"
+
+[BAR_TALK_CHALLENGE_100_000]
+ja = "「酔生夢死」っていう四字熟語、知ってる？"
+en = "Ever heard the old saying \"Live drunk, die dreaming\"?"
+vi = "Biết thành ngữ bốn chữ \"túy sinh mộng tử\" không?"
+
+[BAR_TALK_CHALLENGE_100_010]
+ja = "酔って、夢を見て、死ぬ……。あれ？　わたしたちのデートプランと一緒じゃない？"
+en = "Get drunk, dream, die... Huh? Isn't that our date plan?"
+vi = "Say, nằm mơ, rồi chết…… Ủa? Chẳng phải giống kế hoạch hẹn hò của hai đứa mình sao?"
+
+[BAR_TALK_CHALLENGE_101_000]
+ja = "ふぁむふぁむふぁむふぁむ。"
+en = "Femme femme femme femme."
+vi = "Femme femme femme femme."
+
+[BAR_TALK_CHALLENGE_101_010]
+ja = "ふぁむ。"
+en = "Femme."
+vi = "Femme."
+
+[BAR_TALK_CHALLENGE_103_000]
+ja = "ダーリン、乾杯するときにグラスを高く掲げるのって、どうしてだろう？"
+en = "Why do people raise their glasses so high when they toast, Darling?"
+vi = "{{Yeu}} ơi, sao lúc cạn ly mình lại giơ ly cao thế nhỉ?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, sao dzô là phải giơ ly lên cao dzậy ta?"
+
+[BAR_TALK_CHALLENGE_103_010]
+ja = "あっ、わかった！　天国に見せびらかしてるんだね！　もっと高く、もっと高く！"
+en = "Oh, I know! They're showing off to Heaven! Higher, higher!"
+vi = "A, hiểu rồi! Để khoe với Thiên Đường! Cao nữa, cao nữa lên!"

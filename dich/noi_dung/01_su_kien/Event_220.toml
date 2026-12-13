@@ -1,0 +1,108 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (16 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_220_000_00]
+ja = "だが、地獄であなたの魂は強くなった。"
+en = "But your soul has grown stronger in Hell."
+vi = "Nhưng trong Địa Ngục, linh hồn của ngươi đã trở nên mạnh mẽ."
+nguoi_noi = "Linh hồn"
+
+[EVE_220_000_01]
+ja = "苦難を乗り越え、すべての「鍵」を手にいれた。"
+en = "You overcame every hardship, and obtained every Key."
+vi = "Ngươi đã vượt qua mọi gian khổ, và giành được tất cả “Chìa Khoá”."
+nguoi_noi = "Linh hồn"
+
+[EVE_220_000_02]
+ja = "地獄さえ愉しんだ魂に、怖れるものなどあるものか。"
+en = "What could a soul that found joy even in Hell have left to fear?"
+vi = "Một linh hồn đến Địa Ngục cũng thấy vui, thì còn gì đáng sợ nữa?"
+nguoi_noi = "Linh hồn"
+
+[EVE_220_CHOICE_CONTINUE]
+ja = "現実の苦しみを飲み込む"
+en = "Swallow the pain of reality"
+vi = "Nuốt trọn nỗi đau thực tại"
+nguoi_noi = "Người chơi"
+
+[EVE_220_CHOICE_END08]
+ja = "現実の苦しみを恐れる"
+en = "Fear the pain of reality"
+vi = "Sợ hãi nỗi đau thực tại"
+nguoi_noi = "Người chơi"
+
+[EVE_220_000]
+ja = "あれ。嘘。どうして。ダーリンの魂じゃ、\n耐えきれないはずなのに。"
+en = "Huh. No way. Why? Your soul, Darling,\nshould never have been able to withstand the memories of reality."
+vi = "Hả? Không thể nào…… Sao lại thế được. Linh hồn của {{goi}}\nđáng lẽ phải chịu không nổi mới đúng chứ."
+"Tui (kiểu 2)" = "Hả? Xạo hả. Sao được ta. Linh hồn của {{goi}}\nđáng lẽ chịu hổng nổi mới đúng chứ."
+"Em" = "Hả? Không thể nào. Sao lại vậy. Linh hồn của {{goi}}\nđáng lẽ hông chịu nổi mới phải chứ."
+
+[EVE_220_010]
+ja = "……ダーリン。痩せ我慢でこらえちゃうなんて、\nちょっと、強くなりすぎちゃったね……。"
+en = "Darling... Gritting your teeth and toughing it out like that...\nYou've gotten a little too strong..."
+vi = "……{{Yeu}} ơi. Cắn răng gồng mà chịu được cỡ này,\nmạnh hơi quá rồi đó nha……"
+"Tui (kiểu 2)" = "……{{Yeu}} à. Cắn răng gồng mà chịu được cỡ này,\nmạnh hơi quá rồi đó……"
+"Em" = "……{{Yeu}} ơi. Cắn răng gồng mà chịu được thế này,\n{{goi}} mạnh hơi quá rồi……"
+
+[EVE_220_020]
+ja = "だけど、うん。わかるよ。あなたの苦しみと痛みは。\n今だって、現実のことを考えるだけで吐きそうなほどしんどいはず。"
+en = "But yeah, I understand your suffering and pain.\nEven now, just thinking about reality must make you sick enough to throw up."
+vi = "Nhưng mà, ừ. {{Xung}} hiểu mà, nỗi khổ và nỗi đau của {{goi}} ấy.\nNgay lúc này, chỉ cần nghĩ tới đời thực thôi chắc cũng mệt tới muốn ói rồi."
+"Tui (kiểu 2)" = "Nhưng mà, ừ. Tui hiểu mà, cái khổ với cái đau của {{goi}} đó.\nNgay bây giờ, chỉ nghĩ tới đời thực thôi chắc cũng mệt tới mức muốn ói rồi."
+"Em" = "Nhưng mà, ừ. Em hiểu nỗi khổ và nỗi đau của {{goi}} mà.\nBây giờ chỉ nghĩ đến thực tại thôi chắc cũng mệt đến muốn ói rồi."
+
+[EVE_220_025]
+ja = "大丈夫"
+en = "I'm okay."
+vi = "Tôi ổn."
+nguoi_noi = "Người chơi"
+
+[EVE_220_030]
+ja = "嘘つき。\nお酒に逃げないと耐えられないくらい、辛いくせに。"
+en = "Liar.\nIt hurts so much you can't bear it without running to the bottle."
+vi = "Đồ nói dối.\nKhổ tới mức không trốn vào rượu là không chịu nổi, mà còn bày đặt."
+"Tui (kiểu 2)" = "Xạo.\nKhổ tới mức không trốn vô rượu là không chịu nổi, mà còn bày đặt."
+"Em" = "Nói dối.\nKhổ đến mức không trốn vào rượu thì hông chịu nổi mà."
+
+[EVE_220_035]
+ja = "無理してる"
+en = "I'm pushing myself."
+vi = "Tôi đang gắng gượng."
+nguoi_noi = "Người chơi"
+
+[EVE_220_040]
+ja = "そう、だよね。"
+en = "Yeah... I thought so."
+vi = "Ừ… biết ngay mà."
+"Em" = "Ừm… em biết mà."
+
+[EVE_220_050]
+ja = "強いあなたも好きだけど、\n無理をしてるあなたを見るのはキライ。"
+en = "I like you when you're strong,\nbut I hate seeing you push yourself so hard."
+vi = "{{Xung}} thích {{goi}} lúc ngầu ngầu đó,\nmà ghét nhất là thấy {{goi}} gồng quá sức."
+"Tui (kiểu 2)" = "Tui thích {{goi}} lúc ngầu lòi,\nnhưng ghét thấy {{goi}} gồng quá sức."
+"Chị" = "Chị thích {{goi}} lúc mạnh mẽ,\nnhưng ghét nhìn {{goi}} gắng gượng quá sức."
+"Em" = "Em thích {{goi}} lúc mạnh mẽ,\nnhưng ghét thấy {{goi}} gắng gượng lắm á."
+
+[EVE_220_060]
+ja = "だから……。"
+en = "So..."
+vi = "Cho nên……"
+
+[EVE_220_070]
+ja = "さっき飲ませたのも含めて\nぜ～んぶ地獄のお酒で洗い流そっか。"
+en = "Including that stuff I just made you drink,\nlet's wash it aaall away with Hell's liquor."
+vi = "Tính luôn cả thứ vừa nãy {{xung}} cho {{goi}} uống,\nmình rửa trôi hếếết bằng Rượu Địa Ngục nha."
+"Tui (kiểu 2)" = "Tính luôn đống vừa nãy tui ép {{goi}} nốc,\ntụi mình xối sạch sành sanh bằng Rượu Địa Ngục luôn hén."
+"Em" = "Cả thứ vừa nãy em cho {{goi}} uống nữa,\nmình rửa trôi tất tần tật bằng Rượu Địa Ngục nha."
+
+[EVE_220_080]
+ja = "さぁ、ダーリン。地獄のお酒で、救われよう？"
+en = "Come on, Darling. Let Hell's liquor save you, okay?"
+vi = "Nào, {{yeu_tan}} của {{xung}}. Để Rượu Địa Ngục cứu {{goi}} nha?"
+"Tui (kiểu 2)" = "Nào {{yeu}} của tui, để Rượu Địa Ngục cứu {{goi}} nha?"
+"Em" = "Nào, {{yeu}} ơi. Để Rượu Địa Ngục cứu {{goi}} nha?"

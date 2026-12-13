@@ -1,0 +1,237 @@
+# Ngữ cảnh: Vật phẩm, ghi chú (MEMO).
+# Người nói chủ yếu: giao diện
+# Nguồn trong game: DA_LocalizeTextData_Item (38 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SYS_00KEY_01_00]
+ja = "白銀の鍵"
+en = "Silver Key"
+vi = "Chìa Khoá Bạc"
+nguoi_noi = "Hệ thống"
+
+[SYS_00KEY_01_01]
+ja = "罪なる鍵。地獄を開け、地獄を閉じるもの。"
+en = "Key of Sin. Opens and closes Hell."
+vi = "Chìa khoá của Tội. Thứ mở Địa Ngục, và cũng là thứ đóng Địa Ngục lại."
+nguoi_noi = "Hệ thống"
+
+[SYS_00KEY_02_00]
+ja = "黄金の鍵"
+en = "Golden Key"
+vi = "Chìa Khoá Vàng"
+nguoi_noi = "Hệ thống"
+
+[SYS_00KEY_02_01]
+ja = "赦しの鍵。地獄を開け、地獄を閉じるもの。"
+en = "Key of Absolution. Opens and closes Hell."
+vi = "Chìa khoá của Sự Tha Thứ. Thứ mở Địa Ngục, và cũng là thứ đóng Địa Ngục lại."
+nguoi_noi = "Hệ thống"
+
+[SYS_00KEY_03_00]
+ja = "女神の欠片"
+en = "Goddess Fragment"
+vi = "Mảnh Nữ Thần"
+nguoi_noi = "Hệ thống"
+
+[SYS_00KEY_03_01]
+ja = "母なる存在の鍵。悪魔を閉ざし、女神を開けるもの。"
+en = "Key of the Mother. Seals the demon and opens the Goddess."
+vi = "Chìa khoá của Người Mẹ. Thứ phong ấn ác quỷ và mở ra nữ thần."
+nguoi_noi = "Hệ thống"
+
+[SYS_MEMO_000_TITLE]
+ja = "ダレカのメモ"
+en = "Someone's Notes"
+vi = "Ghi Chú Của Ai Đó"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_000_TEXT]
+ja = "ダレカ。あるいは私か。\nこのメモを見ているパンデモニウムを訪れた魂よ。\n私の――私たちの発見を、このメモに残す。\nだからどうか、オマエが今度こそ、この地獄から解放されることを願う。"
+en = "Someone. Or perhaps myself.\nTo the soul who has come to Pandemonium and is reading this note:\nI leave my discoveries—our discoveries—here.\nI can only hope that this time, you will be freed from this Hell."
+vi = "Ai đó. Hoặc có lẽ là chính tôi.\nHỡi linh hồn đã đặt chân đến Pandemonium và đang đọc những dòng này.\nTôi để lại đây những điều tôi phát hiện, hay đúng hơn, những điều chúng ta phát hiện.\nVậy nên xin hãy để lần này, ngươi được giải thoát khỏi Địa Ngục."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_010_TITLE]
+ja = "扉"
+en = "The Door"
+vi = "Cánh Cửa"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_010_TEXT]
+ja = "バーの入口の扉は、内側から鍵がかけられている。\n「黄金」と「白銀」。\nふたつの鍵を手に入れることで、外に出られる。"
+en = "The bar's entrance is locked from the inside.\nGold and silver.\nFind both keys, and you can get out."
+vi = "Cửa vào quán bar bị khoá từ bên trong.\n“Vàng” và “Bạc”.\nCó đủ hai chiếc chìa khoá thì mới ra ngoài được."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_020_TITLE]
+ja = "うさぎ"
+en = "Bunny"
+vi = "Thỏ"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_020_TEXT]
+ja = "黒いうさぎだ。\nパンデモニウムにいるのだから、悪魔なのかもしれない。\nだが、あくまでも、うさぎだ。\n\n「地獄のお酒」が大好物らしい。\n二度目の生があるのなら、こういう、小さくてかわいいやつになりたいものだ。"
+en = "A black bunny.\nSince it's in Pandemonium, it might be a demon.\nBut whatever the devil it is, it's still a bunny.\n\nIt seems especially fond of Hell's liquor.\nIf I get a second life, I'd like to be something small and cute like this."
+vi = "Một con thỏ đen.\nĐã ở Pandemonium thì biết đâu nó là ác quỷ.\nNhưng dù là gì đi nữa, nó vẫn chỉ là một con thỏ.\n\nHình như nó cực kỳ mê “Rượu Địa Ngục”.\nNếu có kiếp sau, tôi muốn làm một sinh vật nhỏ bé đáng yêu như thế này."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_030_TITLE]
+ja = "トイレ"
+en = "The Restroom"
+vi = "Nhà Vệ Sinh"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_030_TEXT]
+ja = "奥の扉は、トイレに続いている。\n急勾配の階段を降りなくてはいけない。\n戻ってくるときも、もちろんこの階段を登らなければいけない。\n\n限界値を大きく超えて飲みすぎると、足を踏み外して、死んでしまうかもしれない。"
+en = "The door at the back leads to the restroom.\nYou have to go down a steep flight of stairs.\nNaturally, you have to climb those same stairs on the way back.\n\nDrink too far beyond your limit, and you might miss a step and die."
+vi = "Cánh cửa phía trong dẫn đến nhà vệ sinh.\nPhải đi xuống một cầu thang rất dốc.\nĐương nhiên, lúc quay lại cũng phải leo lên chính cầu thang này.\n\nUống vượt xa giới hạn thì có thể hụt chân mà chết."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_040_TITLE]
+ja = "ファム・スール"
+en = "Femme Soule"
+vi = "Femme Soule"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_040_TEXT]
+ja = "お酒の悪魔。\n彼女はパンデモニウムを訪れたニンゲンに「地獄のお酒」を飲ませて、魂を吐かせる。\nニンゲンの魂を地獄に縛りつけるために。\n現実を生きる苦しみから、解放するために。"
+en = "The demon of drink.\nShe makes the humans who visit Pandemonium drink Hell's liquor and puke up their souls.\nTo bind their souls to Hell.\nTo free them from the pain of living in reality."
+vi = "Ác quỷ của rượu.\nCô ép những con người ghé Pandemonium uống “Rượu Địa Ngục” để họ nôn cả linh hồn ra.\nĐể trói linh hồn con người vào Địa Ngục.\nĐể giải thoát họ khỏi nỗi khổ phải sống giữa đời thực."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_050_TITLE]
+ja = "ダーリン"
+en = "Darling"
+vi = "Darling"
+nguoi_noi = "Ghi chú"
+ghi_chu = "Darling giữ nguyên làm tên mục (không dùng biến) vì là tên gọi riêng trong ghi chú."
+
+[SYS_MEMO_050_TEXT]
+ja = "ファム・スールが探し求めているとくべつな魂。\n運命で、深く、結びついているという。\n\nオマエがそうであるなら、哀れに思う。\n彼女はきっと、オマエをあきらめないだろう。"
+en = "The special soul Femme Soule has been searching for.\nThe two are said to be deeply bound by fate.\n\nIf that is you, I pity you.\nShe will surely never give up on you."
+vi = "Linh hồn đặc biệt mà Femme Soule đang tìm kiếm.\nNghe nói số phận đã gắn kết hai người rất sâu đậm.\n\nNếu ngươi chính là người đó, tôi thương hại ngươi.\nCô ấy chắc chắn sẽ không buông tha ngươi đâu."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_060_TITLE]
+ja = "パンデモニウム"
+en = "Pandemonium"
+vi = "Pandemonium"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_060_TEXT]
+ja = "お酒は悪魔。だから、バーであるここは万魔殿だ。\n酔って、魂ごとすべてを吐き出す場所。\nここには絶望がない。だが、未来もない。"
+en = "Liquor is a demon. So this bar is a gathering place for demons. Pandemonium.\nA place to get drunk and puke everything out, soul and all.\nThere is no despair here. But there is no future, either."
+vi = "Rượu là ác quỷ. Nên quán bar này chính là nơi vạn ma tụ hội, Pandemonium.\nNơi người ta say, rồi nôn ra tất cả, cả linh hồn.\nỞ đây không có tuyệt vọng. Nhưng cũng chẳng có tương lai."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_070_TITLE]
+ja = "魂"
+en = "Souls"
+vi = "Linh Hồn"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_070_TEXT]
+ja = "このバーに訪れる魂は、現実からの救いを求めている。\n苦痛、飢餓、貧困、嫉妬、葛藤、退屈。\n満たされない。お酒でしか紛らわせられない。\nそういう痛みを抱えている。\n\nわかるはずだ。オマエも、そのひとりなのだから。"
+en = "The souls who visit this bar seek salvation from reality.\nPain, hunger, poverty, envy, conflict, boredom.\nA void that cannot be filled. Only numbed by drink.\nThat is the pain they carry.\n\nYou should understand. You are one of them."
+vi = "Những linh hồn ghé quán bar này đều đang tìm sự cứu rỗi khỏi đời thực.\nĐau đớn, đói khát, nghèo túng, đố kỵ, giằng xé, buồn chán.\nChẳng bao giờ thấy đủ. Chỉ có rượu mới làm khuây khoả.\nHọ mang trong mình những nỗi đau như thế.\n\nHẳn ngươi hiểu. Vì ngươi cũng là một trong số họ."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_080_TITLE]
+ja = "地獄"
+en = "Hell"
+vi = "Địa Ngục"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_080_TEXT]
+ja = "地獄は頭のなかにある。このパンデモニウムだって。\nだから、誰も、地獄からは逃れられない。\n\n地獄は自らの内側に閉じ込めるしかないのだ。\nだから、その鍵は自らの内側にしか存在しない。"
+en = "Hell is inside your head. Even Pandemonium is.\nThat is why no one can escape Hell.\n\nThe only choice is to lock Hell away inside yourself.\nThat is why the key exists only within yourself."
+vi = "Địa Ngục nằm trong đầu mỗi người. Cả Pandemonium này cũng vậy.\nNên chẳng ai thoát khỏi Địa Ngục được.\n\nChỉ còn cách nhốt Địa Ngục vào bên trong chính mình.\nVì thế, chìa khoá của nó chỉ tồn tại bên trong chính mình."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_090_TITLE]
+ja = "絵画"
+en = "Paintings"
+vi = "Những Bức Tranh"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_090_TEXT]
+ja = "パンデモニウムには数多の絵画がある。\nその大半は、酒にまつわるものだ。\n\nだが、とある３枚だけは異なる。"
+en = "Pandemonium has countless paintings.\nMost of them concern liquor.\n\nBut three particular paintings are different."
+vi = "Pandemonium có vô số bức tranh.\nPhần lớn đều liên quan đến rượu.\n\nNhưng có đúng ba bức thì khác."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_100_TITLE]
+ja = "呪われた魂"
+en = "Cursed Soul"
+vi = "Linh Hồn Bị Nguyền"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_100_TEXT]
+ja = "地獄においてなお、救いようのない魂。\n\nちからと引き換えに、魂を蝕まれる。"
+en = "Souls beyond saving, even in Hell.\n\nIn exchange for power, your soul is eaten away."
+vi = "Những linh hồn không thể cứu vớt, ngay cả ở Địa Ngục.\n\nĐổi lấy sức mạnh, linh hồn bị gặm mòn dần."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_110_TITLE]
+ja = "鍵"
+en = "Key"
+vi = "Chìa Khoá"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_110_TEXT]
+ja = "扉を開けたいなら、２本。\n地獄を閉ざしたいなら、３本。\n\nファム・スールの語った言葉だが、その意味はわからない。"
+en = "Two keys if you want to open the door.\nThree if you want to close Hell.\n\nFemme Soule said these words, but I do not know what they mean."
+vi = "Muốn mở cửa thì cần 2 chiếc.\nMuốn đóng Địa Ngục thì cần 3 chiếc.\n\nĐó là lời Femme Soule đã nói, nhưng tôi không hiểu ý nghĩa của nó."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_120_TITLE]
+ja = "ファム・スールの秘密"
+en = "Femme Soule's Secret"
+vi = "Bí Mật Của Femme Soule"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_120_TEXT]
+ja = "バーカウンターの奥にある部屋には、ファム・スールの秘密が隠されているらしい。\n\n彼女の限界値を大きく超えて酔わせることができれば……。\nオマエがダーリンであれば……。\n\nあの部屋に入る機会を見つけられるかもしれない。"
+en = "It seems Femme Soule's secret is hidden in the room behind the bar counter.\n\nIf you can get her drunk far beyond her limit...\nIf you are her Darling...\n\nYou might find a chance to enter that room."
+vi = "Nghe nói căn phòng phía sau quầy bar giấu bí mật của Femme Soule.\n\nNếu chuốc cô say vượt xa giới hạn của cô……\nNếu ngươi là Darling của cô……\n\nBiết đâu sẽ có cơ hội bước vào căn phòng đó."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_130_TITLE]
+ja = "ファム・スールのメモ"
+en = "Femme Soule's Note"
+vi = "Ghi Chú Của Femme Soule"
+nguoi_noi = "Femme"
+
+[SYS_MEMO_130_TEXT]
+ja = "おはよう、ダーリン。\n良い夢、見れたね。"
+en = "Good morning, Darling.\nYou had sweet dreams, didn't you?"
+vi = "Chào buổi sáng, {{yeu}}.\n{{Goi}} đã mơ một giấc mơ đẹp rồi nhỉ."
+nguoi_noi = "Femme"
+"Tui (kiểu 2)" = "Dậy rồi hả, {{yeu}}.\nNgủ ngon ghê há, mơ đẹp dữ chưa."
+"Chị" = "Chào buổi sáng, {{yeu}}.\nNgủ ngon nhé, mơ đẹp rồi đúng không nào."
+"Em" = "Chào buổi sáng, {{yeu}} ơi.\n{{Goi}} mơ đẹp lắm đúng hông, hì hì."
+
+[SYS_MEMO_140_TITLE]
+ja = "女神の欠片"
+en = "Goddess Fragment"
+vi = "Mảnh Nữ Thần"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_140_TEXT]
+ja = "彼女が女神だったころのちから。\nファム・スールの奥底に眠る。\n\n悪魔としての彼女のちからを封印する、三本目の鍵。\n「色欲」のちからでのみ、吐き出させることができる。"
+en = "The power she had when she was a goddess.\nIt slumbers deep within Femme Soule.\n\nThe third key, which seals away her demonic power.\nOnly the power of Lust can make her puke it up."
+vi = "Sức mạnh của cô khi còn là nữ thần.\nNgủ yên sâu trong Femme Soule.\n\nChiếc chìa khoá thứ ba, phong ấn sức mạnh ác quỷ của cô.\nChỉ có sức mạnh của “Dục Vọng” mới khiến cô nôn nó ra."
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_150_TITLE]
+ja = "色欲の魂"
+en = "Lustful Soul"
+vi = "Linh Hồn Dục Vọng"
+nguoi_noi = "Ghi chú"
+
+[SYS_MEMO_150_TEXT]
+ja = "ファム・スールとの秘事により「色欲の魂」が解放された。\n「セーブデータ削除」をしない限り、探索時に「色欲の魂」が出現する。"
+en = "Your secret tryst with Femme Soule has unlocked the Lustful Soul.\nFrom now on, the Lustful Soul will appear during exploration unless you reset your save data."
+vi = "Nhờ chuyện riêng tư với Femme Soule, “Linh Hồn Dục Vọng” đã được giải phóng.\nTrừ khi “Xoá dữ liệu lưu”, “Linh Hồn Dục Vọng” sẽ xuất hiện khi khám phá."
+nguoi_noi = "Ghi chú"

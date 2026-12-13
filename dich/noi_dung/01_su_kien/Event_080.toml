@@ -1,0 +1,13 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (1 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_080_000]
+ja = "うぅ……さすがに、ちょっと飲みすぎちゃったみたい。\n奥の部屋にいるから、準備ができたら声をかけてね……。"
+en = "Ugh... I think I had a little too much to drink this time.\nI'll be in the back room, so call for me when you're ready..."
+vi = "Hức…… Chắc tôi uống hơi lố rồi.\nTôi ở phòng trong nha, chuẩn bị xong thì gọi tôi……"
+"Tui (kiểu 2)" = "Hự…… Chắc tui nhậu hơi lố rồi.\nTui ở phòng trong, sẵn sàng thì hú tui nha……"
+"Chị" = "Hức…… Chắc là chị uống hơi quá chén thật rồi.\nChị ở phòng trong, chuẩn bị xong thì gọi chị nhé……"
+"Em" = "Hức…… Chắc là em uống hơi quá chén rồi.\nEm ở phòng trong, chuẩn bị xong thì gọi em nha……"

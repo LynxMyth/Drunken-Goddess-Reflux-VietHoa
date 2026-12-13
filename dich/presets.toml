@@ -1,0 +1,174 @@
+# ============================================================================
+#  PRESET XƯNG HÔ
+#  Hai nhóm: femme (Femme tự xưng) và player (Femme coi người chơi là ai).
+#  Khi chơi, mỗi nhóm chọn đúng 1 preset.
+#
+#  - Tên preset (trong ngoặc kép) dùng y hệt trong file nội dung, ví dụ  "Chị + P-Fem" = "..."
+#    Không phân biệt hoa/thường và khoảng trắng.
+#  - mo_ta    : mô tả giọng điệu, để AI dịch hiểu.
+#  - ten_ngan : tên ngắn hiện trong menu Ngôn ngữ của game.
+#  - ke_thua  : preset "cha". Câu/biến nào không viết riêng cho preset con thì lấy của cha.
+#  - thay_tu  : thay từ trong câu lấy từ preset cha (chỉ thay nguyên từ, phân biệt hoa/thường).
+#               Không áp cho dòng có nguoi_noi không phải Femme (vd nguoi_noi = "Người chơi").
+#  - tranh_lap: true -> trong cùng 1 dòng, nếu tên/từ gọi đã xuất hiện thì lần sau dùng giá trị của preset cha.
+#  - Các khoá còn lại là BIẾN, dùng trong câu bằng {{tên}}  ({{Tên}} = viết hoa chữ đầu).
+#    Biến {{ten}} = tên người chơi, nhập trong bộ chọn (dùng cho P-Neu/Custom).
+#
+#  Biến gọi thay "Darling" theo sắc thái (chỉ Tôi + P-Fem là khác nhau, còn lại = {{yeu}}):
+#    {{yeu}}        lúc đùa vui / mặc định      (Tôi + P-Fem: "tình yêu")
+#    {{yeu_tan}}    lúc tán tỉnh, lả lơi        (Tôi + P-Fem: "người đẹp")
+#    {{yeu_nghiem}} lúc nghiêm túc, trịnh trọng (Tôi + P-Fem: "quý cô")
+#
+#  Bảng [to_hop."Femme + Player"] định nghĩa biến theo CẶP (vai vế tuỳ theo Femme).
+#  Thứ tự ưu tiên: riêng của preset con > cặp > từng preset > cha.
+# ============================================================================
+
+[femme]
+_ten_nhom = "Femme tự xưng"
+
+[femme."Tôi"]
+ten_ngan = "Tôi"
+mo_ta = "Femme xưng 'tôi'. Bám sát tính cách gốc nhưng nói tự nhiên như ở quầy bar: ngọt, tinh nghịch, lả lơi, thỉnh thoảng rợn người. Không văn vẻ, không trang trọng."
+xung = "tôi"
+
+[femme."Tui (kiểu 1)"]
+ten_ngan = "Tui1"
+mo_ta = "Y HỆT ngữ điệu preset 'Tôi', chỉ đổi 'tôi' thành 'tui'. Thường KHÔNG cần viết câu riêng."
+ke_thua = "Tôi"
+thay_tu = { "tôi" = "tui", "Tôi" = "Tui", "TÔI" = "TUI" }
+xung = "tui"
+
+[femme."Tui (kiểu 2)"]
+ten_ngan = "Tui2"
+mo_ta = "Xưng 'tui', localize hướng NGHỊCH NGỢM: lầy, trêu chọc, dùng tiếng lóng / khẩu ngữ Việt, có thể đổi câu đùa cho hợp văn hoá."
+xung = "tui"
+
+[femme."Chị"]
+ten_ngan = "Chị"
+mo_ta = "Femme xưng 'chị', đàn chị lả lơi, chiều chuộng và trêu người chơi như đứa em."
+xung = "chị"
+
+[femme."Em"]
+ten_ngan = "Em"
+mo_ta = "Femme xưng 'em', ngọt ngào, nũng nịu, bám người chơi."
+xung = "em"
+
+[player]
+_ten_nhom = "Người chơi"
+
+[player."P-Fem"]
+ten_ngan = "Fem"
+mo_ta = "Người chơi là nữ (she/her). Vai vế tuỳ preset Femme (xem bảng to_hop)."
+yeu_tan = "{{yeu}}"
+yeu_nghiem = "{{yeu}}"
+
+[player."P-Masc"]
+ten_ngan = "Masc"
+mo_ta = "Người chơi là nam (he/him). Vai vế tuỳ preset Femme (xem bảng to_hop)."
+yeu_tan = "{{yeu}}"
+yeu_nghiem = "{{yeu}}"
+
+[player."P-Neu"]
+ten_ngan = "Neu"
+mo_ta = "Không xác định giới tính (they/them). Tránh từ chỉ giới; vai vế tuỳ preset Femme."
+yeu_tan = "{{yeu}}"
+yeu_nghiem = "{{yeu}}"
+
+[player."P-Neu/Custom"]
+ten_ngan = "Tên"
+mo_ta = "Như P-Neu nhưng ƯU TIÊN GỌI TÊN người chơi: thay vì 'cậu bao nhiêu tuổi' thì '{{ten}} bao nhiêu tuổi'."
+ke_thua = "P-Neu"
+tranh_lap = true          # trong 1 dòng, đã gọi tên rồi thì lần sau dùng cách gọi của P-Neu
+goi = "{{ten}}"
+yeu = "{{ten}}"
+
+# --- Bốn preset GIỮ NGUYÊN chữ "Darling" (Kiểu 4/5/6, Gọi tên 2) ---
+# Giống Kiểu 1/2/3/Gọi tên, chỉ khác: lời gọi thân mật ({{yeu}}, {{yeu_tan}}, {{yeu_nghiem}}) luôn là "Darling".
+[player."P-Fem-D"]
+ten_ngan = "Kiểu 4"
+mo_ta = "Như Kiểu 1, nhưng Femme gọi bạn là “Darling”."
+ke_thua = "P-Fem"
+yeu = "Darling"
+yeu_tan = "Darling"
+yeu_nghiem = "Darling"
+
+[player."P-Masc-D"]
+ten_ngan = "Kiểu 5"
+mo_ta = "Như Kiểu 2, nhưng Femme gọi bạn là “Darling”."
+ke_thua = "P-Masc"
+yeu = "Darling"
+yeu_tan = "Darling"
+yeu_nghiem = "Darling"
+
+[player."P-Neu-D"]
+ten_ngan = "Kiểu 6"
+mo_ta = "Như Kiểu 3, nhưng Femme gọi bạn là “Darling”."
+ke_thua = "P-Neu"
+yeu = "Darling"
+yeu_tan = "Darling"
+yeu_nghiem = "Darling"
+
+[player."P-Neu/Custom-D"]
+ten_ngan = "Tên·D"
+mo_ta = "Như Gọi tên (đại từ thay bằng tên bạn), nhưng lời gọi thân mật vẫn là “Darling”."
+ke_thua = "P-Neu"
+tranh_lap = true
+goi = "{{ten}}"
+yeu = "Darling"
+yeu_tan = "Darling"
+yeu_nghiem = "Darling"
+
+# ----------------------------------------------------------------------------
+#  BIẾN THEO CẶP  (gợi ý ban đầu, sửa tuỳ ý)
+#  goi : Femme gọi người chơi        yeu : thay cho "Darling" (ダーリン)
+#  Tui (kiểu 1) tự lấy theo cặp của "Tôi".
+# ----------------------------------------------------------------------------
+[to_hop."Tôi + P-Fem"]
+goi = "cô"
+yeu = "người đẹp"          # thân mật/đùa (chủ dự án: bớt "tình yêu" vì nghe ngang)
+yeu_tan = "người đẹp"      # tán tỉnh
+yeu_nghiem = "quý cô"      # lúc nghiêm túc thật sự (trầm lắng, thành thật, kết thúc buồn)
+
+[to_hop."Tôi + P-Masc"]
+goi = "anh"
+yeu = "tình yêu"
+
+[to_hop."Tôi + P-Neu"]
+goi = "cậu"
+yeu = "tình yêu"
+
+[to_hop."Tui (kiểu 2) + P-Fem"]
+goi = "bà"
+yeu = "cục cưng"
+
+[to_hop."Tui (kiểu 2) + P-Masc"]
+goi = "ông"
+yeu = "cục cưng"
+
+[to_hop."Tui (kiểu 2) + P-Neu"]
+goi = "bồ"
+yeu = "cục cưng"
+
+[to_hop."Chị + P-Fem"]
+goi = "em"
+yeu = "cưng"
+
+[to_hop."Chị + P-Masc"]
+goi = "em"
+yeu = "cưng"
+
+[to_hop."Chị + P-Neu"]
+goi = "em"
+yeu = "cưng"
+
+[to_hop."Em + P-Fem"]
+goi = "chị"
+yeu = "chị yêu"
+
+[to_hop."Em + P-Masc"]
+goi = "anh"
+yeu = "anh yêu"
+
+[to_hop."Em + P-Neu"]
+goi = "cậu"
+yeu = "cưng"

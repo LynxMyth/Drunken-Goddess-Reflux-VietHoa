@@ -1,0 +1,79 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (13 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_240_000]
+ja = "ダーリン。あなたの魂は強くなった。"
+en = "Darling, your soul has grown strong."
+vi = "{{Yeu}} à. Linh hồn của {{goi}} mạnh lên rồi đó."
+"Tui (kiểu 2)" = "{{Yeu}} à. Linh hồn {{goi}} mạnh lên rồi đó."
+
+[EVE_240_010]
+ja = "現実のつらさに抗えるくらいに。\n地獄のお酒じゃ、酔って、死ねないくらいに。"
+en = "Strong enough to resist the pain of reality.\nSo strong that Hell's liquor can't get you drunk enough to die."
+vi = "Mạnh tới mức chống lại được nỗi khổ ngoài đời.\nMạnh tới mức Rượu Địa Ngục cũng không làm {{goi}} say chết được nữa."
+"Tui (kiểu 2)" = "Mạnh tới mức cưỡng lại được nỗi khổ đời thực.\nMạnh tới mức Rượu Địa Ngục cũng hổng làm {{goi}} xỉn tới chết nổi."
+
+[EVE_240_020]
+ja = "あなたはもう、\nわたしなんかいなくても、生きていける。"
+en = "You can go on living now,\neven without someone like me."
+vi = "{{Goi}} giờ có thể sống tiếp rồi,\ndù chẳng có một người như {{xung}} ở bên."
+
+[EVE_240_030]
+ja = "ううん。わたしなんかがいないほうが、\nあなたは健やかに生きていける。"
+en = "No. Without someone like me around,\nyou can live a healthier life."
+vi = "Không đâu…… Không có {{xung}} bên cạnh,\n{{goi}} sẽ sống khoẻ mạnh hơn nhiều."
+
+[EVE_240_040]
+ja = "……。"
+en = "..."
+vi = "……"
+
+[EVE_240_050]
+ja = "あなたの運命はあなたのもの。\n悪魔は、ニンゲンの自由意志を尊ぶから。"
+en = "Your fate belongs to you.\nDemons respect the free will of humans."
+vi = "Số của {{goi}} là của {{goi}}, {{goi}} tự quyết lấy.\nÁc quỷ vốn tôn trọng ý chí tự do của loài người mà."
+
+[EVE_240_060]
+ja = "パンデモニウム。わたしたちの地獄。"
+en = "Pandemonium. Our Hell."
+vi = "Pandemonium. Địa Ngục của tụi mình."
+
+[EVE_240_070]
+ja = "物語の結末――わたしたちの運命は、\nせっかくだからグラスで選ばない？"
+en = "The end of our story—our fate—\nwhy not decide it by choosing a glass?"
+vi = "Cái kết của câu chuyện――số của tụi mình――\nđã tới nước này, chọn bằng ly rượu luôn cho đáng nhớ nhé?"
+"Tui (kiểu 2)" = "Cái kết của câu chuyện――số phận tụi mình――\nhay là chọn bằng ly rượu cho đã đời hén?"
+
+[EVE_240_CHOICE_CLOSE]
+ja = "地獄を閉じる"
+en = "Close Hell"
+vi = "Đóng cửa Địa Ngục"
+nguoi_noi = "Người chơi"
+
+[EVE_240_CHOICE_CONTINUE]
+ja = "乾杯を続ける"
+en = "Keep Toasting"
+vi = "Tiếp tục cạn ly"
+nguoi_noi = "Người chơi"
+
+[EVE_240_080]
+ja = "ほんとうに、その選択でいいの？"
+en = "Are you really sure about that choice?"
+vi = "Thật sự chọn vậy được hả?"
+"Tui (kiểu 2)" = "Chọn vậy thiệt hả?"
+"Em" = "{{Goi}} chắc với lựa chọn đó thiệt hông?"
+
+[EVE_240_CHOICE_YES]
+ja = "問題ない"
+en = "I'm sure."
+vi = "Không vấn đề gì"
+nguoi_noi = "Người chơi"
+
+[EVE_240_CHOICE_NO]
+ja = "考え直す"
+en = "Let me think it over."
+vi = "Nghĩ lại đã"
+nguoi_noi = "Người chơi"

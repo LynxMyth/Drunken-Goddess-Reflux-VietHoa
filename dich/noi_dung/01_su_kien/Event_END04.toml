@@ -1,0 +1,23 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (3 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END04_000]
+ja = "おろろろろろろろろろ。"
+en = "Bleeeeeeeurgh..."
+vi = "Ọe ọe ọe ọe ọe ọe."
+
+[EVE_END04_010]
+ja = "ふぅ。"
+en = "Phew."
+vi = "Phù."
+
+[EVE_END04_020]
+ja = "ダーリン。おはようは、乾杯からだよ？"
+en = "Darling! Every good morning starts with saying cheers, you know?"
+vi = "Chào buổi sáng thì phải bắt đầu bằng một ly chứ, {{yeu}}?"
+"Tui (kiểu 2)" = "{{Yeu}} của {{xung}} ơi, sáng ra là phải dzô một ly đã chứ!"
+"Chị" = "{{Yeu}} của {{xung}} ơi, chào buổi sáng là phải cạn ly trước chứ, đúng không?"
+"Em" = "{{Yeu}} của {{xung}} ơi~ Chào buổi sáng là phải cạn ly trước nha?"

@@ -1,0 +1,62 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (11 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_D-HIGH_PHASE000_000]
+ja = "んー！"
+en = "Mmm!"
+vi = "Ưm!"
+
+[BATTLE_D-HIGH_PHASE000_010]
+ja = "効く〜！"
+en = "That hits the spot!"
+vi = "Đã quá~!"
+
+[BATTLE_D-HIGH_PHASE000_020]
+ja = "染みる〜！"
+en = "Ooh, that burns so good!"
+vi = "Thấm quá~!"
+
+[BATTLE_D-HIGH_PHASE000_030]
+ja = "これこれ〜！"
+en = "That's the stuff!"
+vi = "Chính nó~!"
+
+[BATTLE_D-HIGH_PHASE000_040]
+ja = "昂ぶってきた〜！"
+en = "I'm getting all worked up!"
+vi = "Phấn khích lên rồi~!"
+"Tui (kiểu 2)" = "Máu lên rồi nè~!"
+
+[BATTLE_D-HIGH_PHASE040_000]
+ja = "ビバ、酒〜！！"
+en = "Viva liquor!"
+vi = "Rượu muôn năm~!!"
+
+[BATTLE_D-HIGH_PHASE040_010]
+ja = "アハハ〜！！"
+en = "Ahaha!"
+vi = "A ha ha~!!"
+
+[BATTLE_D-HIGH_PHASE040_020]
+ja = "ハハハハ！！"
+en = "Hahaha!"
+vi = "Ha ha ha ha!!"
+
+[BATTLE_D-HIGH_PHASE040_030]
+ja = "助かる〜！！"
+en = "Oh, I needed that!"
+vi = "Cứu tinh đây rồi~!!"
+
+[BATTLE_D-HIGH_PHASE040_040]
+ja = "キタキタ〜！！"
+en = "It's kicking in!"
+vi = "Ngấm rồi ngấm rồi~!!"
+"Tui (kiểu 2)" = "Lên rồi lên rồi~!!"
+
+[BATTLE_D-HIGH_PHASE040_050]
+ja = "魂が震える〜！！"
+en = "My soul's quivering!"
+vi = "Hồn run bần bật~!!"

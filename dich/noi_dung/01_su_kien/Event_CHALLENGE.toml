@@ -1,0 +1,38 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (5 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_CHALLENGE_000_000]
+ja = "ねぇ、ダーリン。\nふたりっきりの地獄、気持ちよく楽しみましょ？"
+en = "Hey, Darling.\nLet's enjoy every last bit of pleasure in our Hell for two, shall we?"
+vi = "Nè, {{yeu_tan}}.\nĐịa Ngục chỉ có hai đứa mình, quẩy cho đã luôn nha?"
+"Tui (kiểu 2)" = "Nè {{yeu}} của tui,\nĐịa Ngục riêng hai đứa mình, quẩy cho đã đời luôn hén?"
+"Em" = "Nè, {{yeu}} ơi.\nĐịa Ngục của riêng hai đứa mình, mình tận hưởng cho đã nha?"
+
+[EVE_CHALLENGE_000_010]
+ja = "――わたしたちは永遠。\nわたし、ダーリンが満足するまでつきあってみせるから。"
+en = "We are eternal.\nI'll go as many rounds as it takes to satisfy you, Darling."
+vi = "――Tụi mình có bao giờ chết đâu, thời gian còn dài lắm.\n{{Xung}} chiều {{goi}} tới khi {{goi}} thoả mãn mới thôi nè."
+"Tui (kiểu 2)" = "――Tụi mình có chết đâu mà sợ.\nTui chiều {{goi}} tới khi nào {{goi}} thoả mãn mới thôi."
+"Em" = "――Tụi mình đâu có chết đâu mà~\nEm sẽ chiều {{goi}} tới khi nào {{goi}} thoả mãn mới thôi."
+
+[EVE_CHALLENGE_100_000]
+ja = "あはは。おめでとう、ダーリン。\nでも、ちょっと楽しみ過ぎちゃったみたい。"
+en = "Ahaha. Congratulations, Darling.\nLooks like we had a little too much fun."
+vi = "A ha ha. Chúc mừng {{yeu}} nha.\nMà hình như tụi mình chơi hơi lố rồi."
+"Tui (kiểu 2)" = "A ha ha. Chúc mừng {{yeu}} của tui nha.\nMà hình như tụi mình quẩy hơi lố rồi."
+
+[EVE_CHALLENGE_100_010]
+ja = "――地獄のお酒も、ついに品切れ。"
+en = "Even Hell's liquor has finally run dry."
+vi = "――Cuối cùng thì Rượu Địa Ngục cũng cạn sạch rồi."
+"Tui (kiểu 2)" = "――Ngay cả Rượu Địa Ngục cũng cạn sạch bách rồi."
+
+[EVE_CHALLENGE_100_020]
+ja = "……わたしたちの地獄は、楽しかった……？"
+en = "Did you enjoy our Hell?"
+vi = "……Địa Ngục của hai đứa mình, {{goi}} có vui không……?"
+"Tui (kiểu 2)" = "……Địa Ngục của tụi mình, {{goi}} có khoái hông……?"
+"Em" = "……Địa Ngục của mình, {{goi}} có thích hông……?"

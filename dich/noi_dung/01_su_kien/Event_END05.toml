@@ -1,0 +1,18 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (2 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END05_000]
+ja = "え！？　ダーリン、嘘でしょ！？"
+en = "Huh?! You're kidding, right, Darling?!"
+vi = "Hả!? {{Yeu}}, đùa thôi đúng không!?"
+
+[EVE_END05_010]
+ja = "……の、飲ませすぎちゃった……かな……？"
+en = "D-Did I make you drink too much...?"
+vi = "……Tôi, tôi lỡ chuốc {{goi}} quá tay rồi…… sao……?"
+"Tui (kiểu 2)" = "……Tui, tui lỡ chuốc {{goi}} quá tay rồi hả……?"
+"Chị" = "……Chị lỡ chuốc {{goi}} nhiều quá rồi sao……?"
+"Em" = "……Em, em bắt {{goi}} uống nhiều quá rồi hả……?"

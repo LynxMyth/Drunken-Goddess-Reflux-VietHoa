@@ -1,0 +1,60 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (8 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_060_000]
+ja = "ダーリン。続き、したくなっちゃった？\nそれとも、なにか気になることでもあるの？"
+en = "Darling. Are you in the mood to keep going?\nOr perhaps something else is on your mind?"
+vi = "{{Goi}} thèm chơi tiếp rồi hả, {{yeu_tan}}?\nHay là còn thắc mắc gì khác nữa?"
+"Tui (kiểu 2)" = "{{Yeu}} của {{xung}} ơi, {{goi}} thèm chơi tiếp rồi hả?\nHay còn thắc mắc gì khác nữa?"
+
+[EVE_060_005]
+ja = "ファムとしたい"
+en = "I want to play with Femme."
+vi = "Muốn chơi với Femme"
+nguoi_noi = "Người chơi"
+
+[EVE_060_010]
+ja = "あぁぁ……さすがはわたしのダーリン。\nだけど……！　なら……！　うん！！！"
+en = "Ahhh... That's my Darling.\nBut... Then... Yes!"
+vi = "Aahh…… Đúng là {{yeu}} của tôi.\nNhưng mà……! Vậy thì……! Ừm!!!"
+"Tui (kiểu 2)" = "Á á…… Đỉnh thật {{yeu}} của tui.\nNhưng mà……! Vậy thì……! Ừ!!!"
+"Chị" = "Aahh…… Đúng là {{yeu}} của chị.\nNhưng mà……! Vậy thì……! Ừm!!!"
+"Em" = "Aahh…… Đúng là {{yeu}} của em.\nNhưng mà……! Vậy thì……! Ừm!!!"
+
+[EVE_060_020]
+ja = "――こんな鍵、いらないよね？"
+en = "You don't need a key like this, do you?"
+vi = "――Cái chìa khoá này, đâu cần nữa, đúng không?"
+
+[EVE_060_025]
+ja = "鍵が欲しい"
+en = "I want the key."
+vi = "Muốn có chìa khoá"
+nguoi_noi = "Người chơi"
+
+[EVE_060_030]
+ja = "ぇ？　おかしいおかしいおかしいよ？\nダーリンは地獄で永遠にわたしと一緒のはずだよ？"
+en = "Huh? That's wrong. Wrong, wrong, wrong.\nYou're meant to be in Hell with me forever, Darling."
+vi = "Ơ? Lạ quá, lạ quá, lạ quá đi?\n{{Goi}} phải ở Địa Ngục với tôi mãi mãi mới đúng chứ?"
+"Tui (kiểu 2)" = "Hả? Sai, sai, sai bét rồi nha?\n{{Goi}} phải ở Địa Ngục với tui tới đời đời chứ!"
+"Chị" = "Hả? Sai rồi, sai rồi, sai rồi đó?\n{{Goi}} đáng ra phải ở Địa Ngục với chị mãi mãi chứ?"
+"Em" = "Hả? Sai rồi, sai rồi, sai rồi á?\n{{Goi}} phải ở Địa Ngục với em mãi mãi mới đúng chứ?"
+
+[EVE_060_040]
+ja = "わたし――あなたを生かして帰す気ないから"
+en = "I'm not letting you leave here alive."
+vi = "Tôi――không định cho {{goi}} còn sống mà bước ra khỏi đây đâu"
+"Tui (kiểu 2)" = "Tui――hổng định cho {{goi}} còn sống mà bước ra khỏi đây đâu"
+"Chị" = "Chị――không có ý định cho {{goi}} sống mà rời khỏi đây đâu"
+"Em" = "Em――hông có ý định cho {{goi}} sống mà rời khỏi đây đâu"
+
+[EVE_060_050]
+ja = "ふふ。はは。あははははは。\n――ダーリンの鍵、飲み込んじゃった。"
+en = "Hehe. Haha. Ahahahaha.\nYour key... I went and swallowed it."
+vi = "Hì hì. Ha ha. A ha ha ha ha.\n――Chìa khoá của {{goi}}, tôi nuốt luôn rồi nha."
+"Tui (kiểu 2)" = "Hí hí. Ha ha. A ha ha ha ha.\n――Chìa khoá của {{goi}}, tui nuốt luôn rồi nha."
+"Chị" = "Hì hì. Ha ha. A ha ha ha ha.\n――Chị nuốt mất chìa khoá của {{goi}} rồi."
+"Em" = "Hì hì. Ha ha. A ha ha ha ha.\n――Em nuốt mất chìa khoá của {{goi}} rồi nè."

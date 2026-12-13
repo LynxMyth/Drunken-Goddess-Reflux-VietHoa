@@ -1,0 +1,75 @@
+# Ngữ cảnh: Trang hướng dẫn.
+# Người nói chủ yếu: giao diện
+# Nguồn trong game: DA_LocalizeTextData_Help (14 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[HELP_000_TITLE]
+ja = "ロシアンルーレット飲みサバイバル"
+en = "Russian Roulette: Drink to Survive"
+vi = "Cò Quay Nga: Uống Để Sống Sót"
+
+[HELP_000_TEXT]
+ja = "3つのグラスからあなたの運命を選べ。悪魔を酔い潰して魂を吐かせれば勝ち、あなたが吐けば負けだ。\n乾杯に魂を賭けろ！"
+en = "Choose your fate from 3 glasses. Get the demon drunk enough to puke up a soul and you win. If you puke, you lose.\nStake your soul with a toast!"
+vi = "Chọn số phận của bạn từ 3 chiếc ly. Chuốc ác quỷ say đến mức phải nôn ra linh hồn là thắng, còn bạn mà nôn thì thua.\nHãy đặt cược linh hồn vào mỗi lần cạn ly!"
+
+[HELP_010_TITLE]
+ja = "「地獄のお酒」の組み合わせ"
+en = "Hell's Liquor Combinations"
+vi = "Tổ Hợp \"Rượu Địa Ngục\""
+
+[HELP_010_TEXT]
+ja = "ロシアンルーレットに使う地獄のお酒。組み合わせで報酬のコインも変わる。この酒で挑むなら「これで勝負」。\n気に入らなければ「チェンジ」だ。"
+en = "Hell's liquor for Russian roulette. The combination also determines your coin reward. Select \"Lock In\" to play with this selection.\nIf it's not to your taste, select \"Change.\""
+vi = "Rượu Địa Ngục dùng cho cò quay Nga. Tổ hợp rượu cũng quyết định số xu thưởng. Muốn đấu với loại rượu này thì chọn \"Chốt\".\nKhông hợp khẩu vị thì chọn \"Đổi\"."
+
+[HELP_020_TITLE]
+ja = "酩酊トリックカード"
+en = "Drunken Deception Cards"
+vi = "Thẻ Mánh Say"
+
+[HELP_020_TEXT]
+ja = "使うにはカードに示された必要酔い度を満たす必要がある。効果と必要酔い度を確認し、グラスを選ぶ前に使おう。酔っ払いの悪知恵で勝負をかき乱せ！"
+en = "You must meet the Required Intoxication shown on a card to use it. Check its effect and requirement, then use it before choosing a glass. Turn the tables with a little drunken cunning!"
+vi = "Muốn dùng thẻ, Độ Say của bạn phải đạt mức Độ Say Cần Có ghi trên thẻ. Hãy xem hiệu ứng và điều kiện, rồi dùng trước khi chọn ly. Dùng chút mưu mẹo của kẻ say để đảo ngược ván đấu!"
+
+[HELP_030_TITLE]
+ja = "コイン"
+en = "Coins"
+vi = "Xu"
+
+[HELP_030_TEXT]
+ja = "勝敗の結果やお酒の組み合わせによって貰える枚数が変わる。「チェンジ」に使えるほかあなたの「魂」を強化することにも必要だ。地獄の沙汰もコイン次第！"
+en = "How many coins you get depends on whether you win or lose and on the liquor combination. Use them to change the liquor or Femme's rule, or to strengthen your soul. Even in Hell, money talks!"
+vi = "Số xu nhận được tuỳ vào thắng thua và tổ hợp rượu. Xu dùng để \"Đổi\", cũng cần để cường hoá \"Linh Hồn\" của bạn. Ở Địa Ngục, có xu là có tiếng nói!"
+
+[HELP_040_TITLE]
+ja = "ファムトリック"
+en = "Femme's Deception"
+vi = "Mánh của Femme"
+
+[HELP_040_TEXT]
+ja = "ファムが3杯飲むたびに発動する、悪魔のルール変更だ。効果を確かめ、望まないトリックはコインのちからで「チェンジ」しよう！"
+en = "Femme changes the rules every 3 glasses she drinks. Check the effect, and if you don't like it, spend coins to change it!"
+vi = "Cứ mỗi 3 ly Femme uống, ác quỷ lại đổi luật chơi. Hãy xem hiệu ứng, và nếu không ưng Mánh nào thì dùng xu để \"Đổi\" nó!"
+
+[HELP_050_TITLE]
+ja = "一杯つきあってよ"
+en = "One Drink, One Chat"
+vi = "Làm Một Ly Nhé"
+
+[HELP_050_TEXT]
+ja = "ファムと一杯飲みながら、ちょっとおしゃべり。\n次の勝負は、ふたりとも＋1酔った状態でスタートする。\n景気づけの一杯を楽しもう！"
+en = "Chat with Femme over a drink.\nYou'll both start your next showdown with +1 intoxication.\nEnjoy a little liquid courage!"
+vi = "Nhâm nhi một ly và trò chuyện chút với Femme.\nVán tiếp theo, cả hai cùng khởi đầu với Độ Say +1.\nCứ tận hưởng ly rượu lấy hứng nào!"
+
+[HELP_060_TITLE]
+ja = "LEVEL"
+en = "LEVEL"
+vi = "LEVEL"
+
+[HELP_060_TEXT]
+ja = "飲んだお酒の「酔い度」が経験値！　飲めば飲むほど、LEVELがあがるぞ！\n肝臓は、進化する！！！"
+en = "The \"Intoxication\" you build up from drinking is your experience! The more you drink, the higher your LEVEL climbs!\nYour liver evolves!!!"
+vi = "\"Độ Say\" tích được từ việc uống chính là kinh nghiệm! Uống càng nhiều, LEVEL càng lên cao!\nGan của bạn đang tiến hoá!!!"

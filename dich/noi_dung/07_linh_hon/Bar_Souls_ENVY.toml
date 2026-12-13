@@ -1,0 +1,95 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (15 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_ENVY01_000]
+ja = "嫉妬の魂Ⅰ"
+en = "Envious Soul Ⅰ"
+vi = "Linh Hồn Đố Kỵ Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_ENVY01_010]
+ja = "ボクのちからを望むならば、\n『嫉妬の罪』を認め、告白しておくれ。"
+en = "If you want my power,\nplease admit the Sin of Envy and confess."
+vi = "Nếu ngươi muốn sức mạnh của ta,\nxin hãy thừa nhận 『Tội Đố Kỵ』 và xưng tội nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ENVY01_020]
+ja = "罪を抱える者よ。その罪に免じて、ボクの魂を委ねるよ。\n一息に飲み干しておくれ。"
+en = "You who bear sin. For the sake of that sin, I'll entrust my soul to you.\nPlease, drink it down in one breath."
+vi = "Hỡi kẻ mang tội. Nể tội ấy, ta xin giao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ENVY02_000]
+ja = "嫉妬の魂Ⅱ"
+en = "Envious Soul Ⅱ"
+vi = "Linh Hồn Đố Kỵ Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_ENVY02_010]
+ja = "ボクのちからを望むならば、\n『嫉妬の罪』を育み、告白しておくれ。"
+en = "If you want my power,\nplease nurture the Sin of Envy and confess."
+vi = "Nếu ngươi muốn sức mạnh của ta,\nxin hãy nuôi dưỡng 『Tội Đố Kỵ』 và xưng tội nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ENVY02_020]
+ja = "罪を重ねる者よ。その罪に免じて、ボクの魂を委ねるよ。\n一息に飲み干しておくれ。"
+en = "You who pile sin upon sin. For the sake of that sin, I'll entrust my soul to you.\nPlease, drink it down in one breath."
+vi = "Hỡi kẻ chồng chất tội lỗi. Nể tội ấy, ta xin giao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ENVY03_000]
+ja = "嫉妬の魂Ⅲ"
+en = "Envious Soul Ⅲ"
+vi = "Linh Hồn Đố Kỵ Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_ENVY03_010]
+ja = "ボクのちからを望むならば、\n『嫉妬の罪』に囚われ、告白しておくれ。"
+en = "If you want my power,\nplease let yourself be held captive by the Sin of Envy and confess."
+vi = "Nếu ngươi muốn sức mạnh của ta,\nxin hãy để 『Tội Đố Kỵ』 giam cầm mình và xưng tội nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ENVY03_020]
+ja = "罪に囚われる者よ。その罪に免じて、ボクの魂を委ねるよ。\n一息に飲み干しておくれ。"
+en = "You who are held captive by sin. For the sake of that sin, I'll entrust my soul to you.\nPlease, drink it down in one breath."
+vi = "Hỡi kẻ bị tội lỗi giam cầm. Nể tội ấy, ta xin giao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ENVY04_000]
+ja = "嫉妬の魂Ⅳ"
+en = "Envious Soul Ⅳ"
+vi = "Linh Hồn Đố Kỵ Ⅳ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_ENVY04_010]
+ja = "ボクのちからを望むならば、\nもはや贖えぬ『嫉妬の罪』を告白しておくれ。"
+en = "If you want my power,\nplease confess the Sin of Envy that can no longer be redeemed."
+vi = "Nếu ngươi muốn sức mạnh của ta,\nxin hãy xưng ra 『Tội Đố Kỵ』 đã không thể chuộc lại."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ENVY04_020]
+ja = "罪を信仰する者よ。その罪に免じて、ボクの魂を委ねるよ。\n一息に飲み干しておくれ。"
+en = "You who make a faith of sin. For the sake of that sin, I'll entrust my soul to you.\nPlease, drink it down in one breath."
+vi = "Hỡi kẻ tôn thờ tội lỗi. Nể tội ấy, ta xin giao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_ENVY05_000]
+ja = "嫉妬の魂Ⅴ"
+en = "Envious Soul Ⅴ"
+vi = "Linh Hồn Đố Kỵ Ⅴ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_ENVY05_010]
+ja = "ボクのちからを望むならば、\n魂に刻まれた『嫉妬の罪』を告白しておくれ。"
+en = "If you want my power,\nplease confess the Sin of Envy carved into your soul."
+vi = "Nếu ngươi muốn sức mạnh của ta,\nxin hãy xưng ra 『Tội Đố Kỵ』 khắc sâu trong linh hồn ngươi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_ENVY05_020]
+ja = "罪の崇拝者よ。その罪に免じて、ボクの魂を委ねるよ。\n一息に飲み干しておくれ。"
+en = "You who worship sin. For the sake of that sin, I'll entrust my soul to you.\nPlease, drink it down in one breath."
+vi = "Hỡi kẻ sùng bái tội lỗi. Nể tội ấy, ta xin giao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi nhé."
+nguoi_noi = "Linh hồn"

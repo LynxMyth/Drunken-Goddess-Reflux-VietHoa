@@ -1,0 +1,230 @@
+# Ngữ cảnh: Các mẩu trò chuyện của Femme ở quầy bar (mỗi mẩu 2 câu _000 và _010), chia theo giai đoạn PHASE.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_BarTalk (30 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BAR_TALK_PHASE020_000_000]
+ja = "ねぇ、ダーリン。無理して生きなくても、\nわたしと乾杯できれば、それでいいよね？"
+en = "Hey, Darling, you don't have to force yourself to live.\nAs long as you can share a toast with me, that's enough, right?"
+vi = "Nè, {{yeu_tan}}. {{Goi}} đâu cần gồng sống làm gì,\nchỉ cần cụng ly với tôi là đủ rồi, đúng không?"
+"Tui (kiểu 2)" = "Nè, {{yeu}}. {{Goi}} đâu cần gồng sống làm chi,\ncó dzô với tui là đủ rồi, đúng hông?"
+"Chị" = "Nè, {{yeu}}. {{Goi}} đâu cần gồng sống làm gì,\nchỉ cần cụng ly với chị là đủ rồi, đúng không?"
+"Em" = "Nè, {{yeu}}. {{Goi}} đâu cần cố sống làm gì,\nchỉ cần được cụng ly với em là đủ rồi, đúng hông?"
+
+[BAR_TALK_PHASE020_000_010]
+ja = "もっと、ふたりで堕落しちゃお？"
+en = "Let's sink a little deeper into depravity together, okay?"
+vi = "Hai đứa mình sa đọa thêm chút nữa nha?"
+"Tui (kiểu 2)" = "Hai đứa mình sa đọa sâu thêm chút nữa hen?"
+"Chị" = "Hai đứa mình sa đọa thêm chút nữa nhé?"
+"Em" = "Mình cùng nhau sa đọa thêm chút nữa nha?"
+
+[BAR_TALK_PHASE020_010_000]
+ja = "あなたに出会うまで、わたしはひとりだった。"
+en = "Until I met you, I was alone."
+vi = "Trước khi gặp {{goi}}, tôi lúc nào cũng một mình."
+"Tui (kiểu 2)" = "Trước khi gặp {{goi}}, tui toàn ở một mình hà."
+"Chị" = "Trước khi gặp {{goi}}, chị lúc nào cũng một mình."
+"Em" = "Trước khi gặp {{goi}}, em chỉ có một mình thôi."
+
+[BAR_TALK_PHASE020_010_010]
+ja = "あなたの味を知っちゃったら、\nもう、ひとりには戻れないね。"
+en = "Now that I've had a taste of you,\nI can't go back to being alone."
+vi = "Lỡ nếm vị của {{goi}} rồi,\ntôi chẳng còn quay về một mình được nữa đâu."
+"Tui (kiểu 2)" = "Lỡ nếm thử mùi của {{goi}} rồi,\ntui hết đường quay về ở một mình luôn."
+"Chị" = "Lỡ nếm vị của {{goi}} rồi,\nchị chẳng còn quay về một mình được nữa đâu."
+"Em" = "Lỡ nếm vị của {{goi}} rồi,\nem hông quay về ở một mình được nữa đâu~"
+
+[BAR_TALK_PHASE020_020_000]
+ja = "ダーリン。えらいねって、十分に褒めてもらえてる？"
+en = "Do people tell you \"well done\" often enough, Darling?"
+vi = "{{Yeu}} nè, có ai khen {{goi}} \"giỏi quá\" đủ chưa?"
+"Tui (kiểu 2)" = "{{Yeu}} nè, có ai khen {{goi}} \"giỏi quá trời\" đủ chưa?"
+"Em" = "{{Yeu}} ơi, có ai khen {{goi}} \"giỏi quá\" đủ nhiều chưa á?"
+
+[BAR_TALK_PHASE020_020_010]
+ja = "わたしはいつでも褒めてあげるよ。\nあなたの魂の美しさ、悪魔のわたしにはわかるから。"
+en = "I'll say it anytime you want.\nI'm a demon. I can see how beautiful your soul is."
+vi = "Tôi thì khen {{goi}} cả ngày cũng được.\nÁc quỷ như tôi mà, nhìn một phát là biết linh hồn {{goi}} đẹp cỡ nào."
+"Tui (kiểu 2)" = "Tui thì khen {{goi}} cả ngày cũng được.\nÁc quỷ như tui mà, nhìn một phát là biết linh hồn {{goi}} đẹp cỡ nào."
+"Chị" = "Chị thì khen {{goi}} cả ngày cũng được.\nÁc quỷ như chị mà, nhìn một phát là biết linh hồn {{goi}} đẹp cỡ nào."
+"Em" = "Em thì lúc nào cũng khen {{goi}} được hết.\nEm là ác quỷ mà, nhìn là biết linh hồn của {{goi}} đẹp cỡ nào á."
+
+[BAR_TALK_PHASE020_030_000]
+ja = "「初恋は実らない」って、ニンゲンは言うんだって。"
+en = "Humans say your first love never bears fruit."
+vi = "Nghe nói người ta hay bảo \"mối tình đầu chẳng bao giờ đơm hoa kết trái\"."
+"Tui (kiểu 2)" = "Nghe nói con người hay than \"mối tình đầu thường toang\"."
+"Em" = "Nghe nói con người hay nói \"mối tình đầu hông đơm hoa kết trái\" á."
+
+[BAR_TALK_PHASE020_030_010]
+ja = "わたしには関係ないよね？　絶対に実らせてみせるからね！"
+en = "You can't say that to a former goddess of fertility! I'll make it bear fruit. Just you watch!"
+vi = "Vụ đó đâu có dính tới tôi hen? Tôi nhất định cho nó đơm hoa kết trái, đợi đó mà coi!"
+"Tui (kiểu 2)" = "Vụ đó đâu có dính tới tui hen? Tui nhất định cho nó đơm hoa kết trái, đợi đó mà coi!"
+"Chị" = "Vụ đó đâu có dính tới chị hen? Chị nhất định cho nó đơm hoa kết trái, đợi đó mà coi!"
+"Em" = "Chuyện đó đâu có liên quan gì tới em, đúng hông? Em nhất định làm nó đơm hoa kết trái cho coi!"
+
+[BAR_TALK_PHASE020_040_000]
+ja = "弱いダーリンも、強いダーリンも、わたしは大好き。"
+en = "Weak or strong, Darling, I love you just the same."
+vi = "{{Goi}} yếu đuối hay mạnh mẽ, tôi cũng mê tít."
+"Tui (kiểu 2)" = "{{Goi}} yếu xìu hay mạnh dữ, tui mê hết trơn."
+"Chị" = "{{Goi}} yếu xìu hay mạnh dữ, chị đều mê tít."
+"Em" = "{{Goi}} yếu đuối hay mạnh mẽ, em đều thương hết á."
+
+[BAR_TALK_PHASE020_040_010]
+ja = "でも、強くなったダーリンは、わたしのことを好きでいてくれる？"
+en = "But once you're strong, will you still love me, too?"
+vi = "Nhưng nếu mạnh lên rồi, {{goi}} có còn thương tôi không?"
+"Tui (kiểu 2)" = "Mà khi mạnh lên rồi, {{goi}} có còn thương tui hông đó?"
+"Chị" = "Nhưng nếu mạnh lên rồi, {{goi}} có còn thương chị không?"
+"Em" = "Nhưng khi mạnh lên rồi, {{goi}} có còn thương em hông?"
+
+[BAR_TALK_PHASE020_050_000]
+ja = "わたしが怖い？　そうだよね。悪魔だもん。"
+en = "Are you afraid of me? Of course you are. I'm a demon."
+vi = "{{Goi}} sợ tôi sao? Cũng phải thôi, tôi là ác quỷ mà."
+"Tui (kiểu 2)" = "{{Goi}} sợ tui hả? Cũng đúng, tui là ác quỷ mà."
+"Chị" = "{{Goi}} sợ chị sao? Cũng phải thôi, chị là ác quỷ mà."
+"Em" = "{{Goi}} sợ em hả? Cũng đúng, em là ác quỷ mà."
+
+[BAR_TALK_PHASE020_050_010]
+ja = "でも、怖がらせたくて怖がらせてるわけじゃないってことだけは、信じてほしいな。"
+en = "But please believe me when I say I'm not doing it because I want to scare you."
+vi = "Mà tin tôi nha, tôi không có cố tình hù {{goi}} đâu."
+"Tui (kiểu 2)" = "Mà tin tui nha, tui không có cố tình hù {{goi}} đâu."
+"Chị" = "Mà tin chị nha, chị không có cố tình hù {{goi}} đâu."
+"Em" = "Nhưng em xin {{goi}} tin em, em hông cố ý làm {{goi}} sợ đâu mà."
+
+[BAR_TALK_PHASE020_060_000]
+ja = "ダーリン。もし、いつか、わたしのことが嫌いになっても……。"
+en = "Even if, someday, you stop loving me, Darling..."
+vi = "{{Yeu}} nè, lỡ một ngày nào đó {{goi}} ghét tôi đi nữa……"
+"Tui (kiểu 2)" = "{{Yeu}} nè, lỡ một ngày {{goi}} ghét tui đi nữa……"
+"Chị" = "{{Yeu}} nè, lỡ một ngày nào đó {{goi}} ghét chị đi nữa……"
+"Em" = "{{Yeu}} ơi, nếu có ngày {{goi}} ghét em đi nữa……"
+
+[BAR_TALK_PHASE020_060_010]
+ja = "今日の乾杯だけは、なかったことにしないでね。"
+en = "Please don't pretend today's toast never happened."
+vi = "thì cũng đừng giả bộ như ly cụng hôm nay chưa từng có nha."
+"Tui (kiểu 2)" = "thì cũng đừng giả bộ như cú dzô hôm nay chưa từng xảy ra nha."
+"Em" = "thì đừng coi như ly cụng hôm nay chưa từng có nha."
+
+[BAR_TALK_PHASE020_070_000]
+ja = "「酔い止め」って、ちょっと恐ろしい薬だと思わない？"
+en = "What if motion sickness pills work on being drunk, too? Pretty terrifying, right?"
+vi = "{{Goi}} có thấy \"thuốc chống say\" là thuốc hơi kinh dị không?"
+"Tui (kiểu 2)" = "{{Goi}} có thấy \"thuốc chống say\" là thứ thuốc kinh dị hông?"
+"Em" = "{{Goi}} có thấy \"thuốc chống say\" là thuốc đáng sợ hông?"
+
+[BAR_TALK_PHASE020_070_010]
+ja = "わたしのちからが止められちゃうってことだから……。\n薬局って、もしかして悪魔祓いの系譜？"
+en = "That would put a stop to my power...\nCould pharmacies be carrying on the tradition of exorcism?"
+vi = "Vì nó chặn luôn quyền năng của tôi đó……\nHay tiệm thuốc là hậu duệ của hội thầy trừ tà ta?"
+"Tui (kiểu 2)" = "Vì nó chặn luôn quyền năng của tui đó……\nHay tiệm thuốc tây là chi nhánh của hội thầy trừ tà?"
+"Chị" = "Vì nó chặn luôn quyền năng của chị đó……\nHay tiệm thuốc là hậu duệ của hội thầy trừ tà ta?"
+"Em" = "Vì nó chặn được sức mạnh của em mà……\nHay nhà thuốc là người nối dõi mấy thầy trừ tà ta?"
+
+[BAR_TALK_PHASE020_080_000]
+ja = "わたし、あなたを救いたいの。ほんとうだよ。"
+en = "I want to save you. I really do."
+vi = "Tôi muốn cứu {{goi}} thiệt đó."
+"Tui (kiểu 2)" = "Tui muốn cứu {{goi}} thiệt đó."
+"Chị" = "Chị muốn cứu {{goi}} thiệt đó."
+"Em" = "Em muốn cứu {{goi}} thiệt mà."
+
+[BAR_TALK_PHASE020_080_010]
+ja = "でもね。あなたを手放したくないの。だから、ここで幸せにしたいの。"
+en = "But I don't want to let you go. So I want to make you happy here."
+vi = "Nhưng mà nè, tôi đâu có muốn buông {{goi}} ra. Nên tôi sẽ làm {{goi}} hạnh phúc ngay tại đây luôn."
+"Tui (kiểu 2)" = "Mà tui đâu có muốn buông {{goi}} ra. Nên tui sẽ làm {{goi}} hạnh phúc ngay tại đây luôn."
+"Chị" = "Nhưng mà nè, chị đâu có muốn buông {{goi}} ra. Nên chị sẽ làm {{goi}} hạnh phúc ngay tại đây luôn."
+"Em" = "Nhưng mà, em hông muốn buông {{goi}} ra đâu. Nên em muốn làm {{goi}} hạnh phúc ngay ở đây."
+
+[BAR_TALK_PHASE020_090_000]
+ja = "「悪酔い」って、お酒を悪者みたいに呼ばないでほしいなぁ。"
+en = "I wish people wouldn't call it a \"bad buzz.\" It makes the liquor sound like the bad guy."
+vi = "Đừng gọi là \"say xấu\" mà, nghe cứ như rượu là kẻ xấu vậy á."
+"Tui (kiểu 2)" = "Đừng có gọi là \"say xấu\" chớ, nghe như rượu là thằng xấu vậy đó."
+
+[BAR_TALK_PHASE020_090_010]
+ja = "悪い子はわたしだけで十分なんだから！　……えへへ、褒めて？"
+en = "The only bad girl around here is me! Ehehe... Aren't I clever?"
+vi = "Đứa hư một mình tôi là đủ rồi nha! ……Hì hì, khen tôi đi?"
+"Tui (kiểu 2)" = "Đứa hư một mình tui là đủ rồi nha! ……Hì hì, khen tui đi?"
+"Chị" = "Đứa hư một mình chị là đủ rồi! ……Hì hì, khen chị đi?"
+"Em" = "Bé hư chỉ cần mình em là đủ rồi á! ……Hì hì, khen em đi?"
+
+[BAR_TALK_PHASE020_100_000]
+ja = "「生きる」なんて、ニンゲンの作った言葉でしかないの。\n世界は、存在するか、しないかだけなのに。"
+en = "\"Living\" is just a word humans made up.\nAll that matters is whether you exist or not."
+vi = "\"Sống\" chẳng qua là cái chữ con người tự bịa ra thôi.\nThế giới chỉ có hai kiểu thôi mà: có hoặc không có."
+"Tui (kiểu 2)" = "\"Sống\" chẳng qua là cái chữ con người tự bịa ra.\nThế giới chỉ có hai kiểu thôi mà: có hoặc hổng có."
+"Em" = "\"Sống\" chỉ là cái từ con người bày ra á.\nThế giới chỉ có hai kiểu thôi mà: có hoặc hông có."
+
+[BAR_TALK_PHASE020_100_010]
+ja = "あなたを苦しめることなんて、全部無視していいから。\n存在さえしてくれれば、わたしはそれでいいの。"
+en = "You can ignore everything that makes you suffer.\nAs long as you exist, that's enough for me."
+vi = "Cái gì làm {{goi}} khổ thì kệ nó hết đi.\nChỉ cần {{goi}} còn tồn tại là tôi mãn nguyện rồi."
+"Tui (kiểu 2)" = "Cái gì làm {{goi}} khổ thì kệ nó hết đi.\nChỉ cần {{goi}} còn tồn tại là tui mãn nguyện rồi."
+"Chị" = "Cái gì làm {{goi}} khổ thì kệ nó hết đi.\nChỉ cần {{goi}} còn tồn tại là chị mãn nguyện rồi."
+"Em" = "Mọi thứ làm {{goi}} đau khổ cứ bỏ ngoài tai hết nha.\nChỉ cần {{goi}} còn tồn tại, em vậy là đủ rồi."
+
+[BAR_TALK_PHASE020_110_000]
+ja = "「愛は与えるもの」って、よく言うよね。"
+en = "They always say love is something you give, right?"
+vi = "Người ta hay nói \"yêu là phải cho đi\" hen."
+"Em" = "Người ta hay nói \"tình yêu là để trao đi\" á."
+
+[BAR_TALK_PHASE020_110_010]
+ja = "だから、わたし、あなたへの愛情をたくさん注いであげてるの。"
+en = "That's why I'm pouring so much love into you."
+vi = "Nên tôi đang rót tình yêu cho {{goi}} đầy ly luôn nè, uống đi."
+"Tui (kiểu 2)" = "Nên tui đang rót tình yêu cho {{goi}} đầy ly luôn nè, uống đi."
+"Chị" = "Nên chị đang rót tình yêu cho {{goi}} đầy ly luôn nè, uống đi."
+"Em" = "Cho nên em đang rót thiệt nhiều tình yêu cho {{goi}} nè."
+
+[BAR_TALK_PHASE020_120_000]
+ja = "悪魔は、ニンゲンの望みを叶えるものなんだよ。"
+en = "Demons exist to grant humans their wishes, you know."
+vi = "Ác quỷ sinh ra là để chiều ý con người đó nha."
+"Em" = "Ác quỷ sinh ra là để thực hiện điều con người muốn á."
+
+[BAR_TALK_PHASE020_120_010]
+ja = "だからわたし、ニンゲンは破滅が好きなんだって確信してるんだ。"
+en = "That's why I'm certain humans love their own ruin."
+vi = "Nên tôi chắc cú là con người mê tự hủy lắm đó."
+"Tui (kiểu 2)" = "Nên tui chắc cú là con người mê tự hủy lắm đó."
+"Chị" = "Nên chị chắc cú là con người mê tự hủy lắm đó."
+"Em" = "Nên em tin chắc là con người thích tự hủy hoại mình á."
+
+[BAR_TALK_PHASE020_130_000]
+ja = "黄金と白銀。ダーリンはどっちが好き？"
+en = "Gold or silver. Which do you like better, Darling?"
+vi = "Vàng hay bạc? {{Goi}} mê bên nào hơn?"
+"Em" = "Hoàng kim hay bạch ngân? {{Goi}} thích bên nào hơn á?"
+
+[BAR_TALK_PHASE020_130_010]
+ja = "わたし？　わたしは、どっちも嫌い。"
+en = "Me? I hate them both."
+vi = "Tôi á? Tôi ghét cả hai."
+"Tui (kiểu 2)" = "Tui hả? Tui ghét cả hai luôn."
+"Chị" = "Chị á? Chị ghét cả hai."
+"Em" = "Em hả? Em ghét cả hai luôn."
+
+[BAR_TALK_PHASE020_140_000]
+ja = "ダーリンってときおり、知らない誰かみたいな表情をするよね。"
+en = "Sometimes you get this look, Darling, like you're someone I've never met."
+vi = "Thỉnh thoảng {{goi}} lại có vẻ mặt như một người lạ tôi chưa từng gặp, biết không?"
+"Tui (kiểu 2)" = "Thỉnh thoảng {{goi}} làm cái mặt như người lạ hoắc tui chưa gặp bao giờ á."
+"Chị" = "Thỉnh thoảng {{goi}} lại có vẻ mặt như người lạ chị chưa từng gặp, biết không?"
+"Em" = "Thỉnh thoảng {{goi}} làm vẻ mặt như người lạ em chưa gặp bao giờ á."
+
+[BAR_TALK_PHASE020_140_010]
+ja = "でも、あなたはあなた、だよね？　そうだよね？"
+en = "But you're still you, right? You are, aren't you?"
+vi = "Mà {{goi}} vẫn là {{goi}}, đúng không? Đúng không?"
+"Em" = "Nhưng {{goi}} vẫn là {{goi}}, đúng hông? Đúng hông?"

@@ -1,0 +1,38 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (5 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_110_000]
+ja = "ッ……。ダメ……抑えられないッ……。"
+en = "Nngh... No... I can't hold it back!"
+vi = "Ư…… Không được…… Tôi kìm không nổi nữa……"
+"Tui (kiểu 2)" = "Ư…… Hổng xong rồi…… không kìm nổi nữa……"
+"Chị" = "Ư…… Không được…… Chị không kìm nổi nữa……"
+"Em" = "Ư…… Hông được…… Em không kìm được nữa……"
+
+[EVE_110_010]
+ja = "……ウプ……おろろろろ……。"
+en = "Urp... Bleeeurgh..."
+vi = "……Ọc…… ọe ọe ọe ọe……"
+
+[EVE_110_020]
+ja = "……負けちゃった……。"
+en = "I lost..."
+vi = "……Thua mất rồi……"
+"Tui (kiểu 2)" = "……Thua tiêu rồi……"
+"Em" = "……Em thua mất rồi……"
+
+[EVE_110_030]
+ja = "……ねぇ、ダーリン。ほんとうは気づいてるんでしょ？\n現実じゃ、幸せになれないって……。"
+en = "...Hey, Darling. You've already realized it, haven't you?\nThat you can't be happy in reality..."
+vi = "……Nè {{yeu}} của {{xung}}. Thật ra {{goi}} nhận ra rồi, đúng không?\nRằng ngoài đời kia, {{goi}} chẳng thể nào hạnh phúc được……"
+"Tui (kiểu 2)" = "……Nè {{yeu}} của tui, thật ra {{goi}} biết tỏng rồi mà, đúng hông?\nĐời thực thì làm gì có hạnh phúc……"
+"Chị" = "……Nè {{yeu}} của chị. Thật ra {{goi}} nhận ra rồi, đúng không?\nRằng ngoài đời kia, {{goi}} chẳng thể nào hạnh phúc được……"
+"Em" = "……Nè, {{yeu}}. Thật ra {{goi}} biết tỏng rồi, đúng hông?\nRằng ngoài đời thì làm gì có hạnh phúc đâu á……"
+
+[EVE_110_040]
+ja = "……あなたには必要なはずだよ。\nわたしのいる、この地獄の安らぎが……。"
+en = "You need this Hell, don't you?\nThe comfort of being here with me..."
+vi = "……{{Goi}} cần nó mà.\nSự bình yên của Địa Ngục này, nơi có {{xung}} ở bên……"

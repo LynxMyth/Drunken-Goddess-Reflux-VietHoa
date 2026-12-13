@@ -1,0 +1,149 @@
+# Ngữ cảnh: Tên và lời thoại ở các kết thúc (ENDING).
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_EndingCall (26 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[END_000]
+ja = "PERDITION"
+en = "PERDITION"
+vi = "SA ĐỌA"
+
+[END_000_VOICE]
+ja = "「これで永遠に一緒だね？」"
+en = "Now we're together forever, aren't we?"
+vi = "“Giờ thì mình ở bên nhau mãi mãi rồi nhỉ?”"
+"Tui (kiểu 2)" = "“Giờ thì dính nhau vĩnh viễn luôn rồi ha?”"
+"Em" = "“Giờ mình ở bên nhau mãi mãi rồi, đúng hông?”"
+
+[END_010]
+ja = "LUSSURIA"
+en = "LUSSURIA"
+vi = "DỤC VỌNG"
+ghi_chu = "Gốc LUSSURIA (tiếng Ý: dục vọng, lấy từ Địa Ngục của Dante)."
+
+[END_010_VOICE]
+ja = "「わたしに酔い過ぎちゃったね？」"
+en = "You got a little too drunk on me, didn't you?"
+vi = "“{{Goi}} say tôi quá đà rồi nhỉ?”"
+"Tui (kiểu 2)" = "“Say tui quá trời luôn hen?”"
+"Chị" = "“{{Goi}} say chị quá đà rồi nhỉ?”"
+"Em" = "“{{Goi}} say em quá trời luôn đó nha?”"
+
+[END_020]
+ja = "RIVEDER LE STELLE"
+en = "RIVEDER LE STELLE"
+vi = "NGẮM LẠI TINH TÚ"
+
+[END_020_VOICE]
+ja = "「地獄が、あなたを待ってるよ。」"
+en = "Hell is waiting for you."
+vi = "“Địa Ngục đang chờ {{goi}} đó.”"
+
+[END_030]
+ja = "COCYTUS"
+en = "COCYTUS"
+vi = "COCYTUS"
+
+[END_030_VOICE]
+ja = "「大丈夫。わたしの愛で上書きしてあげるから。」"
+en = "Don't worry. I'll overwrite it with my love."
+vi = "“Không sao đâu. Để tôi ghi đè lên bằng tình yêu của tôi nhé.”"
+"Tui (kiểu 2)" = "“Không sao hết. Để tui ghi đè lên bằng tình yêu của tui nha.”"
+"Chị" = "“Không sao đâu. Để chị ghi đè lên bằng tình yêu của chị nhé.”"
+"Em" = "“Hổng sao đâu. Để em ghi đè lên bằng tình yêu của em nha.”"
+
+[END_040]
+ja = "DARLING DIED"
+en = "DARLING DIED"
+vi = "NGƯỜI YÊU ĐÃ CHẾT"
+
+[END_040_VOICE]
+ja = "「ごめんね。床の掃除、ちゃんとしておくから。」"
+en = "Sorry. I'll give the floor a good cleaning."
+vi = "“Xin lỗi nhé. Sàn nhà để tôi lau cho thật sạch.”"
+"Tui (kiểu 2)" = "“Xin lỗi nha. Tui lau sàn sạch bong cho.”"
+"Chị" = "“Xin lỗi nhé. Chị sẽ lau sàn thật sạch.”"
+"Em" = "“Xin lỗi nha. Em lau sàn sạch sẽ liền.”"
+
+[END_050]
+ja = "SELF-POLLUTION"
+en = "SELF-POLLUTION"
+vi = "TỰ SƯỚNG"
+
+[END_050_VOICE]
+ja = "「ひとりで、逝っちゃうのは禁止だよ！」"
+en = "No finishing all by yourself!"
+vi = "“Cấm đi một mình đấy!”"
+"Tui (kiểu 2)" = "“Cấm một mình lên đỉnh nha!”"
+
+[END_060]
+ja = "PANDORA'S BOX"
+en = "PANDORA'S BOX"
+vi = "HỘP PANDORA"
+
+[END_060_VOICE]
+ja = "「死んで、忘れちゃおうね。」"
+en = "Just die and forget all about it."
+vi = "“Chết đi, rồi quên hết nhé.”"
+
+[END_070]
+ja = "BEHOLD, HELL IS WITHIN YOU"
+en = "BEHOLD, HELL IS WITHIN YOU"
+vi = "HÃY NHÌN, ĐỊA NGỤC NẰM TRONG LÒNG"
+
+[END_070_VOICE]
+ja = "「あなたには地獄が必要なの。」"
+en = "What you need is Hell."
+vi = "“Thứ {{goi}} cần là Địa Ngục đó.”"
+
+[END_080]
+ja = "GODDESS REGAINED"
+en = "GODDESS REGAINED"
+vi = "NỮ THẦN TRỞ LẠI"
+
+[END_080_VOICE]
+ja = "「ばいばい。」"
+en = "Bye-bye."
+vi = "“Bái bai nha.”"
+
+[END_090]
+ja = "PARADISE LOST"
+en = "PARADISE LOST"
+vi = "THIÊN ĐƯỜNG MẤT"
+
+[END_090_VOICE]
+ja = "「ず～っと、ずぅ～～っと、一緒にいようね。」"
+en = "Let's stay together forever and ever."
+vi = "“Mãi~ mãi~~ mãi mãi luôn, mình ở bên nhau nhé.”"
+
+[END_100]
+ja = "A TOAST TO HELL"
+en = "A TOAST TO HELL"
+vi = "CẠN LY VÌ ĐỊA NGỤC"
+
+[END_100_VOICE]
+ja = "「地獄は堪能できた？」"
+en = "Did you savor every bit of Hell?"
+vi = "“{{Goi}} thưởng thức Địa Ngục đã đời chưa?”"
+"Tui (kiểu 2)" = "“Địa Ngục đã đời chưa nè?”"
+
+[END_HEADING_BAD]
+ja = "BAD END"
+en = "BAD END"
+vi = "KẾT THÚC XẤU"
+
+[END_HEADING_TRUE_Q]
+ja = "TRUE END?"
+en = "TRUE END?"
+vi = "KẾT THÚC THẬT?"
+
+[END_HEADING_TRUE]
+ja = "TRUE END"
+en = "TRUE END"
+vi = "KẾT THÚC THẬT"
+
+[END_HEADING_HAPPY]
+ja = "HAPPY END"
+en = "HAPPY END"
+vi = "KẾT THÚC TỐT ĐẸP"

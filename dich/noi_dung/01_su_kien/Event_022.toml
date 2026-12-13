@@ -1,0 +1,32 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (4 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_022_000]
+ja = "えー？　もう逝っちゃいそうなの？"
+en = "What? You're about to finish already?"
+vi = "Hả~? Mới vậy mà sắp ra rồi hả?"
+"Tui (kiểu 2)" = "Hả? Sắp xịt rồi hả trời?"
+
+[EVE_022_010]
+ja = "でも〜……。\nまだまだ満足してないよね？"
+en = "But...\nyou're nowhere near satisfied yet, are you?"
+vi = "Nhưng mà~……\nmới chừng này đâu đã thoả mãn nổi, đúng không?"
+
+[EVE_022_020]
+ja = "ダーリン。おかえり。\nもうわたしと、したくなっちゃった？"
+en = "Welcome back, Darling.\nIn the mood to do it with me again already?"
+vi = "{{Yeu_tan}} của {{xung}} về rồi nè.\nLại thèm làm với tôi nữa rồi hả?"
+"Tui (kiểu 2)" = "{{Yeu}} của tui về rồi hả.\nLại thèm làm với tui nữa rồi hả?"
+"Chị" = "{{Yeu}} của chị về rồi à.\nLại muốn làm với chị nữa rồi sao?"
+"Em" = "{{Yeu}} của em về rồi nè.\nLại muốn làm với em nữa rồi hả?"
+
+[EVE_022_030]
+ja = "大丈夫。今夜は、ダーリンがからっぽになるまで\nつきあってあげるから。"
+en = "Don't worry, Darling. Tonight, I'll keep you company\nuntil I've squeezed every bit of you dry."
+vi = "Đừng lo, {{yeu_tan}}. Đêm nay tôi chiều {{goi}}\ncho tới khi vắt kiệt không còn một giọt."
+"Tui (kiểu 2)" = "Đừng lo, {{yeu}}. Tối nay tui chơi với {{goi}}\ntới khi bị vắt sạch bách luôn."
+"Chị" = "Đừng lo, {{yeu}}. Đêm nay chị chiều {{goi}}\ncho tới khi vắt kiệt không còn một giọt."
+"Em" = "Đừng lo nha, {{yeu}}. Đêm nay em chiều {{goi}}\ntới khi cạn sạch hông còn gì luôn."

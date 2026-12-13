@@ -1,0 +1,30 @@
+# Các mục hiện trong Cài đặt -> Ngôn ngữ của game. Mỗi mục = 1 tổ hợp preset.
+# File này do công cụ chon_xung_ho.pyw ghi; sửa tay cũng được.
+# slot: ngôn ngữ gốc bị thay. Dùng được: fr de it es es-419 pt-br pl ru (tr, en nếu cần).
+# ten_nguoi_choi: tên dùng cho biến {{ten}} (preset P-Neu/Custom).
+
+[[muc]]
+slot = "fr"
+ten = "Tiếng Việt · Em / Masc"
+chon = { femme = "Em", player = "P-Masc" }
+
+[[muc]]
+slot = "de"
+ten = "Tiếng Việt · Chị / Fem"
+chon = { femme = "Chị", player = "P-Fem" }
+
+[[muc]]
+slot = "it"
+ten = "Tiếng Việt · Tui2 / Neu"
+chon = { femme = "Tui (kiểu 2)", player = "P-Neu" }
+
+[[muc]]
+slot = "es"
+ten = "Tiếng Việt · Tui1 / Tên"
+ten_nguoi_choi = "Mây"
+chon = { femme = "Tui (kiểu 1)", player = "P-Neu/Custom" }
+
+[[muc]]
+slot = "pt-br"
+ten = "Tiếng Việt · Tôi / Fem"
+chon = { femme = "Tôi", player = "P-Fem" }

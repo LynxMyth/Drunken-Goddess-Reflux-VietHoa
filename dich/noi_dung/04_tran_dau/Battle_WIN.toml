@@ -1,0 +1,55 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (10 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_WIN_PHASE000_000]
+ja = "おろろろろ……。"
+en = "Bleeeurgh..."
+vi = "Ọc ọc ọc……"
+
+[BATTLE_WIN_PHASE000_010]
+ja = "うぉぇ〜〜〜……。"
+en = "Uuurgh..."
+vi = "Ọe~~~……"
+
+[BATTLE_WIN_PHASE000_020]
+ja = "うげぇ〜〜〜……。"
+en = "Hueeergh..."
+vi = "Ụa~~~……"
+
+[BATTLE_WIN_PHASE010_000]
+ja = "ウッ……！！"
+en = "Hurk!"
+vi = "Ực……!!"
+
+[BATTLE_WIN_PHASE010_010]
+ja = "無理……！！"
+en = "Too much!"
+vi = "Không nổi……!!"
+
+[BATTLE_WIN_PHASE010_020]
+ja = "うぷ……！！"
+en = "Urp!"
+vi = "Ọc……!!"
+
+[BATTLE_WIN_PHASE010_030]
+ja = "ギブ……。"
+en = "I give up..."
+vi = "Chịu thua……"
+
+[BATTLE_WIN_PHASE010_040]
+ja = "ぐぅぅ……！！"
+en = "Nnngh!"
+vi = "Gừ ừ……!!"
+
+[BATTLE_WIN_PHASE040_000]
+ja = "うぎゃぁ……！！"
+en = "Aaaagh!"
+vi = "Á á á……!!"
+
+[BATTLE_WIN_PHASE040_010]
+ja = "ダメ……！！"
+en = "No!"
+vi = "Không được……!!"

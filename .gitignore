@@ -1,0 +1,31 @@
+# Dữ liệu trích từ game (nặng, thuộc bản quyền game) — tạo lại bằng scripts
+extract/
+
+# Công cụ bên thứ ba tải về (retoc, FModel, UAssetGUI, Oodle DLL)
+tools/
+
+# Sản phẩm build
+build/
+installer/_build/
+web/dist/
+
+# File tạm khi build/test web; chỉ giữ các script tham chiếu
+web/_work/*
+!web/_work/*.py
+!web/_work/*.mjs
+
+# Python
+__pycache__/
+*.pyc
+
+# Hệ điều hành / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# File zip tải về khi thử bản web, log, thiết lập cục bộ
+*.zip
+*.log
+.claude/

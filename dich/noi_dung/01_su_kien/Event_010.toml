@@ -1,0 +1,60 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (8 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_010_000]
+ja = "……んッ……。……ダメ……もう……。\nわたし…………。"
+en = "Nngh... No... I can't...\nI'm..."
+vi = "……Ưm…… Không…… không chịu nổi nữa……\nTôi…………"
+"Tui (kiểu 2)" = "……Ưm…… Hổng được…… hết nổi rồi……\nTui…………"
+"Chị" = "……Ưm…… Không…… chị không chịu nổi nữa……\nChị…………"
+"Em" = "……Ưm…… Hông…… em hông chịu nổi nữa……\nEm…………"
+
+[EVE_010_010]
+ja = "……うぇっ……。"
+en = "Uuurgh..."
+vi = "……Ọe……"
+
+[EVE_010_020]
+ja = "う゛ぇっうぇ……ッ……オロロロロロッ。"
+en = "Hurk... Hurk... Bleeeurgh!"
+vi = "Ọẹ…… ọe…… Ọ ọ ọ ọ ọc!"
+
+[EVE_010_030]
+ja = "……悪魔のわたしが負けちゃうなんて。\nさすがダーリン。すごいよ……うぷ。"
+en = "A demon like me, actually losing.\nThat's my Darling. You're amazing... Urp!"
+vi = "……Ác quỷ như tôi mà lại thua.\nĐúng là {{yeu}} của tôi. Giỏi quá…… ọc."
+"Tui (kiểu 2)" = "……Ác quỷ như tui mà thua cho được.\nĐỉnh thật đó {{yeu}}. Giỏi quá trời…… ọc."
+"Chị" = "……Ác quỷ như chị mà lại thua.\nGiỏi thật đấy, {{yeu}}. Đỉnh quá…… ọc."
+"Em" = "……Ác quỷ như em mà thua rồi.\nGiỏi quá à, {{yeu}} ơi…… ọc."
+
+[EVE_010_040]
+ja = "……でも、まさか、\nこれで終わりだなんて思ってないよね……？"
+en = "But you don't seriously think\nit ends here, do you?"
+vi = "……Nhưng mà, {{goi}} đâu có nghĩ\nchuyện chỉ kết thúc ở đây thôi, đúng không……?"
+"Tui (kiểu 2)" = "……Mà {{goi}} đâu có ngây thơ nghĩ\nhết là hết ở đây đâu ha……?"
+"Em" = "……Nhưng mà, {{goi}} đâu có nghĩ\nchỉ vậy là hết đâu, đúng hông……?"
+
+[EVE_010_050]
+ja = "……まだまだ、続くよ……。\nダーリンが死ぬまで、永遠に……。"
+en = "This will go on and on, Darling...\nForever... until you die..."
+vi = "……Còn lâu mới hết đâu, {{yeu_tan}}……\nChơi hoài hoài…… tới khi {{goi}} chết luôn……"
+"Tui (kiểu 2)" = "……Còn dài dài à nha {{yeu}}……\nTới chừng {{goi}} chết luôn……"
+"Chị" = "……Còn lâu mới hết đâu, {{yeu}}……\nMãi mãi…… đến khi {{goi}} chết……"
+"Em" = "……Còn tiếp nữa đó, {{yeu}}……\nMãi mãi…… tới khi {{goi}} chết……"
+
+[EVE_010_060]
+ja = "――だから次も、刺激的なプレイにしようね。"
+en = "So next time, let's make it a thrilling round, okay?"
+vi = "――Nên lần sau mình chơi cho bốc lửa hơn nữa nha."
+"Tui (kiểu 2)" = "――Nên lần tới mình chơi cho bốc lửa hơn nha."
+
+[EVE_010_070]
+ja = "続き――したくなったら、声をかけてね。"
+en = "When you want more, come talk to me."
+vi = "Muốn chơi tiếp――thì cứ hú tôi nha."
+"Tui (kiểu 2)" = "Muốn chơi tiếp――thì cứ hú tui nha."
+"Chị" = "Muốn tiếp tục――thì cứ gọi chị nhé."
+"Em" = "Muốn tiếp tục――thì gọi em nha."

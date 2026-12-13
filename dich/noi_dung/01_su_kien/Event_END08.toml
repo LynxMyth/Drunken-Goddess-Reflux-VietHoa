@@ -1,0 +1,50 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (6 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END08_000]
+ja = "あぁ。可哀想なダーリン。\n大丈夫。大丈夫だからね。ぜったいに、大丈夫。"
+en = "Ahh. My poor Darling.\nIt's okay. It's going to be okay. I promise, it'll be okay."
+vi = "Ahh…… {{Yeu_nghiem}} đáng thương của tôi.\nKhông sao đâu. Không sao đâu mà. Nhất định sẽ không sao."
+"Tui (kiểu 2)" = "Ôi. Tội nghiệp {{yeu}} của tui quá.\nKhông sao đâu. Không sao đâu mà. Chắc chắn là không sao."
+"Chị" = "Ôi. {{Yeu}} đáng thương của chị.\nKhông sao đâu. Không sao đâu mà. Chắc chắn không sao hết."
+"Em" = "Ôi. {{Yeu}} đáng thương của em.\nKhông sao đâu mà. Không sao đâu. Chắc chắn không sao."
+
+[EVE_END08_010]
+ja = "生きるとか、死ぬとかは、どうでもいいの。\nだけど、わたしはただ、あなたに存在してほしいの。"
+en = "Living, dying—none of that matters.\nI just want you to exist."
+vi = "Sống hay chết, sao cũng được.\nTôi chỉ mong {{goi}} cứ còn ở đây thôi."
+"Tui (kiểu 2)" = "Sống hay chết gì cũng kệ.\nTui chỉ cần {{goi}} còn ở đây thôi."
+"Chị" = "Sống hay chết, sao cũng được.\nChị chỉ mong {{goi}} cứ còn ở đây thôi."
+"Em" = "Sống hay chết gì cũng được hết.\nEm chỉ cần {{goi}} còn ở đây thôi mà."
+
+[EVE_END08_020]
+ja = "消えないで。ここにいて。\nわたしを、ひとりにしないで。"
+en = "Don't disappear. Stay here.\nDon't leave me all alone."
+vi = "Đừng biến mất…… Ở lại với tôi.\nĐừng bỏ tôi một mình."
+"Tui (kiểu 2)" = "Đừng biến mất mà. Ở lại với tui đi.\nĐừng bỏ tui một mình mà."
+"Chị" = "Đừng biến mất…… Ở lại với chị.\nĐừng bỏ chị một mình."
+"Em" = "Đừng biến mất mà. Ở lại với em đi mà.\nĐừng bỏ em một mình mà."
+
+[EVE_END08_030]
+ja = "わたしは、あなたに、ただ、いてほしいの。\nあなたの魂に消えてほしくないの。"
+en = "I just... want you... to be here.\nI don't want your soul to fade away."
+vi = "Tôi chỉ…… muốn {{goi}} ở lại đây thôi……\nTôi không muốn linh hồn {{goi}} tan biến……"
+"Tui (kiểu 2)" = "Tui chỉ…… muốn {{goi}} ở lại đây thôi……\nTui không muốn linh hồn {{goi}} tan biến……"
+"Chị" = "Chị chỉ…… muốn {{goi}} ở lại đây thôi……\nChị không muốn linh hồn {{goi}} tan biến……"
+"Em" = "Em chỉ…… muốn {{goi}} ở lại đây thôi……\nEm không muốn linh hồn {{goi}} tan biến……"
+
+[EVE_END08_040]
+ja = "ダーリン。あなたのことが、好きだから。"
+en = "Darling. Because I love you."
+vi = "{{Yeu_nghiem}} của {{xung}} à…… vì {{xung}} thích {{goi}} thật lòng mà."
+"Tui (kiểu 2)" = "{{Yeu}} của {{xung}} ơi…… tại {{xung}} thương {{goi}} thiệt mà."
+"Chị" = "{{Yeu}} của {{xung}} à…… vì {{xung}} thương {{goi}} thật lòng mà."
+"Em" = "{{Yeu}} của {{xung}} ơi…… tại {{xung}} thích {{goi}} lắm mà."
+
+[EVE_END08_050]
+ja = "地獄のお酒で現実なんて忘れて。\n死んで――この地獄で、永遠にいっしょにいよ。"
+en = "Forget all about reality with Hell's liquor.\nDie and stay with me in this Hell forever."
+vi = "Dùng Rượu Địa Ngục mà quên hết đời thực đi.\nChết đi――rồi mình ở bên nhau mãi mãi, ngay trong Địa Ngục này."

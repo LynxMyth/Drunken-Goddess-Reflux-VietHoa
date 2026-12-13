@@ -1,0 +1,95 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (15 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_LUST01_000]
+ja = "色欲の魂Ⅰ"
+en = "Lustful Soul Ⅰ"
+vi = "Linh Hồn Dục Vọng Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_LUST01_010]
+ja = "アタシのちからを望むならば、\n『色欲の罪』を認め、告白なさい。"
+en = "If you want my power, dear,\nadmit the Sin of Lust and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nthì thừa nhận 『Tội Dục Vọng』 và xưng tội đi nào."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_LUST01_020]
+ja = "罪を抱える者よ。その罪に免じて、アタシの魂を委ねましょう。\n一息に飲み干してちょうだい。"
+en = "You who bear sin. For the sake of that sin, I'll give my soul over to you.\nNow drink it down in one breath, won't you?"
+vi = "Hỡi kẻ mang tội. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nUống cạn một hơi cho ta nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_LUST02_000]
+ja = "色欲の魂Ⅱ"
+en = "Lustful Soul Ⅱ"
+vi = "Linh Hồn Dục Vọng Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_LUST02_010]
+ja = "アタシのちからを望むならば、\n『色欲の罪』を求め、告白なさい。"
+en = "If you want my power, dear,\ncrave the Sin of Lust and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nthì hãy thèm khát 『Tội Dục Vọng』 và xưng tội đi nào."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_LUST02_020]
+ja = "罪を重ねる者よ。その罪に免じて、アタシの魂を委ねましょう。\n一息に飲み干してちょうだい。"
+en = "You who pile sin upon sin. For the sake of that sin, I'll give my soul over to you.\nNow drink it down in one breath, won't you?"
+vi = "Hỡi kẻ chồng chất tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nUống cạn một hơi cho ta nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_LUST03_000]
+ja = "色欲の魂Ⅲ"
+en = "Lustful Soul Ⅲ"
+vi = "Linh Hồn Dục Vọng Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_LUST03_010]
+ja = "アタシのちからを望むならば、\n『色欲の罪』に溺れ、告白なさい。"
+en = "If you want my power, dear,\ndrown in the Sin of Lust and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nthì hãy đắm đuối trong 『Tội Dục Vọng』 và xưng tội đi nào."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_LUST03_020]
+ja = "罪に溺れる者よ。その罪に免じて、アタシの魂を委ねましょう。\n一息に飲み干してちょうだい。"
+en = "You who drown in sin. For the sake of that sin, I'll give my soul over to you.\nNow drink it down in one breath, won't you?"
+vi = "Hỡi kẻ chìm đắm trong tội. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nUống cạn một hơi cho ta nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_LUST04_000]
+ja = "色欲の魂Ⅳ"
+en = "Lustful Soul Ⅳ"
+vi = "Linh Hồn Dục Vọng Ⅳ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_LUST04_010]
+ja = "アタシのちからを望むならば、\nもはや贖えぬ『色欲の罪』を告白なさい。"
+en = "If you want my power, dear,\nconfess the Sin of Lust that can no longer be redeemed."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nthì hãy xưng ra 『Tội Dục Vọng』 đã không thể chuộc lại."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_LUST04_020]
+ja = "罪を信仰する者よ。その罪に免じて、アタシの魂を委ねましょう。\n一息に飲み干してちょうだい。"
+en = "You who make a faith of sin. For the sake of that sin, I'll give my soul over to you.\nNow drink it down in one breath, won't you?"
+vi = "Hỡi kẻ tôn thờ tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nUống cạn một hơi cho ta nhé."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_LUST05_000]
+ja = "色欲の魂Ⅴ"
+en = "Lustful Soul Ⅴ"
+vi = "Linh Hồn Dục Vọng Ⅴ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_LUST05_010]
+ja = "アタシのちからを望むならば、\n魂に刻まれた『色欲の罪』を告白なさい。"
+en = "If you want my power, dear,\nconfess the Sin of Lust carved into your soul."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nthì hãy xưng ra 『Tội Dục Vọng』 khắc sâu trong linh hồn ngươi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_LUST05_020]
+ja = "罪の崇拝者よ。その罪に免じて、アタシの魂を委ねましょう。\n一息に飲み干してちょうだい。"
+en = "You who worship sin. For the sake of that sin, I'll give my soul over to you.\nNow drink it down in one breath, won't you?"
+vi = "Hỡi kẻ sùng bái tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nUống cạn một hơi cho ta nhé."
+nguoi_noi = "Linh hồn"

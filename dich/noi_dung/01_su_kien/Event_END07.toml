@@ -1,0 +1,26 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (3 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END07_000]
+ja = "ダメだよ、ダーリン。\n乙女の秘密を勝手に漁るのは。"
+en = "No, no, Darling.\nYou can't go digging through a maiden's secrets without asking."
+vi = "Không được đâu, {{yeu}}.\nTự tiện lục lọi bí mật của thiếu nữ là hư lắm đó."
+"Tui (kiểu 2)" = "Hông được nha, {{yeu}}.\nTự nhiên đi lục đồ bí mật của con gái nhà người ta hả."
+"Em" = "Hổng được đâu, {{yeu}}.\nTự tiện lục bí mật của con gái là hư lắm nha."
+
+[EVE_END07_010]
+ja = "ダーリンといえども、許せない。\n許せないから……。"
+en = "I can't forgive that, Darling. Not even from you.\nI just can't. So..."
+vi = "Dù là {{goi}} đi nữa, tôi cũng không tha được.\nMà đã không tha được thì……"
+"Tui (kiểu 2)" = "Dù là {{goi}} cũng hông tha nha.\nHông tha nên……"
+"Chị" = "Dù là {{goi}} thì chị cũng không tha được.\nKhông tha được nên……"
+"Em" = "Dù là {{goi}} em cũng hổng tha đâu.\nHổng tha được nên……"
+
+[EVE_END07_020]
+ja = "一回、死んじゃおっか？"
+en = "Why don't you die, just once?"
+vi = "Chết thử một lần nhé?"
+"Tui (kiểu 2)" = "Ngỏm một phát cho biết mặt nha?"

@@ -1,0 +1,77 @@
+# Ngữ cảnh: Tên các loại rượu.
+# Người nói chủ yếu: giao diện
+# Nguồn trong game: DA_LocalizeTextData_Drink (12 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SYS_02BOT_10_00]
+ja = "ヘルモット"
+en = "Hellmouth"
+vi = "Hellmouth"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_20_00]
+ja = "ヘルテキーラ"
+en = "Hellquila"
+vi = "Hellquila"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_30_00]
+ja = "お水"
+en = "Water"
+vi = "Nước Lọc"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_40_00]
+ja = "ヘルスピリタス"
+en = "Hellspirytus"
+vi = "Hellspirytus"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_50_00]
+ja = "ルシファブサン"
+en = "Lucifabsinthe"
+vi = "Lucifabsinthe"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_60_00]
+ja = "ベルフェミード"
+en = "Belphemead"
+vi = "Belphemead"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_70_00]
+ja = "アスモレット"
+en = "Asmoretto"
+vi = "Asmoretto"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_80_00]
+ja = "サタウォッカ"
+en = "Satavodka"
+vi = "Satavodka"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_90_00]
+ja = "マモントロー"
+en = "Mammotreau"
+vi = "Mammotreau"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_100_00]
+ja = "レヴィアヴィット"
+en = "Leviavit"
+vi = "Leviavit"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_110_00]
+ja = "ベルゼバボン"
+en = "Beelzebourbon"
+vi = "Beelzebourbon"
+nguoi_noi = "Hệ thống"
+
+[SYS_02BOT_120_00]
+ja = "アスタキーラ"
+en = "Astaquila"
+vi = "Astaquila"
+nguoi_noi = "Hệ thống"

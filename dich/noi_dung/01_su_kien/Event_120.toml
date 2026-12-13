@@ -1,0 +1,72 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (10 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_120_000]
+ja = "ダーリン。続きする？\nそれとも――ここから出ていきたいの？"
+en = "Want to keep going, Darling?\nOr do you want to leave this place?"
+vi = "{{Goi}} muốn chơi tiếp không, {{yeu}}?\nHay là――{{goi}} muốn rời khỏi đây?"
+"Tui (kiểu 2)" = "{{Yeu}} của tui ơi, {{goi}} muốn chơi tiếp hông?\nHay là――{{goi}} muốn dzọt khỏi đây?"
+"Chị" = "{{Yeu}} của chị ơi, {{goi}} muốn chơi tiếp chứ?\nHay là――{{goi}} muốn rời khỏi đây?"
+"Em" = "{{Yeu}} của em ơi, {{goi}} muốn chơi tiếp hông?\nHay là――{{goi}} muốn rời khỏi đây hả?"
+
+[EVE_120_010]
+ja = "大丈夫。もう邪魔なんてしないから。"
+en = "It's okay, I won't get in your way anymore."
+vi = "Yên tâm nha. {{Xung}} không cản đường nữa đâu."
+"Tui (kiểu 2)" = "Yên tâm. Tui hổng cản đường nữa đâu."
+"Em" = "Yên tâm nha. Em hông cản đường nữa đâu."
+
+[EVE_120_020]
+ja = "ただ、現実は地獄よりも地獄。生きて苦しむより、\nわたしといるほうが幸せだと思うけど、ね。"
+en = "It's just that reality is more hellish than Hell. Rather than live and suffer,\nI think you'd be happier with me, y'know?"
+vi = "Có điều, ngoài đời còn địa ngục hơn cả Địa Ngục nữa á. Sống mà khổ vậy,\nthà ở với {{xung}} còn sướng hơn đó, biết không?"
+"Tui (kiểu 2)" = "Có điều, đời thực còn địa ngục hơn cả Địa Ngục. Sống khổ sống sở\nchi bằng ở với tui, sướng hơn nhiều, biết hông?"
+"Chị" = "Có điều, ngoài đời còn địa ngục hơn cả Địa Ngục nữa á. Sống khổ vậy thì để làm gì,\nchị nghĩ ở cạnh chị thì {{goi}} sướng hơn đó, biết không?"
+"Em" = "Có điều, ngoài đời còn địa ngục hơn cả Địa Ngục nữa á. Sống mà khổ,\nem nghĩ ở bên em thì {{goi}} sướng hơn nhiều, đúng hông?"
+
+[EVE_120_CHOICE_CONTINUE]
+ja = "続きがしたい"
+en = "I want to keep going."
+vi = "Muốn chơi tiếp."
+nguoi_noi = "Người chơi"
+
+[EVE_120_030]
+ja = "ふふ。やっぱりあなたはステキなダーリン。\n後悔させない。今度こそ地獄のお酒で逝かせてあげるね。"
+en = "Hee hee. You really are my wonderful Darling.\nYou won't regret it. This time, Hell's liquor will finish you off for sure."
+vi = "Hì hì. Đúng là {{yeu_tan}} của {{xung}} có khác.\nĐừng lo, không hối hận đâu. Lần này {{xung}} nhất định cho {{goi}} lên mây bằng Rượu Địa Ngục nha."
+"Tui (kiểu 2)" = "Hề hề. Đúng là {{yeu}} đỉnh của chóp.\nYên tâm, không hối hận đâu. Lần này tui cho {{goi}} lên bờ xuống ruộng bằng Rượu Địa Ngục luôn!"
+"Chị" = "Hì hì. Đúng là {{yeu}} tuyệt vời của chị.\nĐừng lo, {{goi}} sẽ không hối hận đâu. Lần này chị nhất định đưa {{goi}} lên mây bằng Rượu Địa Ngục."
+"Em" = "Hì hì. Đúng là {{yeu}} tuyệt vời của em có khác.\nĐừng lo, không hối hận đâu. Lần này em nhất định đưa {{goi}} lên mây bằng Rượu Địa Ngục nha~"
+
+[EVE_120_CHOICE_DOOR]
+ja = "扉を開けたい"
+en = "I want to open the door."
+vi = "Muốn mở cửa."
+nguoi_noi = "Người chơi"
+
+[EVE_120_040]
+ja = "……ふーん……？　そっか……。\n……なら、この鍵を使えばいいよ……。"
+en = "Hmm? I see...\nThen go ahead and use this key..."
+vi = "……Hừm……? Vậy hả……\n……Vậy thì cứ xài chiếc chìa khoá này đi……"
+"Tui (kiểu 2)" = "……Hừm……? Vậy hả……\n……Vậy thì xài cái chìa khoá này đi……"
+
+[EVE_120_CHOICE_CLOSE]
+ja = "地獄を閉じたい"
+en = "I want to close Hell."
+vi = "Muốn đóng cửa Địa Ngục."
+nguoi_noi = "Người chơi"
+
+[EVE_120_050]
+ja = "あはは。ダーリンってば……。"
+en = "Ahaha. Oh, Darling..."
+vi = "A ha ha. Thật là, {{yeu}} ơi……"
+"Em" = "A ha ha. Thiệt tình, {{yeu}} ơi……"
+
+[EVE_120_060]
+ja = "――それだけは、赦さないから。"
+en = "That is the one thing that will never be forgiven."
+vi = "――Chỉ riêng điều đó thôi, {{xung}} không tha đâu."
+"Em" = "――Riêng điều đó thì em không tha đâu nha~"

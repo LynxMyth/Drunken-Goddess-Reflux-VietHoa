@@ -1,0 +1,285 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (47 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_F-TRICK_FIRST_000]
+ja = "えへへ。飽きないように、\nゲームをもっと、愉しくしてみない？"
+en = "Ehehe. Why don't we make the game a bit more fun,\nso you don't get bored?"
+vi = "Hì hì. Cho {{goi}} đỡ chán,\nmình chơi vui hơn chút nha?"
+"Tui (kiểu 2)" = "Hì hì. Cho đỡ chán,\nmình chơi lớn chút hông nè?"
+"Em" = "Hì hì. Để {{goi}} khỏi chán,\nmình chơi vui hơn nữa nha?"
+
+[BATTLE_F-TRICK_DOUBLE_000]
+ja = "濃いの、好きでしょ？"
+en = "You like it strong, don't you?"
+vi = "Loại đậm đà ấy, {{goi}} mê mà, đúng không?"
+"Tui (kiểu 2)" = "Rượu nặng, {{goi}} khoái mà ha?"
+"Em" = "Đậm đặc, {{goi}} thích mà hen~?"
+
+[BATTLE_F-TRICK_DOUBLE_010]
+ja = "２倍、愉しもうね！"
+en = "Let's have twice the fun!"
+vi = "Vui gấp đôi nào!"
+"Tui (kiểu 2)" = "Quẩy gấp đôi luôn nè!"
+"Em" = "Mình vui gấp đôi nha!"
+
+[BATTLE_F-TRICK_CHASER_000]
+ja = "コレが欲しかったんでしょ？"
+en = "This is what you wanted, isn't it?"
+vi = "Cái này {{goi}} thèm nãy giờ chứ gì?"
+"Tui (kiểu 2)" = "Món này {{goi}} thèm rỏ dãi chứ gì?"
+
+[BATTLE_F-TRICK_CHASER_010]
+ja = "お・み・ず〜！"
+en = "W-a-t-e-r!"
+vi = "Nước~ lọc~ đây!"
+
+[BATTLE_F-TRICK_SPIRYTUS_000]
+ja = "刺激的なの、好きでしょ？"
+en = "You like a thrill, don't you?"
+vi = "{{Goi}} thích cảm giác mạnh mà, đúng không?"
+"Tui (kiểu 2)" = "{{Goi}} khoái mạnh bạo mà, đúng hông?"
+"Em" = "{{Goi}} thích cảm giác mạnh mà, đúng hông~?"
+
+[BATTLE_F-TRICK_SPIRYTUS_010]
+ja = "オープン・ザ・ヘル！"
+en = "Open the gates of Hell!"
+vi = "Mở cổng Địa Ngục!"
+
+[BATTLE_F-TRICK_SEVEN_000]
+ja = "背徳的なこと、好きでしょ？"
+en = "You like being bad, don't you?"
+vi = "Mấy chuyện hư hỏng, {{goi}} mê lắm mà, đúng không?"
+"Tui (kiểu 2)" = "Mấy trò hư đốn, {{goi}} khoái mà ha?"
+"Em" = "Chuyện hư hỏng, {{goi}} thích mà đúng hông~?"
+
+[BATTLE_F-TRICK_SEVEN_010]
+ja = "エロイム、エッサイム！"
+en = "Eloim, Essaim!"
+vi = "Eloim, Essaim!"
+
+[BATTLE_F-TRICK_ASTARQUIL_000]
+ja = "わたしをたっぷり味わってね！"
+en = "Savor every drop of me!"
+vi = "Nếm tôi cho đã luôn nha!"
+"Tui (kiểu 2)" = "Nếm tui cho đã luôn nha!"
+"Chị" = "Nếm chị cho thật đã nhé!"
+"Em" = "Nếm em cho thật đã nha!"
+
+[BATTLE_F-TRICK_ASTARQUIL_010]
+ja = "ふたりでもっと、気持ちよくなろ？"
+en = "Let's make each other feel even better, okay?"
+vi = "Hai đứa mình sướng thêm chút nữa nha?"
+"Tui (kiểu 2)" = "Hai đứa mình sướng thêm tí nữa hông?"
+"Em" = "Mình cùng sướng thêm nữa nha?"
+
+[BATTLE_F-TRICK_CHAOS_000]
+ja = "めちゃくちゃにしてあげる！"
+en = "I'll wreck you!"
+vi = "Tôi phá {{goi}} tan tành luôn cho coi!"
+"Tui (kiểu 2)" = "Tui phá {{goi}} tơi bời luôn!"
+"Chị" = "Chị sẽ phá {{goi}} tan tành cho xem!"
+"Em" = "Em sẽ phá {{goi}} tan tành luôn á!"
+
+[BATTLE_F-TRICK_CHAOS_010]
+ja = "マンネリ防止もたいせつじゃない？"
+en = "Can't let things get stale, right?"
+vi = "Đổi gió cho đỡ nhàm cũng cần lắm mà, đúng không?"
+
+[BATTLE_F-TRICK_SUDDENDEATH_000]
+ja = "生きるか死ぬか？　飲んで死ぬか！"
+en = "Do or die? Drink and die!"
+vi = "Sống hay chết? Hay là uống đến chết!"
+
+[BATTLE_F-TRICK_SUDDENDEATH_010]
+ja = "死ぬ気で飲もうね。死んでいいから！"
+en = "Drink like your life depends on it. Dying's allowed, too!"
+vi = "Uống như sắp chết đến nơi ấy. Mà chết cũng được!"
+"Tui (kiểu 2)" = "Nốc như sắp chết tới nơi đi. Chết cũng hổng sao!"
+
+[BATTLE_F-TRICK_FOG_000]
+ja = "もっと、ふわふわになろ？"
+en = "Let's float a little higher, okay?"
+vi = "Mình bay bổng thêm chút nữa nhé?"
+"Tui (kiểu 2)" = "Mình lâng lâng thêm tí nữa nha?"
+
+[BATTLE_F-TRICK_FOG_010]
+ja = "頭のモヤも、酔いで解決！"
+en = "Brain fog? Just drink it away!"
+vi = "Đầu óc mụ mị hả? Say một phát là tan hết!"
+"Tui (kiểu 2)" = "Đầu óc mụ mị hả? Xỉn thêm phát là hết liền!"
+
+[BATTLE_F-TRICK_ARMAGEDDON_000]
+ja = "天国と地獄の最終戦争！！"
+en = "The final war between Heaven and Hell!"
+vi = "Đại chiến cuối cùng giữa Thiên Đường và Địa Ngục!!"
+
+[BATTLE_F-TRICK_ARMAGEDDON_010]
+ja = "一か八かだね！！"
+en = "It's all or nothing!"
+vi = "Được ăn cả, ngã về không!!"
+
+[BATTLE_F-TRICK_LIMIT_000]
+ja = "縛られるの、好きでしょ？"
+en = "You like being tied down, don't you?"
+vi = "Bị trói, {{goi}} thích mà đúng không?"
+"Tui (kiểu 2)" = "Bị trói, {{goi}} khoái mà ha?"
+"Em" = "Bị trói á, {{goi}} thích mà đúng hông~?"
+
+[BATTLE_F-TRICK_LIMIT_010]
+ja = "わたしに、縛らせて？"
+en = "Let me tie you down, okay?"
+vi = "Để tôi trói {{goi}} nhé?"
+"Tui (kiểu 2)" = "Để tui trói {{goi}} nha?"
+"Chị" = "Để chị trói {{goi}} nhé?"
+"Em" = "Để em trói {{goi}} nha?"
+
+[BATTLE_F-TRICK_DECREE_000]
+ja = "わたしがルールだよ！"
+en = "I make the rules here!"
+vi = "Tôi là luật đó nha!"
+"Tui (kiểu 2)" = "Tui là luật ở đây nè!"
+"Chị" = "Chị là luật ở đây!"
+"Em" = "Em là luật nè!"
+
+[BATTLE_F-TRICK_DECREE_010]
+ja = "お酒、足りてないんじゃなーい？"
+en = "You haven't had enough to drink, have you?"
+vi = "Hình như {{goi}} uống chưa đủ thì phải~?"
+"Tui (kiểu 2)" = "Hình như {{goi}} nhậu chưa đủ liều hen~?"
+
+[BATTLE_F-TRICK_LAST_000]
+ja = "最後の乾杯！"
+en = "One last toast!"
+vi = "Cạn ly lần cuối!"
+"Tui (kiểu 2)" = "Dzô lần chót!"
+
+[BATTLE_F-TRICK_LAST_010]
+ja = "味わって、飲もうね！"
+en = "Savor it as you drink!"
+vi = "Nhâm nhi cho thấm rồi uống nào!"
+
+[BATTLE_F-TRICK_TRIPLE_000]
+ja = "濃いの、好きでしょ！？"
+en = "You like it strong, don't you?!"
+vi = "Loại đậm đà ấy, {{goi}} mê mà, đúng không!?"
+"Tui (kiểu 2)" = "Rượu nặng, {{goi}} khoái mà ha!?"
+"Em" = "Đậm đặc, {{goi}} thích mà hen~!?"
+
+[BATTLE_F-TRICK_TRIPLE_010]
+ja = "３倍、愉しもうね！"
+en = "Let's have three times the fun!"
+vi = "Vui gấp ba nào!"
+"Tui (kiểu 2)" = "Quẩy gấp ba luôn nè!"
+"Em" = "Mình vui gấp ba nha!"
+
+[BATTLE_F-TRICK_HANGOVER_000]
+ja = "二日酔いは、幸せのスパイス！"
+en = "A hangover is the spice of happiness!"
+vi = "Say dai là gia vị của hạnh phúc đó!"
+
+[BATTLE_F-TRICK_HANGOVER_010]
+ja = "越えられない試練はない！"
+en = "There's no trial you can't overcome!"
+vi = "Làm gì có thử thách nào vượt không nổi!"
+
+[BATTLE_F-TRICK_BLIND_000]
+ja = "見えないのって、ドキドキするよね。"
+en = "Not being able to see makes it so much more thrilling."
+vi = "Không nhìn thấy gì, tim đập thình thịch nhỉ?"
+
+[BATTLE_F-TRICK_BLIND_010]
+ja = "目隠しで、愉しんでね。"
+en = "Have fun with the blindfold on."
+vi = "Bịt mắt rồi thì cứ vui hết mình đi."
+
+[BATTLE_F-TRICK_BLESS_000]
+ja = "ダーリンに、健やかな死を。"
+en = "A healthy death to you, Darling."
+vi = "Chúc {{goi}} một cái chết thật khoẻ mạnh, {{yeu_nghiem}}."
+
+[BATTLE_F-TRICK_BLESS_010]
+ja = "あなたに女神の祈りを。"
+en = "A goddess's prayer, just for you."
+vi = "Lời cầu nguyện của nữ thần, dành riêng cho {{goi}}."
+
+[BATTLE_F-TRICK_NG_000]
+ja = "ダーメ。ダメダメ。許してあげない。"
+en = "No, no, no. I won't allow that."
+vi = "Không~ được đâu. Không được không được, tôi không tha đâu."
+"Tui (kiểu 2)" = "Hổng~ được đâu. Hổng được hổng được, tui hổng tha!"
+"Chị" = "Không~ được đâu. Không được không được, chị không tha."
+"Em" = "Hông~ được đâu. Hông được hông được, em hông tha đâu!"
+
+[BATTLE_F-TRICK_NG_010]
+ja = "おいたはだめだよ？"
+en = "No misbehaving, okay?"
+vi = "Nghịch ngợm là không được đâu nha?"
+
+[BATTLE_F-TRICK_TAX_000]
+ja = "裏切りには、対価を。"
+en = "Betrayal has its price."
+vi = "Phản bội là phải trả giá đó."
+
+[BATTLE_F-TRICK_TAX_010]
+ja = "地獄の沙汰もお金次第。"
+en = "Even in Hell, money talks."
+vi = "Ở Địa Ngục, có tiền là xong hết."
+
+[BATTLE_F-TRICK_COMBO_000]
+ja = "悪魔の本気を見せてあげる！"
+en = "I'll show you what a demon can really do!"
+vi = "Cho {{goi}} biết ác quỷ chơi thật là sao nè!"
+
+[BATTLE_F-TRICK_COMBO_010]
+ja = "これが地獄のおもてなし！"
+en = "Here's a taste of Hell's hospitality!"
+vi = "Địa Ngục tiếp khách là vầy đó!"
+
+[BATTLE_F-TRICK_COMBO_020]
+ja = "ダーリン、欲張っちゃお！"
+en = "Let's get greedy, Darling!"
+vi = "{{Yeu}} ơi, mình tham một chút nha!"
+
+[BATTLE_F-TRICK_COMBO_030]
+ja = "もっと激しくシェイクしよ！"
+en = "Let's shake things even harder!"
+vi = "Lắc mạnh hơn nữa nào!"
+
+[BATTLE_F-TRICK_COMBO_040]
+ja = "たっぷりイジメてあげる！"
+en = "I'll torment you good and hard!"
+vi = "Tôi sẽ bắt nạt {{goi}} cho đã luôn!"
+"Tui (kiểu 2)" = "Tui hành {{goi}} cho tới bến!"
+"Chị" = "Chị sẽ bắt nạt {{goi}} cho đã đời!"
+"Em" = "Em sẽ bắt nạt {{goi}} cho đã luôn nha!"
+
+[BATTLE_F-TRICK_COMBO_050]
+ja = "お愉しみはこれから！"
+en = "The fun's just getting started!"
+vi = "Cuộc vui mới bắt đầu thôi!"
+
+[BATTLE_F-TRICK_COMBO_060]
+ja = "まだ逝っちゃダメだよ！"
+en = "Don't you dare finish yet!"
+vi = "Chưa được lên đỉnh đâu đó!"
+
+[BATTLE_F-TRICK_COMBO_070]
+ja = "もっと激しくしてあげる！"
+en = "I'll make it even rougher!"
+vi = "Tôi làm mạnh tay hơn nữa nha!"
+"Tui (kiểu 2)" = "Tui mạnh tay hơn nữa cho coi!"
+"Chị" = "Chị sẽ làm mạnh bạo hơn nữa!"
+"Em" = "Em sẽ làm mạnh hơn nữa nha!"
+
+[BATTLE_F-TRICK_COMBO_080]
+ja = "忘れられない夜にしよ！"
+en = "Let's make it a night we'll never forget!"
+vi = "Làm cho đêm nay nhớ đời luôn nha!"
+
+[BATTLE_F-TRICK_COMBO_090]
+ja = "いっしょに蕩けちゃお！"
+en = "Let's melt away together!"
+vi = "Cùng tan chảy nào!"

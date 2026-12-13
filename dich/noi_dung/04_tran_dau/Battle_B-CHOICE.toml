@@ -1,0 +1,42 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (6 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_B-CHOICE_PHASE000_000]
+ja = "ふふ。はじまりの一杯だね。"
+en = "Hee hee, the first drink of the round."
+vi = "Hì hì. Ly mở màn đây nhỉ."
+
+[BATTLE_B-CHOICE_PHASE000_010]
+ja = "さぁ、ダーリンから選んでいいよ？"
+en = "Go on, Darling, you can pick first."
+vi = "Nào, {{goi}} cứ chọn trước đi, tôi nhường đó."
+"Tui (kiểu 2)" = "Nè, {{goi}} chọn trước đi, tui nhường á."
+"Chị" = "Nào, {{goi}} chọn trước đi, chị nhường đấy."
+"Em" = "Nào, {{goi}} chọn trước đi, em nhường á~"
+
+[BATTLE_B-CHOICE_PHASE000_020]
+ja = "ダーリン、選んで。"
+en = "Choose, Darling."
+vi = "{{Yeu}} ơi, chọn đi nào."
+
+[BATTLE_B-CHOICE_PHASE000_030]
+ja = "刺激的な夜にしようね。"
+en = "Let's make it an exciting night."
+vi = "Mình làm đêm nay bốc lửa chút nha."
+"Tui (kiểu 2)" = "Làm cho đêm nay bốc lửa luôn nha."
+
+[BATTLE_B-CHOICE_PHASE000_040]
+ja = "ふたりで気持ちよくなろ？"
+en = "Let's make each other feel good, okay?"
+vi = "Hai mình cùng làm nhau sướng nhé?"
+"Tui (kiểu 2)" = "Hai đứa mình cùng phê nha?"
+"Chị" = "Hai ta cùng làm nhau sướng nhé, {{yeu}}?"
+"Em" = "Hai đứa mình cùng sướng nha, {{yeu}}~?"
+
+[BATTLE_B-CHOICE_PHASE000_050]
+ja = "悪魔は自由意志を尊ぶの。"
+en = "Demons respect free will, you know."
+vi = "Ác quỷ xưa nay trọng ý chí tự do mà."

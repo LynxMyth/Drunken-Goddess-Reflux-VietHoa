@@ -1,0 +1,80 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (12 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_200_000]
+ja = "ダーリン。ダメだよ。地獄が消えたら、\nあなたが救われる場所がなくなっちゃう。"
+en = "You can't, Darling. If Hell disappears,\nthere'll be no place left where you can be saved."
+vi = "{{Yeu}} ơi, không được đâu. Địa Ngục mà biến mất rồi,\n{{goi}} còn chỗ nào để được cứu nữa đâu."
+"Tui (kiểu 2)" = "{{Yeu}} ơi, hổng được đâu nha. Địa Ngục mà bốc hơi rồi,\n{{goi}} biết tìm đâu ra chỗ để được cứu hả trời."
+"Em" = "{{Yeu}} ơi, hông được đâu mà. Địa Ngục mà biến mất,\n{{goi}} hông còn chỗ nào để được cứu nữa hết á."
+
+[EVE_200_010]
+ja = "あなたは、現実から逃げたいんでしょ？\n生きるのがしんどいんでしょ？"
+en = "You want to escape from reality, don't you?\nLiving is just too hard, isn't it?"
+vi = "{{Goi}} muốn trốn khỏi đời thực, đúng không?\nSống mệt mỏi lắm rồi, phải không?"
+"Tui (kiểu 2)" = "{{Goi}} muốn chuồn khỏi đời thực, đúng hông?\nSống mệt muốn xỉu rồi, phải hông?"
+"Em" = "{{Goi}} muốn trốn khỏi thực tại, đúng hông?\nSống mệt quá rồi, phải hông?"
+
+[EVE_200_020]
+ja = "ニンゲンは二度生まれる。\n一度目は存在するために、二度目は生きるために。"
+en = "Humans are born twice.\nThe first time is to exist, but the second time is to live."
+vi = "Con người sinh ra hai lần.\nLần đầu để tồn tại, lần thứ hai để sống."
+
+[EVE_200_030]
+ja = "なら、魂が存在しているだけで十分だと思わない？\n死んで、地獄へ堕ちても構わないよね？"
+en = "Then don't you think it's enough for your soul to simply exist?\nYou wouldn't mind dying and falling into Hell, would you?"
+vi = "Vậy thì cứ để linh hồn tồn tại thôi là đủ rồi, {{goi}} không thấy vậy sao?\nChết đi rồi rớt xuống Địa Ngục cũng đâu có sao, đúng không?"
+"Tui (kiểu 2)" = "Vậy thì linh hồn còn tồn tại là đủ rồi, {{goi}} thấy hông?\nChết rồi rớt xuống Địa Ngục cũng đâu sao, đúng hông?"
+"Em" = "Vậy thì chỉ cần linh hồn còn tồn tại là đủ rồi, {{goi}} thấy hông?\nChết đi rồi rơi xuống Địa Ngục cũng hổng sao, đúng hông?"
+
+[EVE_200_040]
+ja = "この地獄だけが、あなたの生を否定し、\nあなたの存在だけを肯定できるの。"
+en = "Only this Hell can deny your life\nand affirm your existence alone."
+vi = "Chỉ có Địa Ngục này là không đòi {{goi}} phải sống,\nvà vẫn chấp nhận {{goi}} chỉ cần còn tồn tại."
+
+[EVE_200_050]
+ja = "だから、あなたが酔って地獄の終わりを望んでも、\nその選択は、あなたの魂を救済しない。"
+en = "So even if you get drunk and wish for Hell to end,\nthat choice won't save your soul."
+vi = "Nên dù {{goi}} có say rồi mong Địa Ngục chấm dứt,\nlựa chọn đó cũng không cứu được linh hồn {{goi}} đâu."
+"Tui (kiểu 2)" = "Nên dù {{goi}} có xỉn quắc cần câu rồi mong Địa Ngục chấm dứt,\nlựa chọn đó cũng hổng cứu được linh hồn {{goi}} đâu."
+
+[EVE_200_060]
+ja = "――ダーリン。わたし、本気であなたを堕とすね。"
+en = "I'm going to drag you down for real now, Darling."
+vi = "――{{Yeu}} ơi. Lần này {{xung}} kéo {{goi}} xuống tận đáy thật đó."
+"Tui (kiểu 2)" = "――{{Yeu}} ơi. Tui kéo {{goi}} xuống vực thật đây nha."
+"Chị" = "――{{Yeu}} ơi. Lần này chị kéo {{goi}} xuống vực thật đó nè."
+"Em" = "――{{Yeu}} ơi. Em sẽ kéo {{goi}} xuống vực thật đó nha."
+
+[EVE_200_070]
+ja = "おろろろろろろ。"
+en = "Bleeeeeurgh."
+vi = "Ọe ọe ọe ọe ọe ọe."
+
+[EVE_200_080]
+ja = "これは、わたしが飲みこんでいた、あなたの現実。\nお酒のちからで忘れていた、あなたの魂のすべて。"
+en = "This is your reality, the one I'd swallowed down.\nEverything in your soul that you'd forgotten thanks to the liquor."
+vi = "Đây là đời thực của {{goi}}, thứ {{xung}} đã nuốt xuống giùm {{goi}} nãy giờ.\nTất cả những gì trong linh hồn {{goi}}, mà nhờ có rượu {{goi}} mới quên được."
+"Tui (kiểu 2)" = "Đây là đời thực của {{goi}}, thứ tui nuốt giùm nãy giờ đó.\nTất cả những gì trong linh hồn {{goi}}, nhờ rượu mà quên sạch trơn."
+
+[EVE_200_090]
+ja = "地獄よりつら～い、現実の記憶。"
+en = "Memories of a reality that's waaay more painful than Hell."
+vi = "Ký ức đời thực, đau hơn cả Địa Ngục nữa~"
+"Tui (kiểu 2)" = "Ký ức đời thực, còn khổ hơn cả Địa Ngục luôn~"
+
+[EVE_200_100]
+ja = "ふふ。あなたに地獄が必要なわけ、わかったでしょ？"
+en = "Hee hee. Now you see why you need Hell, right?"
+vi = "Hì hì. Giờ thì {{goi}} hiểu vì sao cần Địa Ngục rồi chứ?"
+"Tui (kiểu 2)" = "Hề hề. Giờ {{goi}} hiểu vì sao cần Địa Ngục rồi hén?"
+"Em" = "Hì hì. Giờ {{goi}} hiểu vì sao cần Địa Ngục rồi hông?"
+
+[EVE_200_110]
+ja = "あなたの魂は、現実の苦しみを思い出した。"
+en = "Your soul remembered the pain of reality."
+vi = "Linh hồn của ngươi đã nhớ lại nỗi đau của thực tại."
+nguoi_noi = "Linh hồn"

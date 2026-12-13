@@ -1,0 +1,31 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (4 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_040_000]
+ja = "ダーリン。わたし、気づいてるよ。\nあなたの魂が強く、たくましくなってること。"
+en = "I've noticed, Darling.\nYour soul is getting stronger. Sturdier."
+vi = "{{Yeu_tan}} ơi, tôi biết hết đó.\nLinh hồn của {{goi}} dạo này cứng cáp hơn hẳn rồi."
+"Tui (kiểu 2)" = "{{Yeu}} ơi, tui biết hết nha.\nLinh hồn {{goi}} dạo này cứng cáp, trâu bò hơn hẳn."
+"Chị" = "{{Yeu}} ơi, chị biết hết đấy.\nLinh hồn của {{goi}} đang mạnh mẽ, vững vàng hơn rồi."
+"Em" = "{{Yeu}} ơi, em biết hết đó.\nLinh hồn của {{goi}} đang mạnh mẽ, vững vàng hơn rồi."
+
+[EVE_040_010]
+ja = "……だから、ね……。"
+en = "So, you see..."
+vi = "……Cho nên, ừm……"
+
+[EVE_040_020]
+ja = "ダーリンが心ゆくまで満足するように、\nわたし、もっと乱れていいよね？"
+en = "I can let myself go a bit wild, right, Darling?\nAnything to leave you completely satisfied."
+vi = "Để {{goi}} thoả mãn thật trọn vẹn,\ntôi hư hơn xíu cũng được chứ, {{yeu_tan}}?"
+"Tui (kiểu 2)" = "Để {{goi}} đã đời luôn,\ntui quậy banh nóc hơn xíu cũng được hen {{yeu}}?"
+"Chị" = "Để {{goi}} thoả mãn thật trọn vẹn,\nchị buông thả hơn một chút cũng được chứ, {{yeu}}?"
+"Em" = "Để {{goi}} thoả mãn thật trọn vẹn,\nem buông thả hơn chút cũng được hen, {{yeu}}?"
+
+[EVE_040_030]
+ja = "今際の際――生涯に一度の夜だから。\n刺激的なワンナイトに、しないとね。"
+en = "After all, you only get one last night.\nSo we'd better make it a thrilling one."
+vi = "Sắp lìa đời rồi mà――đêm này chỉ có một lần trong đời thôi.\nPhải cho nó thật bốc lửa mới được chứ."

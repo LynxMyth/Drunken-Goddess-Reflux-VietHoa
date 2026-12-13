@@ -1,0 +1,251 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (44 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_TRICK_CHECK_000]
+ja = "ばーん。"
+en = "Burn."
+vi = "Bùm."
+
+[BATTLE_TRICK_CHECK_010]
+ja = "良く燃えるでしょ？"
+en = "Burns nicely, doesn't it?"
+vi = "Cháy ngon chưa?"
+
+[BATTLE_TRICK_CHECK_020]
+ja = "ふぁいあ。"
+en = "FIRE."
+vi = "Phai-a~."
+
+[BATTLE_TRICK_CHECK_030]
+ja = "BOMB！"
+en = "BOMB!"
+vi = "BOMB!"
+
+[BATTLE_TRICK_TWOHAND_000]
+ja = "欲張りさん。"
+en = "Someone's greedy."
+vi = "Tham lam ghê."
+
+[BATTLE_TRICK_TWOHAND_010]
+ja = "両手で愛して。"
+en = "Love me with both hands."
+vi = "Yêu tôi bằng cả hai tay đi."
+"Tui (kiểu 2)" = "Yêu tui bằng cả hai tay đi."
+"Chị" = "Yêu chị bằng cả hai tay đi."
+"Em" = "Yêu em bằng cả hai tay đi."
+
+[BATTLE_TRICK_TWOHAND_020]
+ja = "我慢しないで……。"
+en = "Don't hold back..."
+vi = "Đừng nhịn mà……"
+
+[BATTLE_TRICK_TWOHAND_030]
+ja = "いっぱい求めて。"
+en = "Crave more. Lots more."
+vi = "Đòi thêm đi, đòi thật nhiều vào."
+
+[BATTLE_TRICK_COOLDOWN_000]
+ja = "スッキリした？"
+en = "Feeling better now?"
+vi = "Nhẹ người chưa nào?"
+
+[BATTLE_TRICK_COOLDOWN_010]
+ja = "いっぱいでたね。"
+en = "Look how much came out."
+vi = "Ra nhiều ghê nhỉ."
+
+[BATTLE_TRICK_COOLDOWN_020]
+ja = "元気になったね。"
+en = "You've perked right back up."
+vi = "Khoẻ lại rồi nhỉ."
+
+[BATTLE_TRICK_COOLDOWN_030]
+ja = "まだイけるよね？"
+en = "You can go again, can't you?"
+vi = "Vẫn còn lên được nữa chứ?"
+
+[BATTLE_TRICK_BREAKTHROUGH_000]
+ja = "乱暴なの、好き。"
+en = "I like it rough."
+vi = "Tôi thích mạnh bạo."
+"Tui (kiểu 2)" = "Tui thích kiểu mạnh bạo."
+"Chị" = "Chị thích mạnh bạo."
+"Em" = "Em thích mạnh bạo á."
+
+[BATTLE_TRICK_BREAKTHROUGH_010]
+ja = "もっと、強くして。"
+en = "Do it harder."
+vi = "Mạnh hơn nữa đi."
+
+[BATTLE_TRICK_BREAKTHROUGH_020]
+ja = "手加減、しないで。"
+en = "Don't go easy on me."
+vi = "Đừng có nương tay."
+
+[BATTLE_TRICK_BREAKTHROUGH_030]
+ja = "めちゃくちゃにして。"
+en = "Wreck me."
+vi = "Làm tôi tan nát đi."
+"Tui (kiểu 2)" = "Phá tui tan nát đi."
+"Chị" = "Làm chị tan nát đi."
+"Em" = "Làm em tan nát đi."
+
+[BATTLE_TRICK_DEMONBLESSING_000]
+ja = "もっとダメにして。"
+en = "Ruin me even more."
+vi = "Làm tôi hư hỏng thêm nữa đi."
+"Tui (kiểu 2)" = "Làm tui hư thêm nữa đi."
+"Chị" = "Làm chị hư hỏng thêm nữa đi."
+"Em" = "Làm em hư thêm nữa đi."
+
+[BATTLE_TRICK_DEMONBLESSING_010]
+ja = "もっと堕ちちゃえ。"
+en = "Go on, fall deeper."
+vi = "Sa ngã sâu thêm nữa đi nào."
+
+[BATTLE_TRICK_DEMONBLESSING_020]
+ja = "ふふ。悪い子。"
+en = "Hee hee. Naughty, naughty!"
+vi = "Hí hí. Đồ hư."
+
+[BATTLE_TRICK_DEMONBLESSING_030]
+ja = "もう戻れないよ。"
+en = "There's no going back now."
+vi = "Hết đường quay đầu rồi nha."
+
+[BATTLE_TRICK_HEAVENHELL_000]
+ja = "神様のいうとおり？"
+en = "Leaving it up to the gods?"
+vi = "Ông trời chỉ đâu đánh đó hả?"
+
+[BATTLE_TRICK_HEAVENHELL_010]
+ja = "お祈り、届いた？"
+en = "Did your prayer get through?"
+vi = "Cầu nguyện tới nơi chưa ta?"
+
+[BATTLE_TRICK_HEAVENHELL_020]
+ja = "冒涜って良いよね？"
+en = "Blasphemy feels good, doesn't it?"
+vi = "Báng bổ sướng ghê, đúng không?"
+
+[BATTLE_TRICK_HEAVENHELL_030]
+ja = "神様って、チョロいよね。"
+en = "The gods are such pushovers."
+vi = "Thần thánh dễ xơi thật."
+
+[BATTLE_TRICK_MADNESSBELL_000]
+ja = "変になりそう……。"
+en = "I'm starting to feel strange..."
+vi = "Tôi thấy mình sắp không bình thường nữa……"
+"Tui (kiểu 2)" = "Tui thấy mình sắp quặc quạc mất rồi……"
+"Chị" = "Chị thấy mình sắp không bình thường nữa rồi……"
+"Em" = "Em thấy lạ lắm rồi……"
+
+[BATTLE_TRICK_MADNESSBELL_010]
+ja = "乱されちゃうかも……。"
+en = "I might come undone..."
+vi = "Chắc tôi loạn mất……"
+"Tui (kiểu 2)" = "Chắc tui loạn mất tiêu……"
+"Chị" = "Chắc chị loạn mất……"
+"Em" = "Chắc em loạn mất……"
+
+[BATTLE_TRICK_MADNESSBELL_020]
+ja = "頭、とろけちゃう……。"
+en = "My head's melting..."
+vi = "Đầu óc tôi tan chảy mất……"
+"Tui (kiểu 2)" = "Đầu tui tan chảy mất tiêu……"
+"Chị" = "Đầu óc chị tan chảy mất……"
+"Em" = "Đầu em tan chảy mất……"
+
+[BATTLE_TRICK_MADNESSBELL_030]
+ja = "頭、ばかになっちゃう……。"
+en = "My brain's turning to mush..."
+vi = "Đầu tôi hư mất rồi……"
+"Tui (kiểu 2)" = "Đầu tui hư luôn rồi……"
+"Chị" = "Đầu óc chị hỏng mất rồi……"
+"Em" = "Đầu em hỏng mất rồi……"
+
+[BATTLE_TRICK_PUKEYKISS_000]
+ja = "……ダーリン……？"
+en = "Darling...?"
+vi = "……{{Yeu}}……?"
+
+[BATTLE_TRICK_PUKEYKISS_001]
+ja = "……えっ……！？　ちょっ……まっ……キス……！？"
+en = "Huh?! W-Wait... a kiss?!"
+vi = "……Hả……!? Khoan……đợi……hôn……!?"
+
+[BATTLE_TRICK_PUKEYKISS_010]
+ja = "……吐きそう……？"
+en = "Feeling sick...?"
+vi = "……Buồn nôn à……?"
+
+[BATTLE_TRICK_PUKEYKISS_011]
+ja = "……ほぇ……！？　ちょっ……まっ……コッチ……！？"
+en = "Wha?! W-Wait, over here?!"
+vi = "……Hả……!? Khoan……đợi……bên này……!?"
+
+[BATTLE_TRICK_PUKEYKISS_020]
+ja = "……ダーリン……？"
+en = "Darling...?"
+vi = "……{{Yeu}}……?"
+
+[BATTLE_TRICK_PUKEYKISS_021]
+ja = "……えっ……！？　待っ……目が……怖いけど……！？"
+en = "Huh?! W-Wait, your eyes... You're scaring me!"
+vi = "……Hả……!? Khoan……ánh mắt……đáng sợ lắm đó……!?"
+
+[BATTLE_TRICK_PUKEYKISS_030]
+ja = "……逝きそう……？"
+en = "About to... finish?"
+vi = "……Sắp ra rồi à……?"
+
+[BATTLE_TRICK_PUKEYKISS_031]
+ja = "……なに？　えっ……そこ……ダメ……！？"
+en = "What? Huh... not there... no!"
+vi = "……Gì vậy? Hả……chỗ đó……không được……!?"
+"Tui (kiểu 2)" = "……Gì dzậy? Hả……chỗ đó……hổng được đâu……!?"
+"Em" = "……Gì vậy? Hả……chỗ đó……hông được đâu……!?"
+
+[BATTLE_TRICK_RESETSHOT_000]
+ja = "いい案、出た？"
+en = "Any bright ideas pop out?"
+vi = "Nghĩ ra ý hay nào chưa?"
+
+[BATTLE_TRICK_RESETSHOT_010]
+ja = "キマっちゃった？"
+en = "Did that do the trick?"
+vi = "Phê chưa?"
+
+[BATTLE_TRICK_RESETSHOT_020]
+ja = "いいの、当たった？"
+en = "Did you hit a good one?"
+vi = "Trúng cái ngon chưa?"
+
+[BATTLE_TRICK_RESETSHOT_030]
+ja = "ぶっとんじゃった？"
+en = "Blew your mind?"
+vi = "Bay màu chưa?"
+
+[BATTLE_TRICK_DOPING_000]
+ja = "いっぱい入った？"
+en = "Did it all go in?"
+vi = "Vào hết chưa?"
+
+[BATTLE_TRICK_DOPING_010]
+ja = "また、いじるの？"
+en = "Playing with it again?"
+vi = "Lại nghịch nó nữa à?"
+
+[BATTLE_TRICK_DOPING_020]
+ja = "身体、覚えた？"
+en = "Your body remembers it now, doesn't it?"
+vi = "Cơ thể nhớ rồi chứ?"
+
+[BATTLE_TRICK_DOPING_030]
+ja = "魔改造だね。"
+en = "Talk about a demonic makeover."
+vi = "Độ lại ghê thật nhỉ."

@@ -1,0 +1,54 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (7 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END01_000]
+ja = "……ふふ、ははは……！\n逝っちゃえ！　逝っちゃえ〜！"
+en = "Heehee... Hahaha!\nLet go! Go on, let go!"
+vi = "……Hí hí, ha ha ha……!\nĐi đi! Đi luôn đi nàooo~!"
+"Tui (kiểu 2)" = "……Hí hí, ha ha ha……!\nLên đỉnh đi! Ngỏm luôn đi nè~!"
+"Chị" = "……Hí hí, ha ha ha……!\nĐi đi nào, ngoan nào! Đi luôn đi~!"
+"Em" = "……Hí hí, ha ha ha……!\nĐi đi mà! Đi luôn đi mà~!"
+
+[EVE_END01_010]
+ja = "あぁ、ダーリン。ダーリン。ダーリン。\nこれであなたは、わたしのもの。"
+en = "Ahh, Darling. Darling, Darling.\nNow you're mine."
+vi = "Ahh, {{yeu_tan}}. {{Yeu_tan}}. {{Yeu_tan}}.\nGiờ thì {{goi}} là của riêng tôi rồi."
+"Tui (kiểu 2)" = "Ahh, {{yeu}}. {{Yeu}}. {{Yeu}}.\nGiờ thì {{goi}} là của riêng tui rồi nha."
+"Chị" = "Ahh, {{yeu}}. {{Yeu}}. {{Yeu}}.\nGiờ thì {{goi}} là của riêng chị rồi."
+"Em" = "Ahh, {{yeu}}. {{Yeu}}. {{Yeu}}.\nGiờ thì {{goi}} là của riêng em rồi nha."
+
+[EVE_END01_020]
+ja = "もう死にたいなんて思わなくていいよ。\n死んでるから。"
+en = "You don't have to wish you were dead anymore.\nYou already are."
+vi = "Không cần muốn chết nữa đâu.\nVì {{goi}} chết rồi mà~"
+"Tui (kiểu 2)" = "Hết cần than muốn chết nữa nha.\nChết sẵn rồi còn gì!"
+"Chị" = "Khỏi muốn chết nữa nhé.\n{{Goi}} chết sẵn rồi mà."
+"Em" = "Đâu cần muốn chết nữa nha.\nVì {{goi}} chết rồi mà~"
+
+[EVE_END01_030]
+ja = "もう消えたいなんて思わなくていいよ。\n消させないから。"
+en = "You don't have to wish you could disappear anymore.\nI won't let you."
+vi = "Đừng nghĩ tới chuyện biến mất nữa nhé.\n{{Xung}} không để {{goi}} biến mất đâu."
+"Tui (kiểu 2)" = "Hết cần muốn biến mất nữa nha.\nTui đâu có cho {{goi}} biến mất."
+"Chị" = "Đừng nghĩ đến chuyện biến mất nữa nhé.\nChị không cho {{goi}} biến mất đâu."
+"Em" = "Đừng muốn biến mất nữa nha.\nEm hổng cho {{goi}} biến mất đâu!"
+
+[EVE_END01_040]
+ja = "地獄には永遠の痛みが満ちてるの。"
+en = "Hell is filled with eternal pain."
+vi = "Địa Ngục này ngập tràn đau đớn, đau mãi không dứt."
+
+[EVE_END01_050]
+ja = "だけど、愛撫も、打擲も、同じ『痛み』の延長線――。"
+en = "But whether it's a sweet caress or a deep thrashing... these are just extensions of that same pain."
+vi = "Nhưng dù là vuốt ve hay quất roi, cũng chỉ là nỗi đau ấy kéo dài thêm ra thôi――."
+
+[EVE_END01_060]
+ja = "わたしたちなら、\n痛みだってあま〜く分かち合えるよね？"
+en = "If it's you and me,\nwe can share that sweet, sweet pain together, right?"
+vi = "Nếu là chúng ta,\nthì đến nỗi đau cũng chia nhau thật ngọt ngào được mà, đúng không nào?"
+"Tui (kiểu 2)" = "Mình với nhau thì\nnỗi đau cũng chia nhau ngọt xớt được hen?"
+"Em" = "Là mình với nhau thì\nnỗi đau cũng chia ngọt ngào được mà, đúng hông?"

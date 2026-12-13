@@ -1,0 +1,233 @@
+# Ngữ cảnh: Luật của Femme.
+# Người nói chủ yếu: giao diện
+# Nguồn trong game: DA_LocalizeTextData_FamRule (38 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SYS_01RUL_PV_00]
+ja = "面白いものがあるんだ"
+en = "Got Something Fun"
+vi = "Có Trò Hay Nè"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_PV_01]
+ja = "スピリトゥム（度数9）のボトルをメニューに加える"
+en = "Adds Spiritum (ABV Level 9) to the menu"
+vi = "Thêm chai Spiritum (Độ Cồn 9) vào thực đơn"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_01_00]
+ja = "ダブル"
+en = "Double"
+vi = "Nhân Đôi"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_01_01]
+ja = "得られるコインと消費するコイン、お酒の度数がすべて2倍になる\nファムトリック発動までのポイントも２倍進む"
+en = "Coins earned and spent are doubled. The ABV of every drink is doubled.\nProgress toward triggering Femme's Deception is also doubled."
+vi = "Xu nhận được, xu tiêu tốn và Độ Cồn của mọi loại rượu đều nhân đôi\nĐiểm tích luỹ để kích hoạt Mánh của Femme cũng tăng gấp đôi"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_02_00]
+ja = "トリプル"
+en = "Triple"
+vi = "Nhân Ba"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_02_01]
+ja = "得られるコインと消費するコイン、お酒の度数がすべて3倍になる\n次のターンにファムトリックが発動する"
+en = "Coins earned and spent are tripled. The ABV of every drink is tripled.\nFemme's Deception will trigger next turn."
+vi = "Xu nhận được, xu tiêu tốn và Độ Cồn của mọi loại rượu đều nhân ba\nMánh của Femme sẽ kích hoạt ở lượt sau"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_03_00]
+ja = "チェイサー"
+en = "Water Chaser"
+vi = "Nước Đưa Cay"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_03_01]
+ja = "ボトル候補にお水が混ざる\n※デフォルトの度数 -3"
+en = "\"Water\" will be added to the bottle options.\nIts default ABV is -3."
+vi = "Nước Lọc xuất hiện trong danh sách chai\n※Độ Cồn mặc định -3"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_04_00]
+ja = "ヘルスピリタス"
+en = "Hellspirytus"
+vi = "Hellspirytus"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_04_01]
+ja = "ボトル候補にヘルスピリタスが混ざる\n※デフォルトの度数 9"
+en = "\"Hellspirytus\" will be added to the bottle options.\nIts default ABV is 9."
+vi = "Hellspirytus xuất hiện trong danh sách chai\n※Độ Cồn mặc định 9"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_05_00]
+ja = "インフェルノセブン"
+en = "Inferno Seven"
+vi = "Bảy Tầng Hỏa Ngục"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_05_01]
+ja = "特殊なお酒の出現確率が2倍になる"
+en = "House Special drinks are twice as likely to show up."
+vi = "Rượu đặc biệt có xác suất xuất hiện gấp đôi"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_06_00]
+ja = "アスタキーラ"
+en = "Astaquila"
+vi = "Astaquila"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_06_01]
+ja = "ファムの酔い度が半減し、\nボトル候補に半減後の酔い度と同じ度数のアスタキーラが混ざる"
+en = "Femme's intoxication is halved, and \"Astaquila\" will be added to the bottle options.\nIts default ABV equals Femme's (now halved) intoxication."
+vi = "Độ Say của Femme giảm một nửa,\nvà Astaquila có Độ Cồn bằng Độ Say sau khi giảm sẽ xuất hiện trong danh sách chai"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_07_00]
+ja = "カオストリック"
+en = "Chaos Trick"
+vi = "Mánh Hỗn Loạn"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_07_01]
+ja = "手札の酩酊トリックカードがすべてランダムなものに変化する\n※悪魔の肝臓と悪酔いは除く"
+en = "Every Drunken Deception card in your hand turns into a random one.\n(\"Demon's Liver\" and \"Bad Buzz\" are excluded.)"
+vi = "Toàn bộ thẻ Mánh Say trên tay biến thành thẻ ngẫu nhiên\n※Trừ Gan Ác Quỷ và Say Khướt"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_08_00]
+ja = "サドンデス"
+en = "Sudden Death"
+vi = "Đột Tử"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_08_01]
+ja = "ボトル候補が度数5以上のお酒だけになる"
+en = "Bottle options will be limited to those with ABV 5 or higher."
+vi = "Danh sách chai chỉ còn rượu có Độ Cồn từ 5 trở lên"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_09_00]
+ja = "ブレインフォグ"
+en = "Brain Fog"
+vi = "Đầu Óc Mụ Mị"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_09_01]
+ja = "酩酊トリックカードの必要酔い度が+20される"
+en = "The intoxication requirement for Drunken Deception cards increases by 20."
+vi = "Độ Say cần để dùng thẻ Mánh Say tăng thêm 20"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_11_00]
+ja = "ハルマゲドン"
+en = "Armageddon"
+vi = "Tận Thế"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_11_01]
+ja = "ボトル候補がお水とヘルスピリタスだけになる\n※デフォルトの度数 -3 と 9"
+en = "Bottle options will be limited to just \"Water\" and \"Hellspirytus.\"\nTheir default ABVs are -3 and 9."
+vi = "Danh sách chai chỉ còn Nước Lọc và Hellspirytus\n※Độ Cồn mặc định -3 và 9"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_12_00]
+ja = "制限"
+en = "Limit"
+vi = "Giới Hạn"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_12_01]
+ja = "このターンに使えるトリックカードはランダムな一種類になる"
+en = "You will only be able to use one random type of Drunken Deception card this turn."
+vi = "Lượt này chỉ dùng được một loại thẻ Mánh Say ngẫu nhiên"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_13_00]
+ja = "悪魔のお触れ"
+en = "Demon's Decree"
+vi = "Sắc Lệnh Ác Quỷ"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_13_01]
+ja = "ファムの酔い度は、飲んだグラスの数字分だけマイナスされる"
+en = "Femme's Intoxication decreases by the ABV number of the drink she consumes."
+vi = "Độ Say của Femme bị trừ đúng bằng con số Độ Cồn của ly cô uống"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_14_00]
+ja = "終杯宣告"
+en = "Last Call"
+vi = "Tuyên Bố Ly Chót"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_14_01]
+ja = "ファムはオーバーキル（上限値 ＋10 ）でしか倒せない\nオーバーキルでない場合、上限値を超えても上限値 −6 の酔い度に戻る"
+en = "Femme can only be defeated by an Overkill (exceeding Max Intoxication by +10).\nIf it's not an Overkill, exceeding Max Intoxication will instead reset her Intoxication to Max Intoxication -6."
+vi = "Femme chỉ bị hạ gục bằng Overkill (vượt Độ Say Tối Đa +10)\nNếu không phải Overkill, dù vượt Độ Say Tối Đa, Độ Say của cô vẫn quay về mức Độ Say Tối Đa -6"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_15_00]
+ja = "ハングオーバー"
+en = "Hangover"
+vi = "Say Dai"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_15_01]
+ja = "手札のランダムなカードが悪酔いに変化する\n※悪酔いは酔い度上昇値を増やす"
+en = "A random card in your hand will turn into a \"Bad Buzz.\"\n\"Bad Buzz\" increases intoxication gain."
+vi = "Một thẻ ngẫu nhiên trên tay biến thành Say Khướt\n※Say Khướt làm tăng mức tăng Độ Say"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_16_00]
+ja = "ブラインドシャッフル"
+en = "Blind Shuffle"
+vi = "Xáo Mù"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_16_01]
+ja = "使用可能な酩酊トリックカードがランダムな配置で裏向きになる"
+en = "Your usable Drunken Deception cards are turned face down and shuffled."
+vi = "Các thẻ Mánh Say dùng được bị úp xuống và xáo vị trí ngẫu nhiên"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_17_00]
+ja = "ファムの祝福"
+en = "Femme's Blessing"
+vi = "Femme Ban Phước"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_17_01]
+ja = "ファムよりも強いお酒を飲まないとプレイヤーの酔い度上限は −10 される"
+en = "Unless you drink alcohol stronger than Femme's, your Max Intoxication decreases by 10."
+vi = "Nếu không uống rượu mạnh hơn rượu của Femme, Độ Say Tối Đa của người chơi bị giảm 10"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_18_00]
+ja = "禁止"
+en = "Prohibition"
+vi = "Lệnh Cấm"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_18_01]
+ja = "このターンに限り手札がランダムに使用禁止になる"
+en = "For this turn only, random cards in your hand will be unusable."
+vi = "Chỉ trong lượt này, một số thẻ trên tay bị cấm dùng ngẫu nhiên"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_19_00]
+ja = "トリック税"
+en = "Trick Tax"
+vi = "Thuế Mánh"
+nguoi_noi = "Hệ thống"
+
+[SYS_01RUL_19_01]
+ja = "酩酊トリックカードの使用にコインが必要になる"
+en = "Drunken Deception cards will require coins to use."
+vi = "Dùng thẻ Mánh Say cần tốn xu"
+nguoi_noi = "Hệ thống"

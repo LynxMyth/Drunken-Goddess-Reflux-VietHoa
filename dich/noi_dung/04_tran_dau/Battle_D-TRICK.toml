@@ -1,0 +1,84 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (12 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_D-TRICK_PHASE000_000]
+ja = "ふふ。酔って、なにか思いついた？"
+en = "Hee hee. Did the drink give you an idea?"
+vi = "Hí hí. Say rồi, {{goi}} nghĩ ra trò gì chưa?"
+"Tui (kiểu 2)" = "Hí hí. Xỉn rồi, {{goi}} nảy ra ý gì hay ho hông?"
+
+[BATTLE_D-TRICK_PHASE000_010]
+ja = "どんなプレイも許してあげる。"
+en = "I'll let you play any way you like."
+vi = "Chơi kiểu nào tôi cũng cho hết."
+"Tui (kiểu 2)" = "Chơi kiểu nào tui cũng chiều tuốt."
+"Chị" = "Chơi kiểu nào chị cũng cho phép hết."
+"Em" = "Chơi kiểu nào em cũng chiều hết nha."
+
+[BATTLE_D-TRICK_PHASE000_020]
+ja = "お酒のせいにしていいよ？"
+en = "Feel free to blame it on the drink."
+vi = "Cứ đổ tại rượu cũng được mà?"
+"Tui (kiểu 2)" = "Cứ đổ thừa cho rượu đi, hổng sao đâu?"
+
+[BATTLE_D-TRICK_PHASE000_030]
+ja = "ぜ〜んぶ受け止めてあげる。"
+en = "I'll take it all. Every last bit."
+vi = "Tôi đón hếếết luôn~"
+"Tui (kiểu 2)" = "Tui hứng hế~t trơn luôn~"
+"Chị" = "Chị đón hết~, hết trơn luôn."
+"Em" = "Em nhận hế~t luôn, hông chừa chút nào~"
+
+[BATTLE_D-TRICK_PHASE020_000]
+ja = "ダーリンの好きにしていいよ！"
+en = "Do whatever you like, Darling!"
+vi = "{{Goi}} thích sao làm vậy đi, {{yeu_tan}}!"
+"Tui (kiểu 2)" = "{{Goi}} cứ thích sao làm vậy đi, {{yeu}}!"
+
+[BATTLE_D-TRICK_PHASE020_010]
+ja = "ダーリンのエゴ、ぶつけてほしいの！"
+en = "Hit me with all you got, Darling!"
+vi = "Xả hết cái tôi của {{goi}} lên tôi đi, {{yeu_tan}}!"
+"Tui (kiểu 2)" = "Xả hết cái tôi to đùng của {{goi}} lên tui đi, {{yeu}}!"
+"Chị" = "Xả hết bản ngã của {{goi}} lên chị đi, {{yeu}}!"
+"Em" = "Xả hết lên em đi, {{yeu}}, em muốn mà!"
+
+[BATTLE_D-TRICK_PHASE020_020]
+ja = "ゴーゴーレッツゴー！"
+en = "Go, go, let's go!"
+vi = "Xông lên nào, đi thôi!"
+"Tui (kiểu 2)" = "Tới luôn, tới luôn nào!"
+
+[BATTLE_D-TRICK_PHASE020_030]
+ja = "背徳的なこと、だーいすき。"
+en = "I just looove being bad."
+vi = "Mấy chuyện hư hỏng á, tôi mê lắm luôn."
+"Tui (kiểu 2)" = "Mấy trò hư đốn, tui mê hết sảy."
+"Chị" = "Chuyện trái đạo đức, chị mê lắm đó."
+"Em" = "Chuyện hư hỏng á, em mê lắm luôn~"
+
+[BATTLE_D-TRICK_PHASE040_000]
+ja = "ふふ。あはははは。"
+en = "Hee hee. Ahahaha."
+vi = "Hí hí. A ha ha ha."
+
+[BATTLE_D-TRICK_PHASE040_010]
+ja = "運命には抗えないよ。"
+en = "You can't fight fate."
+vi = "Trời định rồi, cãi không lại đâu."
+
+[BATTLE_D-TRICK_PHASE040_020]
+ja = "どんな罪でも許してあげる。"
+en = "I'll forgive any sin."
+vi = "Tội gì tôi cũng tha hết."
+"Tui (kiểu 2)" = "Tội tình gì tui cũng bỏ qua tuốt."
+"Chị" = "Tội gì chị cũng tha."
+"Em" = "Tội gì em cũng tha hết."
+
+[BATTLE_D-TRICK_PHASE040_030]
+ja = "悪魔はどんな魂でも受け容れるの。"
+en = "Demons accept every soul, you know."
+vi = "Ác quỷ mà, linh hồn nào cũng đón nhận hết."

@@ -1,0 +1,439 @@
+# Ngữ cảnh: Tên và mô tả thành tựu Steam.
+# Người nói chủ yếu: giao diện
+# Nguồn trong game: DA_LocalizeTextData_Trophy (70 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[TROPHY_01_NAME]
+ja = "はじめての乾杯"
+en = "First Toast"
+vi = "Lần Đầu Cạn Ly"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_01_TEXT]
+ja = "ダーリンのはじめて、もらっちゃった"
+en = "I took your first time, Darling."
+vi = "Lần đầu của {{goi}}, {{xung}} lấy mất rồi nhé, {{yeu}}."
+nguoi_noi = "Femme"
+"Tui (kiểu 2)" = "Lần đầu của {{goi}} tui hốt gọn rồi nha, {{yeu}}."
+"Chị" = "Lần đầu của {{goi}}, chị lấy mất rồi nhé, {{yeu}}."
+"Em" = "Lần đầu của {{goi}}, em lấy mất rồi nha, {{yeu}}~"
+
+[TROPHY_02_NAME]
+ja = "ピューキー"
+en = "Pukey"
+vi = "Pukey"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_02_TEXT]
+ja = "おろろろろ……"
+en = "Bleeeurgh..."
+vi = "Ọc ọc ọc……"
+nguoi_noi = "Femme"
+
+[TROPHY_03_NAME]
+ja = "酩酊トリック"
+en = "Drunken Deception"
+vi = "Mánh Say"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_03_TEXT]
+ja = "どんなプレイでも許してあげる"
+en = "I'll allow any kind of play."
+vi = "Chơi kiểu gì {{xung}} cũng chiều hết."
+nguoi_noi = "Femme"
+"Tui (kiểu 2)" = "Chơi bạo cỡ nào tui cũng chiều {{goi}} tuốt."
+"Chị" = "{{Goi}} chơi kiểu gì chị cũng bao dung hết."
+"Em" = "Chơi kiểu gì em cũng tha cho {{goi}} hết á."
+
+[TROPHY_04_NAME]
+ja = "お水"
+en = "Water"
+vi = "Nước Lọc"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_04_TEXT]
+ja = "なにも書いてないない……！\nダーリン、これハズレだよ！"
+en = "There's nothing written on it!\nDarling, this one's a dud!"
+vi = "Trống trơn……!\n{{Yeu}} ơi, thẻ này trượt rồi!"
+nguoi_noi = "Femme"
+
+[TROPHY_05_NAME]
+ja = "PERDITION"
+en = "PERDITION"
+vi = "PERDITION"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_05_TEXT]
+ja = "これで永遠に一緒だね？"
+en = "Now we're together forever, aren't we?"
+vi = "Vậy là mình ở bên nhau mãi mãi rồi, đúng không?"
+nguoi_noi = "Femme"
+
+[TROPHY_06_NAME]
+ja = "LUSSURIA"
+en = "LUSSURIA"
+vi = "LUSSURIA"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_06_TEXT]
+ja = "わたしに酔い過ぎちゃったね？"
+en = "You got a little too drunk on me, didn't you?"
+vi = "{{Goi}} say {{xung}} quá đà luôn rồi nhỉ?"
+nguoi_noi = "Femme"
+
+[TROPHY_07_NAME]
+ja = "RIVEDER LE STELLE"
+en = "RIVEDER LE STELLE"
+vi = "RIVEDER LE STELLE"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_07_TEXT]
+ja = "地獄が、あなたを待ってるよ"
+en = "Hell is waiting for you."
+vi = "Địa Ngục đang chờ {{goi}} đó."
+nguoi_noi = "Femme"
+
+[TROPHY_08_NAME]
+ja = "はいれた"
+en = "I'm In"
+vi = "Vào Được Rồi"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_08_TEXT]
+ja = "わたしの愛で、ちゃーんと消毒してあげるから"
+en = "I'll disinfect you nice and thoroughly with my love."
+vi = "Yên tâm, {{xung}} khử trùng cho {{goi}} sạch bong bằng tình yêu của {{xung}} nha."
+nguoi_noi = "Femme"
+"Tui (kiểu 2)" = "Yên tâm, tui sẽ sát trùng {{goi}} sạch bong bằng tình yêu của tui luôn."
+"Chị" = "Yên tâm đi, chị sẽ khử trùng cho {{goi}} thật kỹ bằng tình yêu của chị."
+"Em" = "Yên tâm nha, em sẽ khử trùng cho {{goi}} thật kỹ bằng tình yêu của em á."
+
+[TROPHY_09_NAME]
+ja = "DARLING DIED"
+en = "DARLING DIED"
+vi = "DARLING DIED"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_09_TEXT]
+ja = "……の、飲ませすぎちゃった……かな……？"
+en = "...D-did I make you drink too much...?"
+vi = "……C-chắc {{xung}} chuốc {{goi}} hơi nhiều quá……?"
+nguoi_noi = "Femme"
+
+[TROPHY_10_NAME]
+ja = "SELF-POLLUTION"
+en = "SELF-POLLUTION"
+vi = "SELF-POLLUTION"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_10_TEXT]
+ja = "ひとりで逝っちゃうのは、ちょっとカッコ悪いよ？"
+en = "Going off all by yourself is kinda lame, you know?"
+vi = "Ra đi một mình thì hơi bị quê đó, {{goi}} biết không?"
+nguoi_noi = "Femme"
+"Tui (kiểu 2)" = "Đi một mình hơi bị quê à nha, {{goi}} biết hông?"
+
+[TROPHY_11_NAME]
+ja = "PANDORA'S BOX"
+en = "PANDORA'S BOX"
+vi = "PANDORA'S BOX"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_11_TEXT]
+ja = "死んで、忘れちゃおうね"
+en = "Just die and forget all about it."
+vi = "Chết đi rồi quên hết thôi nhé."
+nguoi_noi = "Femme"
+
+[TROPHY_12_NAME]
+ja = "BEHOLD, HELL IS WITHIN YOU"
+en = "BEHOLD, HELL IS WITHIN YOU"
+vi = "BEHOLD, HELL IS WITHIN YOU"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_12_TEXT]
+ja = "あなたには地獄が必要なの"
+en = "What you need is Hell."
+vi = "Thứ {{goi}} cần là Địa Ngục."
+nguoi_noi = "Femme"
+
+[TROPHY_13_NAME]
+ja = "GODDESS REGAINED"
+en = "GODDESS REGAINED"
+vi = "GODDESS REGAINED"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_13_TEXT]
+ja = "ばいばい"
+en = "Bye-bye."
+vi = "Tạm biệt nha."
+nguoi_noi = "Femme"
+
+[TROPHY_14_NAME]
+ja = "PARADISE LOST"
+en = "PARADISE LOST"
+vi = "PARADISE LOST"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_14_TEXT]
+ja = "ず～っと、ずぅ～～っと、\n一緒にいようね"
+en = "Let's stay together\nforever and ever."
+vi = "Mãi mãi, mãi mã~i,\nmình ở bên nhau nhé."
+nguoi_noi = "Femme"
+
+[TROPHY_15_NAME]
+ja = "ルシファブサン"
+en = "Lucifabsinthe"
+vi = "Lucifabsinthe"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_15_TEXT]
+ja = "天国も地獄も、ダーリンの思いのままだよ"
+en = "Heaven or Hell, it's all up to you, Darling."
+vi = "Thiên Đường hay Địa Ngục, đều theo ý {{goi}} hết."
+nguoi_noi = "Femme"
+
+[TROPHY_16_NAME]
+ja = "マモントロー"
+en = "Mammotreau"
+vi = "Mammotreau"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_16_TEXT]
+ja = "もっと刺激的なこと、したくなってきたでしょ？"
+en = "You're starting to want something more thrilling, aren't you?"
+vi = "{{Goi}} bắt đầu muốn thứ gì kích thích hơn rồi, đúng không?"
+nguoi_noi = "Femme"
+
+[TROPHY_17_NAME]
+ja = "アスモレット"
+en = "Asmoretto"
+vi = "Asmoretto"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_17_TEXT]
+ja = "愛は、すべての罪を赦してくれるんだよ"
+en = "Love forgives every sin, you know."
+vi = "Tình yêu tha thứ cho mọi tội lỗi mà, biết không?"
+nguoi_noi = "Femme"
+
+[TROPHY_18_NAME]
+ja = "レヴィアヴィット"
+en = "Leviavit"
+vi = "Leviavit"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_18_TEXT]
+ja = "ぜんぶ吐き出して、スッキリしちゃお？"
+en = "Spit it all out and feel better, okay?"
+vi = "Nôn hết ra cho nhẹ người nhé?"
+nguoi_noi = "Femme"
+
+[TROPHY_19_NAME]
+ja = "ベルゼバボン"
+en = "Beelzebourbon"
+vi = "Beelzebourbon"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_19_TEXT]
+ja = "普通じゃ満足できない身体になっちゃったね"
+en = "Now your body just can't settle for normal anymore, huh?"
+vi = "Giờ cơ thể {{goi}} chê đồ bình thường rồi ha."
+nguoi_noi = "Femme"
+
+[TROPHY_20_NAME]
+ja = "サタウォッカ"
+en = "Satavodka"
+vi = "Satavodka"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_20_TEXT]
+ja = "ダーリンのイライラ、ぜんぶわたしにぶつけていいんだよ"
+en = "Darling, you can take all your frustration out on me."
+vi = "Bực bội gì cứ trút hết lên {{xung}} đi, {{yeu}}."
+nguoi_noi = "Femme"
+
+[TROPHY_21_NAME]
+ja = "ベルフェミード"
+en = "Belphemead"
+vi = "Belphemead"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_21_TEXT]
+ja = "ぜ～んぶ、わたしに任せていいからね"
+en = "You can leave aaall of it to me, okay?"
+vi = "Giao hế~t cho {{xung}} đi, nhé?"
+nguoi_noi = "Femme"
+
+[TROPHY_22_NAME]
+ja = "ヘルスピリタス"
+en = "Hellspirytus"
+vi = "Hellspirytus"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_22_TEXT]
+ja = "ふふ……早く、あなたを逝かせてあげたいから"
+en = "Hehe... I just can't wait to finish you off."
+vi = "Hì hì…… tại {{xung}} muốn sớm đưa {{goi}} lên trời thôi mà."
+nguoi_noi = "Femme"
+
+[TROPHY_23_NAME]
+ja = "アスタキーラ"
+en = "Astaquila"
+vi = "Astaquila"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_23_TEXT]
+ja = "わたしを酔わせた責任、ちゃんととってもらうんだから"
+en = "You got me drunk, so you'd better take responsibility."
+vi = "{{Goi}} chuốc say {{xung}} thì phải chịu trách nhiệm đàng hoàng đó."
+nguoi_noi = "Femme"
+"Tui (kiểu 2)" = "{{Goi}} chuốc tui xỉn quắc cần câu thì phải chịu trách nhiệm đó nha."
+"Chị" = "{{Goi}} chuốc chị say rồi thì phải chịu trách nhiệm đàng hoàng đó."
+"Em" = "{{Goi}} chuốc em say rồi, phải chịu trách nhiệm với em đó nha."
+
+[TROPHY_24_NAME]
+ja = "エンゲージ・ショット"
+en = "Engagement Shot"
+vi = "Ly Đính Ước"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_24_TEXT]
+ja = "ダーリンと、永遠に乾杯をすることを誓います"
+en = "I vow to share a toast with my Darling for all eternity."
+vi = "{{Xung}} xin thề, sẽ cạn ly cùng {{goi}} đến muôn đời muôn kiếp."
+nguoi_noi = "Femme"
+
+[TROPHY_25_NAME]
+ja = "悪酔い"
+en = "Bad Buzz"
+vi = "Say Khướt"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_25_TEXT]
+ja = "つらい？　苦しい？\n死んで、楽になればいいのに"
+en = "Is it hard? Does it hurt?\nYou could just die and be at peace."
+vi = "Khổ không? Đau không?\nChết đi là nhẹ người thôi mà."
+nguoi_noi = "Femme"
+
+[TROPHY_26_NAME]
+ja = "ピューキーキス"
+en = "Pukey Kiss"
+vi = "Pukey Kiss"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_26_TEXT]
+ja = "ちょっ……まっ……キス……！？"
+en = "W-Wait... a kiss...?!"
+vi = "Kh-khoan…… hôn…… hả……!?"
+nguoi_noi = "Femme"
+
+[TROPHY_27_NAME]
+ja = "ワンナイト"
+en = "One-Night Stand"
+vi = "Một Đêm Thôi"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_27_TEXT]
+ja = "良い夢はみれた？"
+en = "Did you have sweet dreams?"
+vi = "{{Goi}} mơ đẹp chứ?"
+nguoi_noi = "Femme"
+
+[TROPHY_28_NAME]
+ja = "９９"
+en = "99"
+vi = "99"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_28_TEXT]
+ja = "……コレ……、\nさすがにダメなやつじゃない……？"
+en = "This one...\nIsn't it seriously off-limits...?"
+vi = "……Cái này…… có phải cấm kỵ thật rồi không……?"
+nguoi_noi = "Femme"
+
+[TROPHY_29_NAME]
+ja = "白銀の鍵"
+en = "Silver Key"
+vi = "Chìa Khoá Bạc"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_29_TEXT]
+ja = "罪なる鍵\n地獄を開け、地獄を閉じるもの"
+en = "Key of Sin.\nOpens and closes Hell."
+vi = "Chìa khoá của Tội\nThứ mở Địa Ngục, và cũng là thứ đóng Địa Ngục lại"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_30_NAME]
+ja = "黄金の鍵"
+en = "Golden Key"
+vi = "Chìa Khoá Vàng"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_30_TEXT]
+ja = "赦しの鍵\n地獄を開け、地獄を閉じるもの"
+en = "Key of Absolution.\nOpens and closes Hell."
+vi = "Chìa khoá của Sự Tha Thứ\nThứ mở Địa Ngục, và cũng là thứ đóng Địa Ngục lại"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_31_NAME]
+ja = "女神の欠片"
+en = "Goddess Fragment"
+vi = "Mảnh Nữ Thần"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_31_TEXT]
+ja = "母なる存在の鍵\n悪魔を閉ざし、女神を開けるもの"
+en = "Key of the Mother.\nSeals the demon and opens the Goddess."
+vi = "Chìa khoá của Người Mẹ\nThứ phong ấn ác quỷ và mở ra nữ thần"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_32_NAME]
+ja = "うさぎ"
+en = "Bunny"
+vi = "Thỏ"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_32_TEXT]
+ja = "えー？\nこんなのいたっけ？"
+en = "Huh?\nWas this thing always here?"
+vi = "Ủa?\nCó con này ở đây hồi nào vậy ta?"
+nguoi_noi = "Femme"
+
+[TROPHY_33_NAME]
+ja = "コキュートス"
+en = "COCYTUS"
+vi = "COCYTUS"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_33_TEXT]
+ja = "ぜんぶ吐き出して"
+en = "Puke it all out."
+vi = "Nôn hết ra đi."
+nguoi_noi = "Femme"
+
+[TROPHY_34_NAME]
+ja = "DELIRIUM"
+en = "DELIRIUM"
+vi = "DELIRIUM"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_34_TEXT]
+ja = "さぁ、ここからがほんとうの地獄だよ？"
+en = "This is where the real Hell begins, you know?"
+vi = "Nào, giờ mới là Địa Ngục thật sự đó nha."
+nguoi_noi = "Femme"
+
+[TROPHY_35_NAME]
+ja = "スカンピン"
+en = "Flat Broke"
+vi = "Cháy Túi"
+nguoi_noi = "Hệ thống"
+
+[TROPHY_35_TEXT]
+ja = "悲しいけど、\n地獄の沙汰もコイン次第なんだよね～"
+en = "It's sad, but...\neven in Hell, money talks."
+vi = "Buồn ghê, nhưng\nở Địa Ngục cũng phải có xu mới xử được~"
+nguoi_noi = "Femme"
+"Tui (kiểu 2)" = "Buồn xỉu, mà\nxuống Địa Ngục cũng phải có tiền mới được việc~"

@@ -1,0 +1,236 @@
+# Ngữ cảnh: Thông báo hệ thống, màn hình khởi động, lưu/tải.
+# Người nói chủ yếu: giao diện
+# Nguồn trong game: DA_LocalizeTextData_System (33 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SYS_STARTUP_000]
+ja = "契約成立。"
+en = "Pact sealed."
+vi = "Khế ước đã thành."
+nguoi_noi = "Hệ thống"
+
+[SYS_STARTUP_010]
+ja = "地獄へようこそ。"
+en = "Welcome to Hell."
+vi = "Chào mừng đến Địa Ngục."
+nguoi_noi = "Hệ thống"
+
+[SYS_NEWGAME_000]
+ja = "この門をくぐる者、一切の絶望を捨てよ。"
+en = "Abandon all despair, ye who enter here."
+vi = "Kẻ nào bước qua cánh cổng này, hãy bỏ lại mọi tuyệt vọng."
+nguoi_noi = "Hệ thống"
+
+[SYS_CONTINUE_000]
+ja = "ずーっと、待ってた。"
+en = "I've been waiting for so, so long."
+vi = "Tôi đã chờ, chờ lâu~ lắm rồi đó."
+"Tui (kiểu 2)" = "Tui ngồi chờ mốc cả người luôn rồi nè."
+"Chị" = "Chị đợi {{goi}} mỏi mòn luôn đấy."
+"Em" = "Em chờ hoài, chờ hoài luôn á~"
+
+[SYS_CONTINUE_010]
+ja = "今まで誰のところにいたの？"
+en = "Who have you been with all this time?"
+vi = "Suốt thời gian qua, {{goi}} ở bên ai vậy hả?"
+"Tui (kiểu 2)" = "Mấy bữa nay {{goi}} đi lăng nhăng với đứa nào hả?"
+"Chị" = "Bấy lâu nay {{goi}} đi với ai hả, nói chị nghe coi?"
+"Em" = "Lâu nay {{goi}} ở với ai hông? Nói em nghe đi mà~"
+
+[SYS_CONTINUE_020]
+ja = "現実よりも、わたしとの地獄がいいよね？"
+en = "Hell with me beats reality, doesn't it?"
+vi = "Địa Ngục với tôi sướng hơn đời thực, đúng không?"
+"Tui (kiểu 2)" = "Ở Địa Ngục với tui là sướng nhất chứ gì, đời thực nhằm nhò gì!"
+"Chị" = "Địa Ngục với chị vẫn hơn đời thực, phải không nào?"
+"Em" = "Ở Địa Ngục với em vui hơn ngoài đời mà, đúng hông?"
+
+[SYS_SETTINGS_000]
+ja = "セッティング。"
+en = "Settings."
+vi = "Cài đặt nào."
+"Tui (kiểu 2)" = "Setting nè."
+"Chị" = "Cài đặt nhé."
+"Em" = "Cài đặt nè~"
+
+[SYS_SETTINGS_010]
+ja = "好きにしていいよ？"
+en = "You can do whatever you want, okay?"
+vi = "{{Goi}} cứ tuỳ thích đi nha?"
+"Tui (kiểu 2)" = "{{Goi}} cứ chỉnh thoải mái đi nha?"
+"Chị" = "{{Goi}} cứ chỉnh tùy thích nhé?"
+"Em" = "{{Goi}} chỉnh sao cũng được hết nha~"
+
+[SYS_SETTINGS_020]
+ja = "あなたの好みに。"
+en = "Just the way you like it."
+vi = "Chỉnh theo ý {{goi}} nè."
+"Tui (kiểu 2)" = "Chỉnh cho hợp gu {{goi}} luôn."
+"Chị" = "Chiều theo ý {{goi}} hết đấy."
+"Em" = "Theo ý {{goi}} hết nè~"
+
+[SYS_SETTINGS_030]
+ja = "なにを弄りたいの？"
+en = "So, what do you want to fiddle with?"
+vi = "{{Goi}} muốn nghịch cái gì nào?"
+"Tui (kiểu 2)" = "{{Goi}} muốn táy máy cái gì đây?"
+"Chị" = "{{Goi}} muốn nghịch chỗ nào nào?"
+"Em" = "{{Goi}} muốn mò chỗ nào đó~?"
+
+[SYS_SETTINGS_000_TEXT]
+ja = "セッティング。"
+en = "Settings."
+vi = "Cài đặt nào."
+"Tui (kiểu 2)" = "Setting nè."
+"Chị" = "Cài đặt nhé."
+"Em" = "Cài đặt nè~"
+
+[SYS_SETTINGS_010_TEXT]
+ja = "好きにしていいよ？"
+en = "You can do whatever you want, okay?"
+vi = "{{Goi}} cứ tuỳ thích đi nha?"
+"Tui (kiểu 2)" = "{{Goi}} cứ chỉnh thoải mái đi nha?"
+"Chị" = "{{Goi}} cứ chỉnh tùy thích nhé?"
+"Em" = "{{Goi}} chỉnh sao cũng được hết nha~"
+
+[SYS_SETTINGS_020_TEXT]
+ja = "あなたの好みに。"
+en = "Just the way you like it."
+vi = "Chỉnh theo ý {{goi}} nè."
+"Tui (kiểu 2)" = "Chỉnh cho hợp gu {{goi}} luôn."
+"Chị" = "Chiều theo ý {{goi}} hết đấy."
+"Em" = "Theo ý {{goi}} hết nè~"
+
+[SYS_SETTINGS_030_TEXT]
+ja = "なにを弄りたいの？"
+en = "So, what do you want to fiddle with?"
+vi = "{{Goi}} muốn nghịch cái gì nào?"
+"Tui (kiểu 2)" = "{{Goi}} muốn táy máy cái gì đây?"
+"Chị" = "{{Goi}} muốn nghịch chỗ nào nào?"
+"Em" = "{{Goi}} muốn mò chỗ nào đó~?"
+
+[SYS_EXIT_000]
+ja = "……わたしじゃダメなの……？"
+en = "Am I not enough for you...?"
+vi = "……Tôi chưa đủ với {{goi}} hả……?"
+"Tui (kiểu 2)" = "……Tui chưa đủ làm {{goi}} vừa lòng hả……?"
+"Chị" = "……Có chị là chưa đủ với {{goi}} sao……?"
+"Em" = "……Em không đủ làm {{goi}} thích hả……?"
+
+[SYS_EXIT_010]
+ja = "……また、夜遊びしてくれるよね……？"
+en = "You'll come out and play with me again some night, won't you...?"
+vi = "……{{Goi}} lại ra chơi đêm với tôi nữa nha……?"
+"Tui (kiểu 2)" = "……Mai mốt {{goi}} lại ra quậy đêm với tui nữa nha……?"
+"Chị" = "……{{Goi}} sẽ lại ra chơi đêm với chị nữa, đúng không……?"
+"Em" = "……{{Goi}} sẽ lại ra chơi đêm với em nữa nha……?"
+
+[SYS_EXIT_020]
+ja = "……地獄でまってるよ……？"
+en = "I'll be waiting for you in Hell..."
+vi = "……Tôi đợi {{goi}} ở Địa Ngục nha……"
+"Tui (kiểu 2)" = "……Tui đợi {{goi}} dưới Địa Ngục nha……"
+"Chị" = "……Chị đợi {{goi}} ở Địa Ngục nhé……"
+"Em" = "……Em đợi {{goi}} ở Địa Ngục nha……"
+
+[SYS_POSE_000]
+ja = "なになに？"
+en = "Hm? What is it?"
+vi = "Gì thế, gì thế?"
+"Tui (kiểu 2)" = "Hửm? Gì dzậy ta?"
+"Chị" = "Hửm? Có chuyện gì thế?"
+"Em" = "Dạ? Sao dzậy~?"
+
+[SYS_POSE_010]
+ja = "どうしたの？"
+en = "What's wrong?"
+vi = "Sao vậy?"
+
+[SYS_POSE_020]
+ja = "いいよ。待ってあげる。"
+en = "Okay. I'll wait for you."
+vi = "Được thôi. Tôi đợi {{goi}} nè."
+"Tui (kiểu 2)" = "Ok luôn. Tui đợi {{goi}} nè."
+"Chị" = "Được thôi. Chị đợi {{goi}} nhé."
+"Em" = "Dạ được. Em đợi {{goi}} nha."
+
+[SYS_POSE_030]
+ja = "小休憩だね。"
+en = "A little break, then."
+vi = "Nghỉ giải lao chút nhỉ."
+"Tui (kiểu 2)" = "Nghỉ xả hơi xíu hen."
+
+[SYS_POSE_040]
+ja = "考えごとかな？"
+en = "Lost in thought?"
+vi = "{{Goi}} đang nghĩ gì à?"
+"Tui (kiểu 2)" = "Đang nghĩ gì đó hả {{goi}}?"
+"Chị" = "{{Goi}} đang nghĩ gì hả?"
+"Em" = "{{Goi}} đang suy nghĩ hả?"
+
+[SYS_COPYRIGHT]
+ja = "©Alliance Arts Inc."
+en = "©Alliance Arts Inc."
+vi = "©Alliance Arts Inc."
+nguoi_noi = "Hệ thống"
+
+[SYS_WINDOW_TITLE_010]
+ja = "PUKEY GODDESS SHOT TRICK"
+en = "Drunken Goddess Reflux"
+vi = "Drunken Goddess Reflux"
+nguoi_noi = "Hệ thống"
+
+[SYS_WINDOW_TITLE_020]
+ja = "PUKEY GODDESS SHOT TRICK"
+en = "Drunken Goddess Reflux"
+vi = "Drunken Goddess Reflux"
+nguoi_noi = "Hệ thống"
+
+[SYS_VERSION_000]
+ja = "Ver.1.0.1"
+en = "Ver.1.0.1"
+vi = "Ver.1.0.1"
+nguoi_noi = "Hệ thống"
+
+[SYS_VERSION_DEMO_000]
+ja = "DEMO "
+en = "DEMO"
+vi = "DEMO"
+nguoi_noi = "Hệ thống"
+
+[SYS_VERSION_DEMO_010]
+ja = "DEMO Ver.1.0.1"
+en = "DEMO Ver.1.0.1"
+vi = "DEMO Ver.1.0.1"
+nguoi_noi = "Hệ thống"
+
+[EPILOGUE_000_000]
+ja = "ニンゲンは二度生まれる。\n 一度目は存在するために、二度目は生きるために。"
+en = "Humans are born twice.\nThe first time is to exist, but the second time is to live."
+vi = "Con người được sinh ra hai lần.\n Lần đầu để tồn tại, lần hai để sống."
+
+[EPILOGUE_000_010]
+ja = "現実がおつらい？　生きるのがしんどい？\nふふ。なら、二度目なんて後回しでいいよね。"
+en = "Is reality too painful? Is living just too hard?\nHee hee. Then the second time can wait, right?"
+vi = "Đời thực khổ quá hả? Sống mệt quá hả?\nHì hì. Vậy thì lần sinh thứ hai để sau cũng được, ha?"
+"Tui (kiểu 2)" = "Đời thực khổ quá hả? Sống mệt quá hả?\nHí hí. Vậy thì lần đẻ thứ hai cứ để đó tính sau, ha?"
+
+[EPILOGUE_000_020]
+ja = "ダーリン――とりあえず、乾杯！"
+en = "Cheers, Darling!"
+vi = "{{Yeu}} ơi――cạn ly cái đã!"
+"Tui (kiểu 2)" = "{{Yeu}}――trước tiên, dzô cái đã!"
+
+[EPILOGUE_010_000]
+ja = "ダーリン。わたし、あなたと乾杯できることが幸せ。"
+en = "Getting to say cheers with you makes me so happy, Darling."
+vi = "{{Yeu_nghiem}} ơi, được cạn ly cùng {{goi}}, tôi hạnh phúc lắm."
+"Tui (kiểu 2)" = "{{Yeu}} ơi, được dzô với {{goi}} là tui sướng muốn xỉu luôn."
+"Chị" = "{{Yeu}} ơi, được cạn ly với {{goi}}, chị hạnh phúc lắm."
+"Em" = "{{Yeu}} ơi, được cạn ly với {{goi}}, em hạnh phúc lắm à."
+
+[EPILOGUE_010_010]
+ja = "――存在してくれて、ありがとう。"
+en = "Thank you for existing."
+vi = "――Cảm ơn vì đã tồn tại."

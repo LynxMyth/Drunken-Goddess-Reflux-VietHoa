@@ -1,0 +1,37 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (4 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_100_000]
+ja = "おはよう。"
+en = "Good morning."
+vi = "Chào buổi sáng nha~"
+"Tui (kiểu 2)" = "Dậy rồi hả? Chào buổi sáng nha."
+"Chị" = "Chào buổi sáng, {{goi}}."
+"Em" = "Chào buổi sáng nè~"
+
+[EVE_100_010]
+ja = "ふふ。ダーリン。忠告したよね？"
+en = "Hee hee. I warned you, didn't I, Darling?"
+vi = "Hì hì. {{Yeu}} ơi, tôi nói rồi mà~ đâu có chịu nghe nè."
+"Tui (kiểu 2)" = "Hề hề. {{Yeu}} ơi, tui nói rồi mà, có nghe đâu?"
+"Chị" = "Hì hì. {{Yeu}} ơi, chị nói rồi mà, đâu có chịu nghe nào."
+"Em" = "Hì hì. {{Yeu}} ơi, em nói rồi mà, đúng hông?"
+
+[EVE_100_020]
+ja = "あなたは夢に酔って、溺れすぎちゃったの。"
+en = "You got too drunk on dreams and drowned in them."
+vi = "{{Goi}} mê say giấc mộng quá, nên chìm nghỉm trong đó luôn rồi nè."
+"Tui (kiểu 2)" = "{{Goi}} say giấc mộng quá trời, chìm nghỉm luôn rồi nha."
+"Chị" = "{{Goi}} say giấc mộng quá, chìm nghỉm trong đó luôn rồi."
+"Em" = "{{Goi}} say giấc mộng quá, chìm nghỉm luôn rồi á."
+
+[EVE_100_030]
+ja = "もう、この夢からは目覚められない。\nわたしたちは、永遠に一緒だから。"
+en = "You can never wake up from this dream now.\nBecause we'll be together forever."
+vi = "Giờ {{goi}} không tỉnh lại khỏi giấc mộng này được nữa đâu nha.\nVì tụi mình sẽ dính lấy nhau, mãi mãi mà~"
+"Tui (kiểu 2)" = "Giờ {{goi}} hết đường tỉnh khỏi giấc mộng này rồi.\nVì tụi mình dính nhau tới đời đời kiếp kiếp mà."
+"Chị" = "Giờ {{goi}} không tỉnh khỏi giấc mộng này được nữa đâu.\nVì tụi mình sẽ ở bên nhau mãi mãi mà."
+"Em" = "Giờ {{goi}} hổng tỉnh khỏi giấc mộng này được nữa đâu.\nVì mình sẽ ở bên nhau mãi mãi mà~"

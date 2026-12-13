@@ -1,0 +1,13 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (1 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_DEMO_END_000]
+ja = "たくさん、愛して？"
+en = "Love me down to the last drop."
+vi = "Yêu {{xung}} thật nhiều nha, yêu tới giọt cuối cùng luôn~"
+"Tui (kiểu 2)" = "Thương tui thiệt nhiều, tới giọt cuối cùng nha?"
+"Chị" = "Yêu chị thật nhiều, đến giọt cuối cùng nhé?"
+"Em" = "Thương em thiệt nhiều, đến giọt cuối cùng nha?"

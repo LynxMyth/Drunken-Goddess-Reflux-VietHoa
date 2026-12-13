@@ -1,0 +1,95 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (15 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_PRIDE01_000]
+ja = "傲慢の魂Ⅰ"
+en = "Prideful Soul Ⅰ"
+vi = "Linh Hồn Kiêu Ngạo Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_PRIDE01_010]
+ja = "ワレのちからを望むならば、\n『傲慢の罪』を認め、告白するがいい。"
+en = "If you desire my power,\nadmit the Sin of Pride and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy thừa nhận 『Tội Kiêu Ngạo』 và xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRIDE01_020]
+ja = "罪を抱える者よ。その罪に免じて、ワレの魂を委ねよ。\n一息に飲み干すがよい。"
+en = "You who bear sin. In deference to that sin, I entrust my soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ mang tội. Nể tội ấy, hãy nhận lấy linh hồn của ta.\nUống cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRIDE02_000]
+ja = "傲慢の魂Ⅱ"
+en = "Prideful Soul Ⅱ"
+vi = "Linh Hồn Kiêu Ngạo Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_PRIDE02_010]
+ja = "ワレのちからを望むならば、\n『傲慢の罪』を誇り、告白するがいい。"
+en = "If you desire my power,\nboast of the Sin of Pride and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy tự hào về 『Tội Kiêu Ngạo』 và xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRIDE02_020]
+ja = "罪を重ねる者よ。その罪に免じて、ワレの魂を委ねよ。\n一息に飲み干すがよい。"
+en = "You who pile sin upon sin. In deference to that sin, I entrust my soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ chồng chất tội lỗi. Nể tội ấy, hãy nhận lấy linh hồn của ta.\nUống cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRIDE03_000]
+ja = "傲慢の魂Ⅲ"
+en = "Prideful Soul Ⅲ"
+vi = "Linh Hồn Kiêu Ngạo Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_PRIDE03_010]
+ja = "ワレのちからを望むならば、\n『傲慢の罪』を驕り、告白するがいい。"
+en = "If you desire my power,\nglory in the Sin of Pride and confess."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy ngạo nghễ với 『Tội Kiêu Ngạo』 và xưng tội đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRIDE03_020]
+ja = "罪に染まる者よ。その罪に免じて、ワレの魂を委ねよ。\n一息に飲み干すがよい。"
+en = "You who are steeped in sin. In deference to that sin, I entrust my soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ nhuốm tội. Nể tội ấy, hãy nhận lấy linh hồn của ta.\nUống cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRIDE04_000]
+ja = "傲慢の魂Ⅳ"
+en = "Prideful Soul Ⅳ"
+vi = "Linh Hồn Kiêu Ngạo Ⅳ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_PRIDE04_010]
+ja = "ワレのちからを望むならば、\nもはや贖えぬ『傲慢の罪』を告白するがいい。"
+en = "If you desire my power,\nconfess the Sin of Pride that can no longer be redeemed."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy xưng ra 『Tội Kiêu Ngạo』 đã không thể chuộc lại."
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_PRIDE04_020]
+ja = "罪を信仰する者よ。その罪に免じて、ワレの魂を委ねよ。\n一息に飲み干すがよい。"
+en = "You who make a faith of sin. In deference to that sin, I entrust my soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ tôn thờ tội lỗi. Nể tội ấy, hãy nhận lấy linh hồn của ta.\nUống cạn một hơi đi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_PRIDE05_000]
+ja = "傲慢の魂Ⅴ"
+en = "Prideful Soul Ⅴ"
+vi = "Linh Hồn Kiêu Ngạo Ⅴ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_PRIDE05_010]
+ja = "ワレのちからを望むならば、\n魂に刻まれた『傲慢の罪』を告白するがいい。"
+en = "If you desire my power,\nconfess the Sin of Pride carved into your soul."
+vi = "Nếu ngươi khao khát sức mạnh của ta,\nhãy xưng ra 『Tội Kiêu Ngạo』 khắc sâu trong linh hồn ngươi."
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_PRIDE05_020]
+ja = "悪徳の崇拝者よ。その罪に免じて、ワレの魂を委ねよ。\n一息に飲み干すがよい。"
+en = "You who worship vice. In deference to that sin, I entrust my soul to you.\nDrain it in a single breath."
+vi = "Hỡi kẻ sùng bái ác đức. Nể tội ấy, hãy nhận lấy linh hồn của ta.\nUống cạn một hơi đi."
+nguoi_noi = "Linh hồn"

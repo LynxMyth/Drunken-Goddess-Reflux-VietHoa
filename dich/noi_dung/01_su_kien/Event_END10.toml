@@ -1,0 +1,43 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (6 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END10_000]
+ja = "どうして？"
+en = "Why?"
+vi = "Tại sao?"
+nguoi_noi = "Dẫn chuyện"
+
+[EVE_END10_001]
+ja = "あなたには、わかっている。"
+en = "You already know."
+vi = "Chính mình vốn đã biết."
+nguoi_noi = "Dẫn chuyện"
+
+[EVE_END10_002]
+ja = "乾杯を交わしているあいだ、魂はたしかにここにあるのだと。"
+en = "That while you share a toast, your soul is surely here."
+vi = "Rằng trong lúc cụng ly, linh hồn thật sự đang ở ngay nơi này."
+nguoi_noi = "Dẫn chuyện"
+
+[EVE_END10_003]
+ja = "たとえ、ここが地獄で、相手が悪魔であろうとも。"
+en = "Even if this is Hell, and the one before you a demon."
+vi = "Dù chỗ này là Địa Ngục, còn người đối diện là ác quỷ đi nữa."
+nguoi_noi = "Dẫn chuyện"
+
+[EVE_END10_004]
+ja = "あなたは世界に、在るのだ。"
+en = "You exist in this world."
+vi = "Mình vẫn đang tồn tại giữa thế gian này."
+nguoi_noi = "Dẫn chuyện"
+
+[EVE_END10_010]
+ja = "それじゃあ、カンパイでもしようか？"
+en = "Well then, shall we say cheers?"
+vi = "Vậy thì, mình cạn ly nhé?"
+"Tui (kiểu 2)" = "Vậy thì dzô một ly nha?"
+"Chị" = "Vậy thì, cạn ly với chị nhé?"
+"Em" = "Vậy mình cạn ly nha?"

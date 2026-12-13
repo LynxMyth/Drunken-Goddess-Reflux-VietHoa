@@ -1,0 +1,82 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (14 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_B-CANCEL_PHASE000_000]
+ja = "ふふふ。"
+en = "Hee hee."
+vi = "Hí hí hí."
+
+[BATTLE_B-CANCEL_PHASE000_010]
+ja = "いーよ？"
+en = "Fine by me."
+vi = "Ừ, được thôi~?"
+
+[BATTLE_B-CANCEL_PHASE000_020]
+ja = "これは？"
+en = "This one?"
+vi = "Cái này thì sao?"
+
+[BATTLE_B-CANCEL_PHASE000_030]
+ja = "どうかな？"
+en = "Well?"
+vi = "Sao nào?"
+
+[BATTLE_B-CANCEL_PHASE020_000]
+ja = "ほいほい。"
+en = "Okie-dokie."
+vi = "Rồi rồi."
+
+[BATTLE_B-CANCEL_PHASE020_010]
+ja = "ふーん？"
+en = "Oh?"
+vi = "Hử~?"
+
+[BATTLE_B-CANCEL_PHASE020_020]
+ja = "逃げるの？"
+en = "Running away?"
+vi = "Tính chạy hả?"
+
+[BATTLE_B-CANCEL_PHASE020_030]
+ja = "早く飲もうよ！"
+en = "Come on, let's drink already!"
+vi = "Uống nhanh đi nào!"
+"Tui (kiểu 2)" = "Nhanh nhanh dzô đi!"
+
+[BATTLE_B-CANCEL_PHASE040_000]
+ja = "ヨワヨワ虫。"
+en = "You little wimp."
+vi = "Đồ sâu nhát."
+"Tui (kiểu 2)" = "Đồ nhát cáy."
+"Chị" = "Nhát như cáy vậy."
+
+[BATTLE_B-CANCEL_PHASE040_010]
+ja = "運命はかわらないよ。"
+en = "You can't change fate."
+vi = "Số đã định rồi, đâu đổi được."
+"Tui (kiểu 2)" = "Số đã định rồi, hổng đổi được đâu."
+
+[BATTLE_B-CANCEL_PHASE040_020]
+ja = "ダーリンはわたしのもの。"
+en = "You're mine, Darling."
+vi = "{{Goi}} là của tôi."
+"Tui (kiểu 2)" = "{{Goi}} là của tui."
+"Chị" = "{{Goi}} là của chị."
+"Em" = "{{Goi}} là của em mà~"
+
+[BATTLE_B-CANCEL_PHASE040_030]
+ja = "ふふふふふ。"
+en = "Heh heh heh heh."
+vi = "Hí hí hí hí."
+
+[BATTLE_B-CANCEL_PHASE040_040]
+ja = "逃げ切れないよ。"
+en = "You'll never get away."
+vi = "Trốn không thoát đâu."
+
+[BATTLE_B-CANCEL_PHASE040_050]
+ja = "なにを選んでも地獄。"
+en = "Whatever you pick, you're still in Hell."
+vi = "Chọn gì cũng là Địa Ngục."

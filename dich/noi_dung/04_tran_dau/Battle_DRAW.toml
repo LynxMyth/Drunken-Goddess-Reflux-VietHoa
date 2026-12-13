@@ -1,0 +1,40 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (5 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_DRAW_000]
+ja = "……締まらない決着になっちゃったね、ダーリン……。\n……もう一度、プレイしなおそっか……。"
+en = "Well, that was an anticlimactic way to finish, Darling...\nShall we go again?"
+vi = "……Kết thúc dở ẹc ha, {{yeu}}……\n……Mình chơi lại nha……"
+"Tui (kiểu 2)" = "……Kết thúc nhạt thếch hen, {{yeu}}……\n……Chơi lại phát nữa nha……"
+
+[BATTLE_DRAW_010]
+ja = "……ふふ。仲良く引き分け、だね……。\n……もう一回、わたしと遊んでくれるよね……？"
+en = "Hee hee. A draw... how friendly of us.\nYou'll play with me one more time, won't you?"
+vi = "……Hí hí. Hoà nhau thân thiết ghê ha……\n……Chơi với tôi thêm ván nữa nha……?"
+"Tui (kiểu 2)" = "……Hí hí. Hoà nhau thân thiết ghê ha……\n……Chơi với tui thêm lần nữa nha……?"
+"Chị" = "……Hí hí. Hoà nhau thân thiết ghê nhỉ……\n……Chơi với chị thêm một lần nữa nhé……?"
+"Em" = "……Hí hí. Hoà nhau thân thiết ghê ha……\n……Chơi với em thêm lần nữa nha……?"
+
+[BATTLE_DRAW_020]
+ja = "……こんな終わり方じゃ、スッキリできないよね……。\n……今度こそダーリンを逝かせてあげるから……。"
+en = "An ending like this leaves us both unsatisfied...\nNext time, I promise I'll make you finish."
+vi = "……Kết thúc kiểu này đâu có đã nhỉ……\n……Lần này tôi nhất định cho {{goi}} lên đỉnh cho bằng được……"
+"Tui (kiểu 2)" = "……Kết thúc kiểu này thì ức chế thiệt……\n……Lần này tui cho {{goi}} lên đỉnh cho bằng được……"
+"Chị" = "……Kết thúc kiểu này thì chẳng thoả mãn nổi nhỉ……\n……Lần này chị nhất định cho {{goi}} lên đỉnh……"
+"Em" = "……Kết thúc kiểu này thì hông đã gì hết……\n……Lần này em nhất định cho {{goi}} lên đỉnh……"
+
+[BATTLE_DRAW_030]
+ja = "……引き分け……？\n……もう一回。今度はちゃんと、決着つけよ……？"
+en = "A draw...?\nOne more time. This time, we settle it for real."
+vi = "……Hoà……?\n……Chơi nữa đi. Lần này phải phân thắng bại cho ra nhẽ nha……?"
+
+[BATTLE_DRAW_040]
+ja = "……ダメ。ダメダメダメダメ……。\n……もう一回するからね、ダーリン……。"
+en = "No. No, no, no, no...\nWe're going again, Darling..."
+vi = "……Không được. Không được, không được, không được……\n……Tôi chơi lại lần nữa đó, {{yeu}}……"
+"Tui (kiểu 2)" = "……Hổng được. Hổng được, hổng được, hổng được……\n……Tui chơi lại lần nữa đó, {{yeu}}……"
+"Chị" = "……Không được. Không được, không được, không được……\n……Chị sẽ chơi lại lần nữa, {{yeu}}……"
+"Em" = "……Hông được. Hông được, hông được, hông được……\n……Em chơi lại lần nữa đó nha, {{yeu}}……"

@@ -1,0 +1,161 @@
+# Ngữ cảnh: Đoạn hồi tưởng quá khứ.
+# Người nói chủ yếu: chưa rõ
+# Nguồn trong game: DA_LocalizeTextData_Past (26 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[PAST_000_000]
+ja = "ニンゲンは不幸だ。"
+en = "Humans are miserable."
+vi = "Con người thật bất hạnh."
+nguoi_noi = "Femme"
+
+[PAST_000_010]
+ja = "理不尽にはじまり、理不尽に苦しみ、理不尽に終わる。\nそれが彼らの現実。"
+en = "They are born into injustice, suffer injustice, and meet an unjust end.\nThat is their reality."
+vi = "Sinh ra đã vô lý, khổ cũng vô lý, đến lúc chết cũng vô lý nốt.\nĐó là đời thực của họ."
+nguoi_noi = "Femme"
+
+[PAST_000_020]
+ja = "現実に抗おうとしても、絶望と忘却のなかで腐る。\n果てには呪い、悪魔に救いを求める。\nひとときの慰みのために、魂を捧げることになろうとも。"
+en = "Even when they fight reality, they rot in despair and oblivion.\nIn the end, they curse it and seek salvation from a demon.\nEven if a moment's solace costs them their souls."
+vi = "Dẫu cố chống lại đời thực, rốt cuộc vẫn mục ruỗng trong tuyệt vọng và lãng quên.\nĐến cùng thì chỉ biết nguyền rủa, rồi quay sang cầu xin ác quỷ cứu giúp.\nCho dù phải dâng linh hồn để đổi lấy một thoáng an ủi."
+nguoi_noi = "Femme"
+
+[PAST_000_030]
+ja = "――命を選べ？\n――罪の報酬は死？\n――悪魔に抵抗せよ？"
+en = "—Choose life?\n—The wages of sin is death?\n—Resist the devil?"
+vi = "――Hãy chọn sự sống?\n――Tiền công của tội lỗi là cái chết?\n――Hãy chống lại ma quỷ?"
+nguoi_noi = "Femme"
+
+[PAST_000_040]
+ja = "正しさは、説かれている。\nだが、正しさでは救えない魂がある。"
+en = "Righteousness is preached.\nBut there are souls that righteousness cannot save."
+vi = "Lẽ phải thì có người giảng rồi.\nNhưng có những linh hồn mà lẽ phải không cứu nổi."
+nguoi_noi = "Femme"
+
+[PAST_000_050]
+ja = "ニンゲンは二度生まれる。\n一度目は存在するために、二度目は生きるために。"
+en = "Humans are born twice.\nThe first time is to exist, but the second time is to live."
+vi = "Con người được sinh ra hai lần.\nLần đầu để tồn tại, lần hai để sống."
+nguoi_noi = "Femme"
+
+[PAST_000_060]
+ja = "なら、存在しているだけで十分なのではないか。\n正しい生を否定し、地獄へ堕ちようとも。"
+en = "Then is simply existing not enough?\nEven if it means rejecting a righteous life and falling into Hell."
+vi = "Vậy chẳng phải chỉ cần tồn tại là đủ sao?\nDẫu phải chối bỏ lối sống đúng đắn mà rơi xuống Địa Ngục."
+nguoi_noi = "Femme"
+
+[PAST_000_070]
+ja = "わたしは悪魔だ。\nだが、わたしにしか救えない魂がある。"
+en = "I am a demon.\nBut there are souls that only I can save."
+vi = "{{Xung}} là ác quỷ.\nNhưng có những linh hồn chỉ mình {{xung}} mới cứu được."
+nguoi_noi = "Femme"
+
+[PAST_000_080]
+ja = "そうだよね、ダーリン？"
+en = "Isn't that right, Darling?"
+vi = "Phải không, {{yeu_nghiem}} của {{xung}}?"
+nguoi_noi = "Femme"
+
+[PAST_010_000]
+ja = "ニンゲンは不可解だ。"
+en = "Humans are incomprehensible."
+vi = "Con người thật khó hiểu."
+nguoi_noi = "Femme"
+
+[PAST_010_010]
+ja = "理不尽に生み、理不尽に祈り、理不尽に呪う。\nそれが彼らの信仰。"
+en = "They give birth without reason, pray without reason, and curse without reason.\nThat is their faith."
+vi = "Sinh sôi vô cớ, cầu nguyện vô cớ, nguyền rủa cũng vô cớ.\nĐó là niềm tin của họ."
+nguoi_noi = "Femme"
+
+[PAST_010_020]
+ja = "ニンゲンの希望がわたしを産んだ。\nだが、希望は絶望へと腐乱する。"
+en = "Human hope gave birth to me.\nBut hope rots into despair."
+vi = "Hy vọng của con người đã sinh ra {{xung}}.\nNhưng hy vọng rồi cũng thối rữa, hoá thành tuyệt vọng."
+nguoi_noi = "Femme"
+
+[PAST_010_030]
+ja = "祝福は呪いとなり、\nわたしへの信仰は禁忌となった。"
+en = "Blessings became curses,\nand faith in me became taboo."
+vi = "Phước lành hoá lời nguyền,\nvà đức tin dành cho {{xung}} trở thành điều cấm kỵ."
+nguoi_noi = "Femme"
+
+[PAST_010_040]
+ja = "――豊穣、愛、命。\n崇拝と賛美のちからは腐敗し、揮発した。"
+en = "Fertility, love, life.\nThe power of worship and praise rotted away and evaporated."
+vi = "――Mùa màng, tình yêu, sự sống.\nSức mạnh của sùng bái và tán dương đã mục nát, rồi bốc hơi."
+nguoi_noi = "Femme"
+
+[PAST_010_050]
+ja = "――酩酊、夢、死。\n俗欲と誘惑のちからだけが蒸留された。"
+en = "Intoxication, dreams, death.\nOnly the power of earthly desire and temptation was distilled."
+vi = "――Say sưa, giấc mộng, cái chết.\nChỉ có sức mạnh của dục vọng trần tục và cám dỗ là còn được chưng cất lại."
+nguoi_noi = "Femme"
+
+[PAST_010_060]
+ja = "差し伸べられた手に実りをもたらしていた光は、\nその手を腐乱させていく闇へと堕ちた。"
+en = "The light that once brought fruit to outstretched hands\nfell into darkness that rotted those very hands."
+vi = "Ánh sáng từng ban hoa trái cho những bàn tay đưa ra\nđã rơi vào bóng tối làm mục rữa chính những bàn tay ấy."
+nguoi_noi = "Femme"
+
+[PAST_010_070]
+ja = "かつてわたしを取り囲んでいた歓喜と賞賛は、\n終わりのない狂気と侮蔑へと反転した。"
+en = "The joy and praise that once surrounded me\nturned into endless madness and scorn."
+vi = "Niềm hân hoan và lời tán dương từng vây quanh {{xung}}\nđã đảo ngược thành điên loạn và khinh miệt không dứt."
+nguoi_noi = "Femme"
+
+[PAST_010_080]
+ja = "豊穣の恵みでニンゲンを栄えさせた■■は消え、\n酩酊の快楽でニンゲンを堕落させる魔性だけが残った。"
+en = "The ■■ who helped humans prosper with the blessings of fertility was gone.\nOnly a demonic nature remained, corrupting them with the pleasures of intoxication."
+vi = "■■ từng khiến loài người hưng thịnh nhờ ân huệ mùa màng đã biến mất,\nchỉ còn lại ma tính khiến họ sa đoạ bằng khoái lạc say sưa."
+nguoi_noi = "Femme"
+
+[PAST_010_090]
+ja = "わたしはもう■■ではない。\nしがない悪魔にすぎない。"
+en = "I am no longer ■■.\nI am nothing but a lowly demon."
+vi = "{{Xung}} không còn là ■■ nữa.\nChỉ là một ác quỷ quèn thôi."
+nguoi_noi = "Femme"
+
+[PAST_020_000]
+ja = "ニンゲンは美しい。"
+en = "Humans are beautiful."
+vi = "Con người đẹp lắm."
+nguoi_noi = "Femme"
+
+[PAST_020_010]
+ja = "儚く生まれ、懸命に生き、ひたむきに愛する。\nそれが彼らの魂。"
+en = "Born fragile, they live with all their might and love with all their hearts.\nThat is the nature of their souls."
+vi = "Sinh ra mong manh, sống hết mình, yêu hết lòng.\nĐó là linh hồn của họ."
+nguoi_noi = "Femme"
+
+[PAST_020_020]
+ja = "その美しい魂たちの崇拝が、わたしを産んだ。\nならば、わたしはその願いに実りを返そう。"
+en = "The worship of those beautiful souls gave birth to me.\nThen let me answer their wishes with abundance."
+vi = "Lòng sùng bái của những linh hồn đẹp đẽ ấy đã sinh ra {{xung}}.\nVậy thì {{xung}} sẽ đáp lại nguyện cầu của họ bằng mùa màng bội thu."
+nguoi_noi = "Femme"
+
+[PAST_020_030]
+ja = "祈りには祝福を。\n信仰には奇跡を。"
+en = "Blessings for prayers.\nMiracles for faith."
+vi = "Lời cầu nguyện, đáp bằng phước lành.\nĐức tin, đáp bằng phép màu."
+nguoi_noi = "Femme"
+
+[PAST_020_040]
+ja = "――豊穣、愛、命。\n崇拝と賛美のちからが、わたしを満たしていく。"
+en = "Fertility, love, life.\nThe power of worship and praise fills me."
+vi = "――Mùa màng, tình yêu, sự sống.\nSức mạnh của sùng bái và tán dương đang lấp đầy {{xung}}."
+nguoi_noi = "Femme"
+
+[PAST_020_050]
+ja = "差し伸べられた手には光を。\nその手が育むものすべてに、実りを。"
+en = "Light for outstretched hands.\nFruit for everything those hands nurture."
+vi = "Ánh sáng cho những bàn tay đưa ra.\nHoa trái cho tất cả những gì đôi tay ấy ươm trồng."
+nguoi_noi = "Femme"
+
+[PAST_020_060]
+ja = "わたしは女神。\nニンゲンを愛し、育み、栄えさせるために生まれた存在。"
+en = "I am a goddess.\nBorn to love, nurture, and bring prosperity to humans."
+vi = "{{Xung}} là nữ thần.\nSinh ra để yêu thương, nuôi dưỡng và làm loài người hưng thịnh."
+nguoi_noi = "Femme"

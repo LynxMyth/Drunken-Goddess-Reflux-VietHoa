@@ -1,0 +1,59 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (9 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_ICE01_000]
+ja = "呪われた魂Ⅰ"
+en = "Cursed Soul Ⅰ"
+vi = "Linh Hồn Bị Nguyền Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_ICE01_010]
+ja = "ヒヒ……自己を否定してでも生きたいと望むならば、\n「存在する罪」を認め、告白するがいい……。"
+en = "Heehee... If you wish to live, even at the cost of denying yourself,\nadmit the Sin of Existing and confess..."
+vi = "Hí hí hí…… Nếu ngươi muốn sống dù phải phủ nhận chính mình,\nhãy thừa nhận 「tội tồn tại」 và xưng tội đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ICE01_020]
+ja = "自らを否定する、愚かな魂よ。\n我が魂に、汚されるがいい……。"
+en = "Foolish soul, denying your own self.\nLet my soul defile you..."
+vi = "Hỡi linh hồn ngu muội tự phủ nhận bản thân.\nHãy để linh hồn ta làm ô uế ngươi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ICE02_000]
+ja = "呪われた魂Ⅱ"
+en = "Cursed Soul Ⅱ"
+vi = "Linh Hồn Bị Nguyền Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_ICE02_010]
+ja = "ヒヒ……自己を否定してでも生きたいと望むならば、\n「存在する罪」を認め、告白するがいい……。"
+en = "Heehee... If you wish to live, even at the cost of denying yourself,\nadmit the Sin of Existing and confess..."
+vi = "Hí hí hí…… Nếu ngươi muốn sống dù phải phủ nhận chính mình,\nhãy thừa nhận 「tội tồn tại」 và xưng tội đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ICE02_020]
+ja = "自らを否定する、愚かな魂よ。\n我が魂に、犯されるがいい……。"
+en = "Foolish soul, denying your own self.\nLet my soul ravish you..."
+vi = "Hỡi linh hồn ngu muội tự phủ nhận bản thân.\nHãy để linh hồn ta xâm phạm ngươi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ICE03_000]
+ja = "呪われた魂Ⅲ"
+en = "Cursed Soul Ⅲ"
+vi = "Linh Hồn Bị Nguyền Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_ICE03_010]
+ja = "ヒヒ……自己を否定してでも生きたいと望むならば、\n「存在する罪」を認め、告白するがいい……。"
+en = "Heehee... If you wish to live, even at the cost of denying yourself,\nadmit the Sin of Existing and confess..."
+vi = "Hí hí hí…… Nếu ngươi muốn sống dù phải phủ nhận chính mình,\nhãy thừa nhận 「tội tồn tại」 và xưng tội đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_ICE03_020]
+ja = "自らを否定する、愚かな魂よ。\n我が魂に、飲み込まれるがいい……。"
+en = "Foolish soul, denying your own self.\nLet my soul swallow you whole..."
+vi = "Hỡi linh hồn ngu muội tự phủ nhận bản thân.\nHãy để linh hồn ta nuốt chửng ngươi……"
+nguoi_noi = "Linh hồn"

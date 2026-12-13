@@ -1,0 +1,133 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (18 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_000_000]
+ja = "うれしい！　ダーリン！\nわたしず〜っと、あなたを待ってた！"
+en = "Oh, I'm so happy, Darling!\nI've been waiting for you for so, so long!"
+vi = "Vui quá, {{yeu}}!\nTôi đã chờ {{goi}} lâu lắm, lâu lắm rồi đó!"
+"Tui (kiểu 2)" = "Trời ơi vui xỉu, {{yeu}}!\nTui ngồi chờ {{goi}} mọc rễ luôn rồi nè!"
+"Chị" = "Vui quá đi mất, {{yeu}}!\nChị đợi {{goi}} mỏi mòn luôn đấy."
+"Em" = "Vui quá đi, {{yeu}} ơi!\nEm chờ {{goi}} hoài, chờ hoài luôn á!"
+
+[EVE_000_010]
+ja = "好き。だぁい好き。愛してる。\nもう帰さない。これからは永遠に一緒だよ？"
+en = "I love you. I love you sooo much. I adore you.\nI won't let you go home. We're together forever, okay?"
+vi = "Thích. Thích hếếết sức luôn. Yêu {{goi}} lắm.\nTôi không cho {{goi}} về nữa đâu. Từ giờ mình dính lấy nhau mãi mãi nha?"
+"Tui (kiểu 2)" = "Thương. Thương muốn xỉu. Yêu {{goi}} dữ luôn.\nTui không cho {{goi}} về nữa nha. Từ giờ dính nhau như sam tới chết luôn, ok hông?"
+"Chị" = "Chị thích {{goi}}. Thích lắm lắm. Chị yêu {{goi}}.\nChị không cho {{goi}} về nữa đâu. Từ giờ mình ở bên nhau mãi mãi, nhé?"
+"Em" = "Em thích {{goi}}. Thích nhiều lắm luôn. Em yêu {{goi}}.\nEm hông cho {{goi}} về nữa đâu nha. Từ giờ mình ở bên nhau mãi mãi, được hông?"
+
+[EVE_000_020]
+ja = "こっちだよ？"
+en = "This way."
+vi = "Lối này nè."
+
+[EVE_000_030]
+ja = "わたしはファム・スール。\nダーリンと結ばれる運命にあるお酒の悪魔。"
+en = "I'm Femme Soule.\nThe demon of drink, fated to be bound to you, Darling."
+vi = "Tôi là Femme Soule.\nÁc quỷ của rượu, số đã định là phải dính lấy {{goi}} rồi đó."
+"Tui (kiểu 2)" = "Tui là Femme Soule.\nÁc quỷ của rượu, định mệnh dính chặt với {{goi}} luôn."
+"Chị" = "Chị là Femme Soule.\nÁc quỷ của rượu, định mệnh đã buộc chị với {{goi}} rồi."
+"Em" = "Em là Femme Soule.\nÁc quỷ của rượu, được định sẵn là của {{goi}} đó!"
+
+[EVE_000_040]
+ja = "ふふ。ここはバーでわたしはお酒の悪魔。\nつまり、ね――乾杯でもしようよ？"
+en = "Hehe. This is a bar, and I'm the demon of drink.\nSo, you know... shall we say cheers?"
+vi = "Hì hì. Ở đây là quán bar, còn tôi là ác quỷ của rượu.\nNên là, ừm… mình cụng ly cái nhé?"
+"Tui (kiểu 2)" = "Hí hí. Đây là quán bar, tui là ác quỷ của rượu.\nVậy còn chờ gì nữa, dzô một ly đi chứ?"
+"Chị" = "Hì hì. Đây là quán bar, còn chị là ác quỷ của rượu.\nVậy thì… cạn ly với chị một cái nhé?"
+"Em" = "Hì hì. Đây là quán bar, em là ác quỷ của rượu mà.\nNên là… mình nâng ly nha?"
+
+[EVE_000_050]
+ja = "愛と運命に。"
+en = "To love and fate."
+vi = "Cạn ly vì tình yêu với định mệnh nha."
+"Tui (kiểu 2)" = "Dzô! Vì tình yêu và định mệnh!"
+
+[EVE_000_060]
+ja = "あれ？　あれあれあれあれ？\nおかしいおかしいおかしい、おかしいよ？"
+en = "Huh? Wait, wait, wait.\nThat's weird. That's so, so weird."
+vi = "Hả? Hả hả hả hả?\nKỳ quá, kỳ quá, kỳ quá, kỳ lắm đó?"
+"Tui (kiểu 2)" = "Ủa? Ủa ủa ủa ủa?\nKỳ ghê, kỳ ghê, kỳ cục quá trời luôn!"
+"Chị" = "Ơ? Ơ ơ ơ ơ?\nLạ quá, lạ quá, lạ quá, lạ lắm đấy."
+"Em" = "Hả? Hả hả hả hả?\nLạ quá, lạ quá, lạ quá à, lạ lắm luôn á?"
+
+[EVE_000_070]
+ja = "ふつうのニンゲンなら、\n今ので死んでるはずだよ！？"
+en = "A normal human would be\ndead after that!"
+vi = "Con người bình thường mà uống vậy\nthì chết từ nãy rồi mới đúng chứ!?"
+"Tui (kiểu 2)" = "Con người bình thường uống nhiêu đó\nlà đi đứt từ đời nào rồi á!?"
+
+[EVE_000_080]
+ja = "地獄のお酒が効かないなんて――ダーリン、\n快楽と仲良しな、とっても堕落したニンゲン？"
+en = "Hell's liquor didn't even faze you... Darling,\nyou must be a very depraved human. You're no stranger to pleasure, are you?"
+vi = "Rượu Địa Ngục mà cũng chẳng hề hấn gì――{{yeu_tan}} ơi,\nchắc {{goi}} là dân hư hỏng, thân với khoái lạc từ lâu rồi nhỉ?"
+"Tui (kiểu 2)" = "Rượu Địa Ngục mà hổng xi nhê gì luôn――{{yeu}} ơi,\nbộ {{goi}} là dân sa đoạ chính hiệu, thân với khoái lạc từ bé rồi hả?"
+"Chị" = "Rượu Địa Ngục mà cũng chẳng làm gì được――{{yeu}} ơi,\n{{goi}} là đứa hư hỏng, thân với khoái lạc lâu rồi đúng không?"
+"Em" = "Rượu Địa Ngục mà cũng hông sao hết――{{yeu}} ơi,\n{{Goi}} hư hỏng lắm, quen với khoái lạc lâu rồi đúng hông?"
+
+[EVE_000_090]
+ja = "でも、大丈夫。気持ちよ〜くイケるまで、\nわたしが手伝ってあげるから！"
+en = "But don't worry. I'll help you get there,\nand it'll feel sooo good!"
+vi = "Nhưng đừng lo. Tôi sẽ giúp {{goi}}\nlên tới đỉnh, sướng lịm người luôn!"
+"Tui (kiểu 2)" = "Mà đừng lo. Tui giúp {{goi}} tới bến\nsướng rơn người luôn nha!"
+"Chị" = "Nhưng đừng lo. Chị sẽ giúp {{goi}}\nlên tới đỉnh, sướng run người luôn."
+"Em" = "Nhưng đừng lo nha. Em sẽ giúp {{goi}}\nlên đỉnh, sướng lịm luôn á!"
+"Chị + P-Fem" = "Nhưng đừng lo. Chị sẽ giúp cô bé của chị\nlên tới đỉnh, sướng run người luôn."
+"Chị + P-Masc" = "Nhưng đừng lo. Chị sẽ giúp cậu nhóc của chị\nlên tới đỉnh, sướng run người luôn."
+
+[EVE_000_100]
+ja = "地獄のお酒に酔って、溺れて、\nぜんぶ吐き出して……。"
+en = "Get drunk on Hell's liquor, drown in it,\nand then puke it all out..."
+vi = "Say bí tỉ Rượu Địa Ngục, ngụp lặn trong nó,\nrồi ói ra hết sạch……"
+"Tui (kiểu 2)" = "Say bí tỉ Rượu Địa Ngục, chìm nghỉm luôn,\nrồi ói tùm lum ra hết……"
+
+[EVE_000_110]
+ja = "――死のう？　死んでよ。死んじゃおうよ。\nそうしたら、永遠にわたしと一緒だよ？"
+en = "Let's die, okay? Die for me. Come on, let's just die.\nThen you'll be with me forever, see?"
+vi = "――Chết nha? Chết cho tôi đi mà. Mình chết chung đi~\nVậy là {{goi}} ở bên tôi mãi mãi luôn, được không?"
+"Tui (kiểu 2)" = "――Chết nha? Chết dùm tui đi. Mình chết chung đi.\nVậy là {{goi}} dính với tui tới đời đời kiếp kiếp luôn, đúng hông?"
+"Chị" = "――Chết đi nhé? Chết vì chị đi. Mình chết thôi nào.\nThế là {{goi}} sẽ ở bên chị mãi mãi, được không?"
+"Em" = "――Chết đi nha? Chết vì em đi mà. Mình chết chung đi.\nNhư vậy {{goi}} sẽ ở bên em mãi mãi, được hông?"
+
+[EVE_000_CHOISE_000]
+ja = "わかった"
+en = "Okay."
+vi = "Được rồi"
+nguoi_noi = "Người chơi"
+
+[EVE_000_CHOISE_010]
+ja = "断る"
+en = "I refuse."
+vi = "Từ chối"
+nguoi_noi = "Người chơi"
+
+[EVE_000_120]
+ja = "あぁ……。うれしい……。\nわたしのちからでイカせてあげるから。"
+en = "Ahh... I'm so happy...\nLeave it to me. I'll take you all the way."
+vi = "Ahh…… Vui quá……\nĐể tôi lo nha, tôi sẽ đưa {{goi}} lên đỉnh cho."
+"Tui (kiểu 2)" = "Á…… Sướng quá……\nGiao cho tui, tui đưa {{goi}} lên đỉnh cho!"
+"Chị" = "Ahh…… Chị vui quá……\nĐể chị lo, chị sẽ đưa {{goi}} lên đỉnh."
+"Em" = "Ahh…… Em vui quá……\nĐể em đưa {{goi}} lên đỉnh nha."
+
+[EVE_000_130]
+ja = "ダーメ。逃がさないよ。許さない。\nダーリンはわたしと結ばれる運命なんだから。"
+en = "No, no. I won't let you go. I won't allow it.\nYou're fated to be bound to me, Darling."
+vi = "Khô~ng được đâu. Tôi không cho trốn. Không tha, không tha đâu.\nVì {{goi}} sinh ra là để dính lấy tôi mà."
+"Tui (kiểu 2)" = "Hổng có đâu. Hổng cho chạy. Hổng tha luôn.\nVì {{goi}} là định mệnh của tui mà."
+"Chị" = "Không được đâu. Chị không cho trốn. Không tha đâu.\nVì {{goi}} là của chị theo định mệnh rồi."
+"Em" = "Hông được đâu. Em hông cho chạy. Hông tha đâu.\nVì {{goi}} là định mệnh của em mà!"
+
+[EVE_000_140]
+ja = "ニンゲンは二度生まれる。\n一度目は存在するために、二度目は生きるために。"
+en = "Humans are born twice.\nThe first time is to exist, but the second time is to live."
+vi = "Con người sinh ra hai lần.\nLần đầu để tồn tại, lần thứ hai để sống."
+
+[EVE_000_150]
+ja = "――なら、一度くらい死んじゃってもいいよね？"
+en = "So dying once is no big deal, right?"
+vi = "――Vậy thì chết một lần cũng đâu có sao, đúng không?"
+"Tui (kiểu 2)" = "――Vậy chết một bữa cũng có sao đâu, ha?"

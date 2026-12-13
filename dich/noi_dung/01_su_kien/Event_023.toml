@@ -1,0 +1,44 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (6 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_023_000]
+ja = "あはははは。わたしの勝ち！！"
+en = "Ahahaha! I win!"
+vi = "Ahahaha. Tôi thắng rồi!!"
+"Tui (kiểu 2)" = "Ha ha ha! Tui thắng rồi nha!!"
+"Chị" = "Ahahaha! Chị thắng rồi!!"
+"Em" = "Ahahaha! Em thắng rồi nè!!"
+
+[EVE_023_010]
+ja = "あれあれ〜？　もう限界？\nツライ？　吐き出して楽になりたい？"
+en = "What's this...? At your limit already?\nDoes it hurt? Want to let it all out and feel better?"
+vi = "Ơ kìa~? Hết nổi rồi hả?\nKhổ lắm hả? Muốn nôn hết ra cho nhẹ người không?"
+
+[EVE_023_020]
+ja = "フフ、いいよ。いかせて、あげる。"
+en = "Hehe, okay. I'll let you finish."
+vi = "Hì hì, được nè. Cho {{goi}} ra nha."
+
+[EVE_023_030]
+ja = "ふふ。おかえりなさい。"
+en = "Heehee. Welcome back."
+vi = "Hì hì. Về rồi hả~"
+
+[EVE_023_040]
+ja = "さすがダーリンだね。\nもう元気いっぱいって感じだね。"
+en = "That's my Darling.\nYou're looking ready to go again."
+vi = "Đúng là {{yeu}} của tôi.\nTrông {{goi}} lại khoẻ re rồi kìa."
+"Tui (kiểu 2)" = "Đỉnh thật đó {{yeu}}.\nTrông lại tràn trề sinh lực rồi nha."
+"Chị" = "Đúng là {{yeu}} của chị.\nTrông {{goi}} lại sung sức rồi kìa."
+"Em" = "Đúng là {{yeu}} của em.\nTrông {{goi}} lại sung sức rồi nè."
+
+[EVE_023_050]
+ja = "――まだまだ、できるよね？\nダーリンが逝くまで、今夜は逃がさないから。"
+en = "You can still keep going, can't you?\nDarling, I'm not letting you go tonight until you finish."
+vi = "――Vẫn còn làm được nữa, đúng không?\nĐêm nay {{goi}} chưa lên đỉnh thì tôi không tha đâu, {{yeu_tan}}."
+"Tui (kiểu 2)" = "――Còn chơi được nữa chứ hen?\nĐêm nay {{goi}} chưa tới bến là tui hổng cho về đâu, {{yeu}}."
+"Chị" = "――Vẫn còn làm được nữa, đúng không?\nĐêm nay {{goi}} chưa lên đỉnh thì chị không tha đâu, {{yeu}}."
+"Em" = "――Vẫn còn làm được nữa, đúng hông?\nĐêm nay {{goi}} chưa lên đỉnh thì em hông tha đâu nha, {{yeu}}."

@@ -1,0 +1,290 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (46 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_BOTTLE_PHASE000_000]
+ja = "地獄のお酒でロシアンルーレット。"
+en = "Russian roulette, with Hell's liquor."
+vi = "Cò quay Nga, bản rượu Địa Ngục."
+"Tui (kiểu 2)" = "Cò quay Nga bản rượu Địa Ngục nè, dzô thôi!"
+"Chị" = "Cò quay Nga với rượu Địa Ngục đó, chơi nhé?"
+"Em" = "Mình chơi cò quay Nga bằng rượu Địa Ngục nha~"
+
+[BATTLE_BOTTLE_PHASE000_010]
+ja = "ダーリン。こういうの、キライ？"
+en = "Darling, not a fan of this sort of thing?"
+vi = "{{Yeu}} ơi, kiểu này {{goi}} không thích à?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, mấy trò này {{goi}} hổng khoái hả?"
+"Em" = "{{Yeu}} ơi, {{goi}} hông thích kiểu này hả?"
+
+[BATTLE_BOTTLE_PHASE000_020]
+ja = "どのお酒で逝きたいの？"
+en = "So, which one do you want to finish you off?"
+vi = "{{Goi}} muốn chai nào đưa lên đỉnh nè?"
+"Tui (kiểu 2)" = "{{Goi}} muốn ngỏm củ tỏi bằng chai nào nè?"
+"Chị" = "{{Goi}} muốn lên đỉnh bằng chai nào hả?"
+"Em" = "{{Goi}} muốn chai nào đưa lên mây nè?"
+
+[BATTLE_BOTTLE_PHASE000_030]
+ja = "気に入ってくれるかな？"
+en = "Think you'll like it?"
+vi = "Không biết {{goi}} có thích không nhỉ?"
+"Tui (kiểu 2)" = "Hổng biết {{goi}} có khoái hông ta?"
+"Em" = "{{Goi}} có thích hông ta~?"
+
+[BATTLE_BOTTLE_PHASE000_040]
+ja = "こういう組み合わせは、どう？"
+en = "How about a combo like this?"
+vi = "Kết hợp kiểu này thì sao nhỉ?"
+"Tui (kiểu 2)" = "Phối kiểu này coi bộ được hông?"
+
+[BATTLE_BOTTLE_PHASE000_100]
+ja = "いけないこと、大好きでしょ？"
+en = "Come on, let's play till we die!"
+vi = "Mấy chuyện hư hỏng, {{goi}} mê lắm mà đúng không?"
+"Tui (kiểu 2)" = "Mấy trò bậy bạ là {{goi}} khoái nhất chứ gì?"
+"Em" = "Chuyện hư hỏng, {{goi}} mê lắm đúng hông~?"
+
+[BATTLE_BOTTLE_PHASE000_110]
+ja = "どれがダーリンのお好みかな？"
+en = "Which one's to your taste, Darling?"
+vi = "Chai nào hợp khẩu vị {{goi}} đây ta?"
+"Tui (kiểu 2)" = "Chai nào hạp gu {{goi}} nè?"
+"Em" = "Chai nào hợp ý {{goi}} nhỉ~?"
+
+[BATTLE_BOTTLE_PHASE000_120]
+ja = "もっと地獄を味わってほしいな。"
+en = "I want you to savor even more of Hell."
+vi = "Tôi muốn {{goi}} nếm Địa Ngục thêm nữa cơ."
+"Tui (kiểu 2)" = "Tui muốn {{goi}} nếm Địa Ngục cho đã luôn á."
+"Chị" = "Chị muốn {{goi}} nếm Địa Ngục nhiều hơn nữa cơ."
+"Em" = "Em muốn {{goi}} nếm thêm Địa Ngục nữa nè~"
+
+[BATTLE_BOTTLE_PHASE000_130]
+ja = "わたしの愛情、足りてる？"
+en = "Are you getting enough of my love?"
+vi = "Tình yêu của tôi, {{goi}} nhận đủ chưa nè?"
+"Tui (kiểu 2)" = "Tình thương của tui, {{goi}} xài đủ chưa?"
+"Chị" = "Tình cảm của chị, {{goi}} nhận đủ chưa nào?"
+"Em" = "Tình yêu của em, {{goi}} nhận đủ chưa nè?"
+
+[BATTLE_BOTTLE_PHASE000_140]
+ja = "ふふ、もっと乱れちゃおうね！"
+en = "Hee hee. Let's get even wilder!"
+vi = "Hí hí, mình quậy cho loạn lên nào!"
+"Tui (kiểu 2)" = "Hí hí, quậy tới bến luôn nè!"
+"Em" = "Hí hí, mình quậy loạn thêm nữa nha!"
+
+[BATTLE_BOTTLE_PHASE000_200]
+ja = "地獄のお酒、もっと堪能して？"
+en = "This time, you'll die for me, won't you?"
+vi = "Rượu Địa Ngục đó, {{goi}} thưởng thức cho đã đi nào?"
+"Tui (kiểu 2)" = "Rượu Địa Ngục đó, {{goi}} xực cho đã đi nè?"
+"Em" = "Rượu Địa Ngục đó, {{goi}} thưởng thức thêm nữa nha?"
+
+[BATTLE_BOTTLE_PHASE000_210]
+ja = "わたしの愛情、ぜんぶ受け止めて？"
+en = "Take all my love, okay?"
+vi = "Tình yêu của tôi đó, {{goi}} hứng hết nha?"
+"Tui (kiểu 2)" = "Thương của tui, {{goi}} hứng hết nha?"
+"Chị" = "Tình cảm của chị, {{goi}} đón nhận hết nhé?"
+"Em" = "Tình yêu của em, {{goi}} nhận hết nha?"
+
+[BATTLE_BOTTLE_PHASE000_220]
+ja = "今度こそ、逝かせてあげるから。"
+en = "This time, I'll finish you off."
+vi = "Lần này tôi cho {{goi}} lên đỉnh cho bằng được nha."
+"Tui (kiểu 2)" = "Lần này tui cho {{goi}} lên đỉnh cho bằng được!"
+"Chị" = "Lần này chị sẽ cho {{goi}} lên đỉnh, nhất định."
+"Em" = "Lần này em sẽ cho {{goi}} lên đỉnh mà, chắc chắn luôn."
+
+[BATTLE_BOTTLE_PHASE000_230]
+ja = "わたしの愛情、ぜんぶ飲み干して？"
+en = "Drink up all my love, okay?"
+vi = "Tình yêu của tôi đó, {{goi}} nốc sạch nha?"
+"Tui (kiểu 2)" = "Thương của tui, {{goi}} nốc sạch hết nha?"
+"Chị" = "Tình cảm của chị, {{goi}} uống cạn hết nhé?"
+"Em" = "Tình yêu của em, {{goi}} uống cạn hết nha?"
+
+[BATTLE_BOTTLE_PHASE000_240]
+ja = "ふたりで、永遠に乾杯しよ？"
+en = "Shall we keep toasting together forever?"
+vi = "Hai đứa mình cạn ly mãi mãi, được không?"
+"Tui (kiểu 2)" = "Hai đứa mình dzô tới đời đời kiếp kiếp nha?"
+"Em" = "Mình cạn ly với nhau mãi mãi nha?"
+
+[BATTLE_BOTTLE_PHASE000_400]
+ja = "りむ・で・らてんと！"
+en = "Rim de Lacent!"
+vi = "Rim de Lacent!"
+ghi_chu = "Câu gốc là cách nói ngọng/nhại kiểu 'rim de lacent' (từ lóng chơi chữ), giữ nguyên."
+
+[BATTLE_BOTTLE_PHASE000_410]
+ja = "おろろろ乾杯デスゲーム！"
+en = "Bleeeurgh! A toast to the death!"
+vi = "Ọc ọc ọc, cạn ly tới chết luôn!"
+"Tui (kiểu 2)" = "Ọc ọc ọc, dzô tới chết luôn!"
+
+[BATTLE_BOTTLE_PHASE000_420]
+ja = "どれもおすすめ！"
+en = "They're all to die for!"
+vi = "Chai nào cũng ngon chết đi được!"
+"Tui (kiểu 2)" = "Chai nào cũng ngon đứt đuôi!"
+
+[BATTLE_BOTTLE_PHASE000_430]
+ja = "あたりはどーれだ？"
+en = "Which one's the winner?"
+vi = "Chai nào là chai trúng đây ta?"
+
+[BATTLE_BOTTLE_PHASE000_440]
+ja = "れっつ乾杯！"
+en = "Let's say cheers!"
+vi = "Cạn ly nào!"
+"Tui (kiểu 2)" = "Dzô nào!"
+
+[BATTLE_BOTTLE_PHASE000_450]
+ja = "お好きな地獄を！"
+en = "Pick your favorite Hell!"
+vi = "Chọn Địa Ngục {{goi}} thích đi nào!"
+
+[BATTLE_BOTTLE_PHASE000_460]
+ja = "勇気を出して、逝ってみよー！"
+en = "Be brave! Let's go out with a bang!"
+vi = "Gan lên, mình đi cho nổ tung nào!"
+"Tui (kiểu 2)" = "Gan lên, đi cho nổ tung luôn nè!"
+
+[BATTLE_BOTTLE_PHASE000_470]
+ja = "さぁ、お飲みなさい。"
+en = "Go on, drink up."
+vi = "Nào, uống đi."
+"Tui (kiểu 2)" = "Nào, nốc đi."
+
+[BATTLE_BOTTLE_PHASE000_480]
+ja = "じゃじゃーん！"
+en = "Ta-daaa!"
+vi = "Tèn ten!"
+
+[BATTLE_BOTTLE_PHASE000_490]
+ja = "酔う準備はいい？"
+en = "Ready to get drunk?"
+vi = "Sẵn sàng say chưa?"
+"Tui (kiểu 2)" = "Sẵn sàng xỉn chưa nè?"
+
+[BATTLE_BOTTLE_PHASE010_000]
+ja = "地獄のお酒で、死ぬほど気持ちよくなってね？"
+en = "Let Hell's liquor make you feel good enough to die, okay?"
+vi = "Để rượu Địa Ngục làm {{goi}} sướng đến chết nhé?"
+"Tui (kiểu 2)" = "Để rượu Địa Ngục làm {{goi}} sướng muốn xỉu luôn nha?"
+"Em" = "Để rượu Địa Ngục làm {{goi}} sướng muốn chết nha~?"
+
+[BATTLE_BOTTLE_PHASE010_010]
+ja = "刺激的なの、好きでしょ？"
+en = "You like a thrill, don't you?"
+vi = "{{Goi}} thích cảm giác mạnh mà, đúng không?"
+"Tui (kiểu 2)" = "{{Goi}} khoái mạnh bạo mà, đúng hông?"
+"Em" = "{{Goi}} thích cảm giác mạnh mà, đúng hông~?"
+
+[BATTLE_BOTTLE_PHASE010_020]
+ja = "これでダーリンと、したいな？"
+en = "I want to do it with this one, Darling."
+vi = "Tôi muốn làm chuyện đó với {{goi}} bằng chai này, được không?"
+"Tui (kiểu 2)" = "Tui muốn \"làm chuyện ấy\" với {{goi}} bằng chai này á, được hông?"
+"Chị" = "Chị muốn làm chuyện đó với {{goi}} bằng chai này, được không?"
+"Em" = "Em muốn làm chuyện đó với {{goi}} bằng chai này á, được hông?"
+
+[BATTLE_BOTTLE_PHASE020_000]
+ja = "どれにしようかな〜？"
+en = "Hmm, which one shall I pick?"
+vi = "Chọn chai nào đây ta~?"
+
+[BATTLE_BOTTLE_PHASE020_010]
+ja = "わくわく、ドキドキ〜？"
+en = "Ooh, feeling tingly? Heart racing?"
+vi = "Háo hức chưa, tim đập thình thịch chưa~?"
+
+[BATTLE_BOTTLE_PHASE020_020]
+ja = "ふふ。とっておきだよ〜？"
+en = "Hee hee. I saved this one just for you."
+vi = "Hí hí. Chai này là hàng để dành đó nha~"
+
+[BATTLE_BOTTLE_PHASE020_030]
+ja = "フィーリングも大事だよ〜？"
+en = "Sometimes you just have to feel it!"
+vi = "Có khi phải chọn theo cảm giác đó nha~"
+
+[BATTLE_BOTTLE_PHASE030_000]
+ja = "サンバルンバリオデジャネイロ！"
+en = "Samba, rumba, Rio de Janeiro!"
+vi = "Samba, rumba, Rio de Janeiro!"
+
+[BATTLE_BOTTLE_PHASE030_010]
+ja = "飲むぞ飲むぞ飲むぞ飲むぞ〜！"
+en = "Drink, drink, drink, driiink!"
+vi = "Uống nào uống nào uống nào uống nào~!"
+"Tui (kiểu 2)" = "Nốc nốc nốc nốc nào~!"
+
+[BATTLE_BOTTLE_PHASE030_020]
+ja = "うぇいうぇいうぇいうぇい！"
+en = "Whoo whoo whoo whoo!"
+vi = "Quẩy lên, quẩy lên!"
+"Tui (kiểu 2)" = "Dzô dzô dzô dzô!"
+
+[BATTLE_BOTTLE_PHASE030_030]
+ja = "なにがでるかな、なにがでるかな！"
+en = "What will it be? What will it be?!"
+vi = "Trúng chai nào đây ta, chai nào đây ta!"
+
+[BATTLE_BOTTLE_PHASE040_000]
+ja = "選んで。"
+en = "Choose."
+vi = "Chọn đi."
+
+[BATTLE_BOTTLE_PHASE040_010]
+ja = "とびきりの地獄を。"
+en = "The finest Hell there is."
+vi = "Địa Ngục xịn nhất đây."
+
+[BATTLE_BOTTLE_PHASE040_020]
+ja = "どれで死にたい？"
+en = "Which one do you want to die from?"
+vi = "Muốn chết vì chai nào?"
+
+[BATTLE_BOTTLE_PHASE040_030]
+ja = "ロシアンルーレット。"
+en = "Russian roulette."
+vi = "Cò quay Nga."
+
+[BATTLE_BOTTLE_PHASE040_040]
+ja = "早く早く早く。"
+en = "Hurry, hurry, hurry."
+vi = "Nhanh lên, nhanh lên, nhanh lên."
+
+[BATTLE_BOTTLE_PHASE040_100]
+ja = "もっと。もっと。あなたに地獄を。"
+en = "More! More! More Hell for you!"
+vi = "Thêm nữa. Thêm nữa. Địa Ngục, dành hết cho {{goi}}."
+
+[BATTLE_BOTTLE_PHASE040_110]
+ja = "ダーリンには、地獄が必要なの。"
+en = "What you need is Hell, Darling."
+vi = "Thứ {{goi}} cần là Địa Ngục, {{yeu_nghiem}} à."
+
+[BATTLE_BOTTLE_PHASE040_120]
+ja = "絶対に――絶対に大丈夫だから。"
+en = "It'll be okay. I promise, it'll be okay."
+vi = "Chắc chắn――chắc chắn sẽ ổn mà."
+
+[BATTLE_BOTTLE_PHASE040_130]
+ja = "現実を忘れさせてあげる。"
+en = "I'll make you forget reality."
+vi = "Tôi cho {{goi}} quên sạch đời thực luôn nha."
+"Tui (kiểu 2)" = "Tui cho {{goi}} quên sạch đời thực luôn."
+"Chị" = "Chị sẽ giúp {{goi}} quên đời thực."
+"Em" = "Em sẽ giúp {{goi}} quên hết đời thực nha."
+
+[BATTLE_BOTTLE_PHASE040_140]
+ja = "幸せになろ？"
+en = "Let's be happy, okay?"
+vi = "Mình hạnh phúc nha?"

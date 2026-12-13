@@ -1,0 +1,545 @@
+# Ngữ cảnh: Tên và mô tả kỹ năng của Linh hồn.
+# Người nói chủ yếu: giao diện
+# Nguồn trong game: DA_LocalizeTextData_SoulsSkill (108 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_PRIDE01_NAME]
+ja = "傲慢の魂Ⅰ"
+en = "Prideful Soul Ⅰ"
+vi = "Linh Hồn Kiêu Ngạo Ⅰ"
+
+[SOULS_UNIQUE_PRIDE01_TEXT]
+ja = "地獄のお酒『ルシファブサン』がロシアンルーレットに出現。\n飲んだ次のドローフェイズに、酩酊トリック『天国地獄』を獲得。"
+en = "Hell's liquor \"Lucifabsinthe\" can now show up in Russian roulette.\nAfter you drink it, you will obtain the \"Heaven or Hell\" Drunken Deception card during the next draw phase."
+vi = "Rượu Địa Ngục 『Lucifabsinthe』 xuất hiện trong cò quay Nga.\nSau khi uống, ở pha rút bài kế tiếp, nhận Mánh Say 『Thiên Đường Địa Ngục』."
+
+[SOULS_UNIQUE_PRIDE02_NAME]
+ja = "傲慢の魂Ⅱ"
+en = "Prideful Soul Ⅱ"
+vi = "Linh Hồn Kiêu Ngạo Ⅱ"
+
+[SOULS_UNIQUE_PRIDE02_TEXT]
+ja = "酩酊トリックカード『天国地獄』が強化され、\n酔い度によって Lv. 2 の効果が解放される。"
+en = "The \"Heaven or Hell\" Drunken Deception card will be enhanced.\nIts Lv. 2 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Thiên Đường Địa Ngục』 được cường hoá,\nmở khoá hiệu ứng Lv. 2 theo Độ Say."
+
+[SOULS_UNIQUE_PRIDE03_NAME]
+ja = "傲慢の魂Ⅲ"
+en = "Prideful Soul Ⅲ"
+vi = "Linh Hồn Kiêu Ngạo Ⅲ"
+
+[SOULS_UNIQUE_PRIDE03_TEXT]
+ja = "酩酊トリックカード『天国地獄』が強化され、\n酔い度によって Lv. 3 の効果が解放される。"
+en = "The \"Heaven or Hell\" Drunken Deception card will be enhanced.\nIts Lv. 3 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Thiên Đường Địa Ngục』 được cường hoá,\nmở khoá hiệu ứng Lv. 3 theo Độ Say."
+
+[SOULS_UNIQUE_PRIDE04_NAME]
+ja = "傲慢の魂Ⅳ"
+en = "Prideful Soul Ⅳ"
+vi = "Linh Hồn Kiêu Ngạo Ⅳ"
+
+[SOULS_UNIQUE_PRIDE04_TEXT]
+ja = "酩酊トリックカード『天国地獄』が強化され、\n酔い度によって Lv. MAX の効果が解放される。"
+en = "The \"Heaven or Hell\" Drunken Deception card will be enhanced.\nIts Lv. MAX effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Thiên Đường Địa Ngục』 được cường hoá,\nmở khoá hiệu ứng Lv. MAX theo Độ Say."
+
+[SOULS_COMMON_PRIDE05_NAME]
+ja = "傲慢の魂Ⅴ"
+en = "Prideful Soul Ⅴ"
+vi = "Linh Hồn Kiêu Ngạo Ⅴ"
+
+[SOULS_COMMON_PRIDE05_TEXT]
+ja = "次のラウンドは、地獄のお酒『ルシファブサン』の出現確率がアップする。"
+en = "During the next round, Hell's liquor \"Lucifabsinthe\" will be more likely to show up."
+vi = "Ở vòng kế tiếp, tỉ lệ xuất hiện của Rượu Địa Ngục 『Lucifabsinthe』 tăng lên."
+
+[SOULS_UNIQUE_SLOTH01_NAME]
+ja = "怠惰の魂Ⅰ"
+en = "Slothful Soul Ⅰ"
+vi = "Linh Hồn Lười Biếng Ⅰ"
+
+[SOULS_UNIQUE_SLOTH01_TEXT]
+ja = "地獄のお酒『ベルフェミード』がロシアンルーレットに出現。\n飲んだ次のドローフェイズに、酩酊トリック『錯乱の鐘』を獲得。"
+en = "Hell's liquor \"Belphemead\" can now show up in Russian roulette.\nAfter you drink it, you will obtain the \"Bell of Confusion\" Drunken Deception card during the next draw phase."
+vi = "Rượu Địa Ngục 『Belphemead』 xuất hiện trong cò quay Nga.\nSau khi uống, ở pha rút bài kế tiếp, nhận Mánh Say 『Chuông Loạn Trí』."
+
+[SOULS_UNIQUE_SLOTH02_NAME]
+ja = "怠惰の魂Ⅱ"
+en = "Slothful Soul Ⅱ"
+vi = "Linh Hồn Lười Biếng Ⅱ"
+
+[SOULS_UNIQUE_SLOTH02_TEXT]
+ja = "酩酊トリックカード『錯乱の鐘』が強化され、\n酔い度によって Lv. 2 の効果が解放される。"
+en = "The \"Bell of Confusion\" Drunken Deception card will be enhanced.\nIts Lv. 2 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Chuông Loạn Trí』 được cường hoá,\nmở khoá hiệu ứng Lv. 2 theo Độ Say."
+
+[SOULS_UNIQUE_SLOTH03_NAME]
+ja = "怠惰の魂Ⅲ"
+en = "Slothful Soul Ⅲ"
+vi = "Linh Hồn Lười Biếng Ⅲ"
+
+[SOULS_UNIQUE_SLOTH03_TEXT]
+ja = "酩酊トリックカード『錯乱の鐘』が強化され、\n酔い度によって Lv. 3 の効果が解放される。"
+en = "The \"Bell of Confusion\" Drunken Deception card will be enhanced.\nIts Lv. 3 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Chuông Loạn Trí』 được cường hoá,\nmở khoá hiệu ứng Lv. 3 theo Độ Say."
+
+[SOULS_UNIQUE_SLOTH04_NAME]
+ja = "怠惰の魂Ⅳ"
+en = "Slothful Soul Ⅳ"
+vi = "Linh Hồn Lười Biếng Ⅳ"
+
+[SOULS_UNIQUE_SLOTH04_TEXT]
+ja = "酩酊トリックカード『錯乱の鐘』が強化され、\n酔い度によって Lv. MAX の効果が解放される。"
+en = "The \"Bell of Confusion\" Drunken Deception card will be enhanced.\nIts Lv. MAX effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Chuông Loạn Trí』 được cường hoá,\nmở khoá hiệu ứng Lv. MAX theo Độ Say."
+
+[SOULS_COMMON_SLOTH05_NAME]
+ja = "怠惰の魂Ⅴ"
+en = "Slothful Soul Ⅴ"
+vi = "Linh Hồn Lười Biếng Ⅴ"
+
+[SOULS_COMMON_SLOTH05_TEXT]
+ja = "次のラウンドは、地獄のお酒『ベルフェミード』の出現確率がアップする。"
+en = "During the next round, Hell's liquor \"Belphemead\" will be more likely to show up."
+vi = "Ở vòng kế tiếp, tỉ lệ xuất hiện của Rượu Địa Ngục 『Belphemead』 tăng lên."
+
+[SOULS_UNIQUE_LUST01_NAME]
+ja = "色欲の魂Ⅰ"
+en = "Lustful Soul Ⅰ"
+vi = "Linh Hồn Dục Vọng Ⅰ"
+
+[SOULS_UNIQUE_LUST01_TEXT]
+ja = "地獄のお酒『アスモレット』がロシアンルーレットに出現。\n飲んだ次のドローフェイズに、酩酊トリック『ピューキーキス』を獲得。"
+en = "Hell's liquor \"Asmoretto\" can now show up in Russian roulette.\nAfter you drink it, you will obtain the \"Pukey Kiss\" Drunken Deception card during the next draw phase."
+vi = "Rượu Địa Ngục 『Asmoretto』 xuất hiện trong cò quay Nga.\nSau khi uống, ở pha rút bài kế tiếp, nhận Mánh Say 『Pukey Kiss』."
+
+[SOULS_UNIQUE_LUST02_NAME]
+ja = "色欲の魂Ⅱ"
+en = "Lustful Soul Ⅱ"
+vi = "Linh Hồn Dục Vọng Ⅱ"
+
+[SOULS_UNIQUE_LUST02_TEXT]
+ja = "酩酊トリックカード『ピューキーキス』が強化され、\n酔い度によって Lv. 2 の効果が解放される。"
+en = "The \"Pukey Kiss\" Drunken Deception card will be enhanced.\nIts Lv. 2 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Pukey Kiss』 được cường hoá,\nmở khoá hiệu ứng Lv. 2 theo Độ Say."
+
+[SOULS_UNIQUE_LUST03_NAME]
+ja = "色欲の魂Ⅲ"
+en = "Lustful Soul Ⅲ"
+vi = "Linh Hồn Dục Vọng Ⅲ"
+
+[SOULS_UNIQUE_LUST03_TEXT]
+ja = "酩酊トリックカード『ピューキーキス』が強化され、\n酔い度によって Lv. 3 の効果が解放される。"
+en = "The \"Pukey Kiss\" Drunken Deception card will be enhanced.\nIts Lv. 3 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Pukey Kiss』 được cường hoá,\nmở khoá hiệu ứng Lv. 3 theo Độ Say."
+
+[SOULS_UNIQUE_LUST04_NAME]
+ja = "色欲の魂Ⅳ"
+en = "Lustful Soul Ⅳ"
+vi = "Linh Hồn Dục Vọng Ⅳ"
+
+[SOULS_UNIQUE_LUST04_TEXT]
+ja = "酩酊トリックカード『ピューキーキス』が強化され、\n酔い度によって Lv. MAX の効果が解放される。"
+en = "The \"Pukey Kiss\" Drunken Deception card will be enhanced.\nIts Lv. MAX effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Pukey Kiss』 được cường hoá,\nmở khoá hiệu ứng Lv. MAX theo Độ Say."
+
+[SOULS_COMMON_LUST05_NAME]
+ja = "色欲の魂Ⅴ"
+en = "Lustful Soul Ⅴ"
+vi = "Linh Hồn Dục Vọng Ⅴ"
+
+[SOULS_COMMON_LUST05_TEXT]
+ja = "次のラウンドは、地獄のお酒『アスモレット』の出現確率がアップする。"
+en = "During the next round, Hell's liquor \"Asmoretto\" will be more likely to show up."
+vi = "Ở vòng kế tiếp, tỉ lệ xuất hiện của Rượu Địa Ngục 『Asmoretto』 tăng lên."
+
+[SOULS_UNIQUE_WRATH01_NAME]
+ja = "憤怒の魂Ⅰ"
+en = "Wrathful Soul Ⅰ"
+vi = "Linh Hồn Phẫn Nộ Ⅰ"
+
+[SOULS_UNIQUE_WRATH01_TEXT]
+ja = "地獄のお酒『サタウォッカ』がロシアンルーレットに出現。\n飲んだ次のドローフェイズに、酩酊トリック『ブレイクスルー』を獲得。"
+en = "Hell's liquor \"Satavodka\" can now show up in Russian roulette.\nAfter you drink it, you will obtain the \"Breakthrough\" Drunken Deception card during the next draw phase."
+vi = "Rượu Địa Ngục 『Satavodka』 xuất hiện trong cò quay Nga.\nSau khi uống, ở pha rút bài kế tiếp, nhận Mánh Say 『Đập Ly』."
+
+[SOULS_UNIQUE_WRATH02_NAME]
+ja = "憤怒の魂Ⅱ"
+en = "Wrathful Soul Ⅱ"
+vi = "Linh Hồn Phẫn Nộ Ⅱ"
+
+[SOULS_UNIQUE_WRATH02_TEXT]
+ja = "酩酊トリックカード『ブレイクスルー』が強化され、\n酔い度によって Lv. 2 の効果が解放される。"
+en = "The \"Breakthrough\" Drunken Deception card will be enhanced.\nIts Lv. 2 effect will be unlocked depending on your intoxication."
+vi = "Thẻ Mánh Say 『Đập Ly』 được cường hoá,\nmở khoá hiệu ứng Lv. 2 theo Độ Say."
+
+[SOULS_UNIQUE_WRATH03_NAME]
+ja = "憤怒の魂Ⅲ"
+en = "Wrathful Soul Ⅲ"
+vi = "Linh Hồn Phẫn Nộ Ⅲ"
+
+[SOULS_UNIQUE_WRATH03_TEXT]
+ja = "酩酊トリックカード『ブレイクスルー』が強化され、\n酔い度によって Lv. 3 の効果が解放される。"
+en = "The \"Breakthrough\" Drunken Deception card will be enhanced.\nIts Lv. 3 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Đập Ly』 được cường hoá,\nmở khoá hiệu ứng Lv. 3 theo Độ Say."
+
+[SOULS_UNIQUE_WRATH04_NAME]
+ja = "憤怒の魂Ⅳ"
+en = "Wrathful Soul Ⅳ"
+vi = "Linh Hồn Phẫn Nộ Ⅳ"
+
+[SOULS_UNIQUE_WRATH04_TEXT]
+ja = "酩酊トリックカード『ブレイクスルー』が強化され、\n酔い度によって Lv. MAX の効果が解放される。"
+en = "The \"Breakthrough\" Drunken Deception card will be enhanced.\nIts Lv. MAX effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Đập Ly』 được cường hoá,\nmở khoá hiệu ứng Lv. MAX theo Độ Say."
+
+[SOULS_COMMON_WRATH05_NAME]
+ja = "憤怒の魂Ⅴ"
+en = "Wrathful Soul Ⅴ"
+vi = "Linh Hồn Phẫn Nộ Ⅴ"
+
+[SOULS_COMMON_WRATH05_TEXT]
+ja = "次のラウンドは、地獄のお酒『サタウォッカ』の出現確率がアップする。"
+en = "During the next round, Hell's liquor \"Satavodka\" will be more likely to show up."
+vi = "Ở vòng kế tiếp, tỉ lệ xuất hiện của Rượu Địa Ngục 『Satavodka』 tăng lên."
+
+[SOULS_UNIQUE_GREED01_NAME]
+ja = "強欲の魂Ⅰ"
+en = "Greedy Soul Ⅰ"
+vi = "Linh Hồn Tham Lam Ⅰ"
+
+[SOULS_UNIQUE_GREED01_TEXT]
+ja = "地獄のお酒『マモントロー』がロシアンルーレットに出現。\n飲んだ次のドローフェイズに、酩酊トリック『悪魔の祝福』を獲得。"
+en = "Hell's liquor \"Mammotreau\" can now show up in Russian roulette.\nAfter you drink it, you will obtain the \"Demon's Blessing\" Drunken Deception card during the next draw phase."
+vi = "Rượu Địa Ngục 『Mammotreau』 xuất hiện trong cò quay Nga.\nSau khi uống, ở pha rút bài kế tiếp, nhận Mánh Say 『Ác Quỷ Ban Phước』."
+
+[SOULS_UNIQUE_GREED02_NAME]
+ja = "強欲の魂Ⅱ"
+en = "Greedy Soul Ⅱ"
+vi = "Linh Hồn Tham Lam Ⅱ"
+
+[SOULS_UNIQUE_GREED02_TEXT]
+ja = "酩酊トリックカード『悪魔の祝福』が強化され、\n酔い度によって Lv. 2 の効果が解放される。"
+en = "The \"Demon's Blessing\" Drunken Deception card will be enhanced.\nIts Lv. 2 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Ác Quỷ Ban Phước』 được cường hoá,\nmở khoá hiệu ứng Lv. 2 theo Độ Say."
+
+[SOULS_UNIQUE_GREED03_NAME]
+ja = "強欲の魂Ⅲ"
+en = "Greedy Soul Ⅲ"
+vi = "Linh Hồn Tham Lam Ⅲ"
+
+[SOULS_UNIQUE_GREED03_TEXT]
+ja = "酩酊トリックカード『悪魔の祝福』が強化され、\n酔い度によって Lv. 3 の効果が解放される。"
+en = "The \"Demon's Blessing\" Drunken Deception card will be enhanced.\nIts Lv. 3 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Ác Quỷ Ban Phước』 được cường hoá,\nmở khoá hiệu ứng Lv. 3 theo Độ Say."
+
+[SOULS_UNIQUE_GREED04_NAME]
+ja = "強欲の魂Ⅳ"
+en = "Greedy Soul Ⅳ"
+vi = "Linh Hồn Tham Lam Ⅳ"
+
+[SOULS_UNIQUE_GREED04_TEXT]
+ja = "酩酊トリックカード『悪魔の祝福』が強化され、\n酔い度によって Lv. MAX の効果が解放される。"
+en = "The \"Demon's Blessing\" Drunken Deception card will be enhanced.\nIts Lv. MAX effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Ác Quỷ Ban Phước』 được cường hoá,\nmở khoá hiệu ứng Lv. MAX theo Độ Say."
+
+[SOULS_COMMON_GREED05_NAME]
+ja = "強欲の魂Ⅴ"
+en = "Greedy Soul Ⅴ"
+vi = "Linh Hồn Tham Lam Ⅴ"
+
+[SOULS_COMMON_GREED05_TEXT]
+ja = "次のラウンドは、地獄のお酒『マモントロー』の出現確率がアップする。"
+en = "During the next round, Hell's liquor \"Mammotreau\" will be more likely to show up."
+vi = "Ở vòng kế tiếp, tỉ lệ xuất hiện của Rượu Địa Ngục 『Mammotreau』 tăng lên."
+
+[SOULS_UNIQUE_ENVY01_NAME]
+ja = "嫉妬の魂Ⅰ"
+en = "Envious Soul Ⅰ"
+vi = "Linh Hồn Đố Kỵ Ⅰ"
+
+[SOULS_UNIQUE_ENVY01_TEXT]
+ja = "地獄のお酒『レヴィアヴィット』がロシアンルーレットに出現。\n飲んだ次のドローフェイズに酩酊トリック『リセットショット』を獲得。"
+en = "Hell's liquor \"Leviavit\" can now show up in Russian roulette.\nAfter you drink it, you will obtain the \"Resetting Shot\" Drunken Deception card during the next draw phase."
+vi = "Rượu Địa Ngục 『Leviavit』 xuất hiện trong cò quay Nga.\nSau khi uống, ở pha rút bài kế tiếp, nhận Mánh Say 『Ly Làm Lại』."
+
+[SOULS_UNIQUE_ENVY02_NAME]
+ja = "嫉妬の魂Ⅱ"
+en = "Envious Soul Ⅱ"
+vi = "Linh Hồn Đố Kỵ Ⅱ"
+
+[SOULS_UNIQUE_ENVY02_TEXT]
+ja = "酩酊トリックカード『リセットショット』が強化され、\n酔い度によって Lv. 2 の効果が解放される。"
+en = "The \"Resetting Shot\" Drunken Deception card will be enhanced.\nIts Lv. 2 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Ly Làm Lại』 được cường hoá,\nmở khoá hiệu ứng Lv. 2 theo Độ Say."
+
+[SOULS_UNIQUE_ENVY03_NAME]
+ja = "嫉妬の魂Ⅲ"
+en = "Envious Soul Ⅲ"
+vi = "Linh Hồn Đố Kỵ Ⅲ"
+
+[SOULS_UNIQUE_ENVY03_TEXT]
+ja = "酩酊トリックカード『リセットショット』が強化され、\n酔い度によって Lv. 3 の効果が解放される。"
+en = "The \"Resetting Shot\" Drunken Deception card will be enhanced.\nIts Lv. 3 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Ly Làm Lại』 được cường hoá,\nmở khoá hiệu ứng Lv. 3 theo Độ Say."
+
+[SOULS_UNIQUE_ENVY04_NAME]
+ja = "嫉妬の魂Ⅳ"
+en = "Envious Soul Ⅳ"
+vi = "Linh Hồn Đố Kỵ Ⅳ"
+
+[SOULS_UNIQUE_ENVY04_TEXT]
+ja = "酩酊トリックカード『リセットショット』が強化され、\n酔い度によって Lv. MAX の効果が解放される。"
+en = "The \"Resetting Shot\" Drunken Deception card will be enhanced.\nIts Lv. MAX effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Ly Làm Lại』 được cường hoá,\nmở khoá hiệu ứng Lv. MAX theo Độ Say."
+
+[SOULS_COMMON_ENVY05_NAME]
+ja = "嫉妬の魂Ⅴ"
+en = "Envious Soul Ⅴ"
+vi = "Linh Hồn Đố Kỵ Ⅴ"
+
+[SOULS_COMMON_ENVY05_TEXT]
+ja = "次のラウンドは、地獄のお酒『レヴィアヴィット』の出現確率がアップする。"
+en = "During the next round, Hell's liquor \"Leviavit\" will be more likely to show up."
+vi = "Ở vòng kế tiếp, tỉ lệ xuất hiện của Rượu Địa Ngục 『Leviavit』 tăng lên."
+
+[SOULS_UNIQUE_GLUTTONY01_NAME]
+ja = "暴食の魂Ⅰ"
+en = "Gluttonous Soul Ⅰ"
+vi = "Linh Hồn Phàm Ăn Ⅰ"
+
+[SOULS_UNIQUE_GLUTTONY01_TEXT]
+ja = "地獄のお酒『ベルゼバボン』がロシアンルーレットに出現。\n飲んだ次のドローフェイズに、酩酊トリック『ドーピング』を獲得。"
+en = "Hell's liquor \"Beelzebourbon\" can now show up in Russian roulette.\nAfter you drink it, you will obtain the \"Doping\" Drunken Deception card during the next draw phase."
+vi = "Rượu Địa Ngục 『Beelzebourbon』 xuất hiện trong cò quay Nga.\nSau khi uống, ở pha rút bài kế tiếp, nhận Mánh Say 『Doping』."
+
+[SOULS_UNIQUE_GLUTTONY02_NAME]
+ja = "暴食の魂Ⅱ"
+en = "Gluttonous Soul Ⅱ"
+vi = "Linh Hồn Phàm Ăn Ⅱ"
+
+[SOULS_UNIQUE_GLUTTONY02_TEXT]
+ja = "酩酊トリックカード『ドーピング』が強化され、\n酔い度によって Lv. 2 の効果が解放される。"
+en = "The \"Doping\" Drunken Deception card will be enhanced.\nIts Lv. 2 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Doping』 được cường hoá,\nmở khoá hiệu ứng Lv. 2 theo Độ Say."
+
+[SOULS_UNIQUE_GLUTTONY03_NAME]
+ja = "暴食の魂Ⅲ"
+en = "Gluttonous Soul Ⅲ"
+vi = "Linh Hồn Phàm Ăn Ⅲ"
+
+[SOULS_UNIQUE_GLUTTONY03_TEXT]
+ja = "酩酊トリックカード『ドーピング』が強化され、\n酔い度によって Lv. 3 の効果が解放される。"
+en = "The \"Doping\" Drunken Deception card will be enhanced.\nIts Lv. 3 effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Doping』 được cường hoá,\nmở khoá hiệu ứng Lv. 3 theo Độ Say."
+
+[SOULS_UNIQUE_GLUTTONY04_NAME]
+ja = "暴食の魂Ⅳ"
+en = "Gluttonous Soul Ⅳ"
+vi = "Linh Hồn Phàm Ăn Ⅳ"
+
+[SOULS_UNIQUE_GLUTTONY04_TEXT]
+ja = "酩酊トリックカード『ドーピング』が強化され、\n酔い度によって Lv. MAX の効果が解放される。"
+en = "The \"Doping\" Drunken Deception card will be enhanced.\nIts Lv. MAX effect becomes available once your intoxication is high enough."
+vi = "Thẻ Mánh Say 『Doping』 được cường hoá,\nmở khoá hiệu ứng Lv. MAX theo Độ Say."
+
+[SOULS_COMMON_GLUTTONY05_NAME]
+ja = "暴食の魂Ⅴ"
+en = "Gluttonous Soul Ⅴ"
+vi = "Linh Hồn Phàm Ăn Ⅴ"
+
+[SOULS_COMMON_GLUTTONY05_TEXT]
+ja = "次のラウンドは、地獄のお酒『ベルゼバボン』の出現確率がアップする。"
+en = "During the next round, Hell's liquor \"Beelzebourbon\" will be more likely to show up."
+vi = "Ở vòng kế tiếp, tỉ lệ xuất hiện của Rượu Địa Ngục 『Beelzebourbon』 tăng lên."
+
+[SOULS_UNIQUE_DAREKA01_NAME]
+ja = "ダレカの魂Ⅰ"
+en = "Lost Soul Ⅰ"
+vi = "Linh Hồn Vô Danh Ⅰ"
+
+[SOULS_UNIQUE_DAREKA01_TEXT]
+ja = "酩酊トリックカード『チェック』『トゥーハンド』『クールダウン』が強化され、酔い度によって Lv. 2 の効果が解放される。"
+en = "The \"Check,\" \"Double-Fist,\" and \"Cool Off\" Drunken Deception cards will be enhanced. Their Lv. 2 effects become available once your intoxication is high enough."
+vi = "Các thẻ Mánh Say 『Soi Ly』『Hai Tay Hai Ly』『Hạ Nhiệt』 được cường hoá, mở khoá hiệu ứng Lv. 2 theo Độ Say."
+
+[SOULS_UNIQUE_DAREKA02_NAME]
+ja = "ダレカの魂Ⅱ"
+en = "Lost Soul Ⅱ"
+vi = "Linh Hồn Vô Danh Ⅱ"
+
+[SOULS_UNIQUE_DAREKA02_TEXT]
+ja = "酩酊トリックカード『チェック』『トゥーハンド』『クールダウン』が強化され、酔い度によって Lv. 3 の効果が解放される。"
+en = "The \"Check,\" \"Double-Fist,\" and \"Cool Off\" Drunken Deception cards will be enhanced, and their Lv. 3 effects become available once your intoxication is high enough."
+vi = "Các thẻ Mánh Say 『Soi Ly』『Hai Tay Hai Ly』『Hạ Nhiệt』 được cường hoá, mở khoá hiệu ứng Lv. 3 theo Độ Say."
+
+[SOULS_UNIQUE_DAREKA03_NAME]
+ja = "ダレカの魂Ⅲ"
+en = "Lost Soul Ⅲ"
+vi = "Linh Hồn Vô Danh Ⅲ"
+
+[SOULS_UNIQUE_DAREKA03_TEXT]
+ja = "酩酊トリックカード『チェック』『トゥーハンド』『クールダウン』が強化され、酔い度によって Lv. MAX の効果が解放される。"
+en = "The \"Check,\" \"Double-Fist,\" and \"Cool Off\" Drunken Deception cards will be enhanced, and their Lv. MAX effects become available once your intoxication is high enough."
+vi = "Các thẻ Mánh Say 『Soi Ly』『Hai Tay Hai Ly』『Hạ Nhiệt』 được cường hoá, mở khoá hiệu ứng Lv. MAX theo Độ Say."
+
+[SOULS_COMMON_MISER01_NAME]
+ja = "守銭奴の魂"
+en = "Miser's Soul"
+vi = "Linh Hồn Hà Tiện"
+
+[SOULS_COMMON_MISER01_TEXT]
+ja = "次のラウンドに限り『コイン』の獲得量が2倍になる。"
+en = "For the next round only, coins gained will be doubled."
+vi = "Chỉ trong vòng kế tiếp, lượng 『Xu』 nhận được tăng gấp đôi."
+
+[SOULS_COMMON_REJECTION01_NAME]
+ja = "拒絶する魂"
+en = "Intolerant Soul"
+vi = "Linh Hồn Khước Từ"
+
+[SOULS_COMMON_REJECTION01_TEXT]
+ja = "次のラウンドに限り、毎ターン『チェンジ』をノーコストで＋1回行えるようになる。"
+en = "For the next round only, you can use \"Change\" one additional time per turn at no cost."
+vi = "Chỉ trong vòng kế tiếp, mỗi lượt được 『Đổi』 thêm 1 lần miễn phí."
+
+[SOULS_COMMON_DRUNKARD01_NAME]
+ja = "酔いどれの魂"
+en = "Drunkard's Soul"
+vi = "Linh Hồn Bợm Nhậu"
+
+[SOULS_COMMON_DRUNKARD01_TEXT]
+ja = "次のラウンドに限り『酔い度上限』が＋6される。"
+en = "For the next round only, your max intoxication will be increased by 6."
+vi = "Chỉ trong vòng kế tiếp, 『Độ Say Tối Đa』 +6."
+
+[SOULS_COMMON_BLESSED01_NAME]
+ja = "祝福された魂"
+en = "Blessed Soul"
+vi = "Linh Hồn Được Ban Phước"
+
+[SOULS_COMMON_BLESSED01_TEXT]
+ja = "次のラウンドに限り『初期手札』が＋1される。\nまた、酩酊トリックカードの必要酔い度が -3 される。"
+en = "For the next round only, your starting hand size will be increased by 1.\nAlso, the Drunken Deception cards' required intoxication will be decreased by 3."
+vi = "Chỉ trong vòng kế tiếp, 『bài khởi đầu trên tay』 +1.\nĐồng thời, Độ Say yêu cầu của thẻ Mánh Say giảm 3."
+
+[SOULS_UNIQUE_CHARITY01_NAME]
+ja = "慈愛ある魂"
+en = "Benevolent Soul"
+vi = "Linh Hồn Bác Ái"
+
+[SOULS_UNIQUE_CHARITY01_TEXT]
+ja = "『酔い度上限』が＋5される。"
+en = "Your max intoxication will be increased by 5."
+vi = "『Độ Say Tối Đa』 +5."
+
+[SOULS_UNIQUE_HOPE01_NAME]
+ja = "希望ある魂"
+en = "Hopeful Soul"
+vi = "Linh Hồn Hy Vọng"
+
+[SOULS_UNIQUE_HOPE01_TEXT]
+ja = "『酔い度上限』が＋5される。"
+en = "Your max intoxication will be increased by 5."
+vi = "『Độ Say Tối Đa』 +5."
+
+[SOULS_UNIQUE_FAITH01_NAME]
+ja = "信仰ある魂"
+en = "Faithful Soul"
+vi = "Linh Hồn Đức Tin"
+
+[SOULS_UNIQUE_FAITH01_TEXT]
+ja = "『酔い度上限』が＋5される。"
+en = "Your max intoxication will be increased by 5."
+vi = "『Độ Say Tối Đa』 +5."
+
+[SOULS_UNIQUE_PRUDENCE01_NAME]
+ja = "思慮ある魂"
+en = "Prudent Soul"
+vi = "Linh Hồn Thận Trọng"
+
+[SOULS_UNIQUE_PRUDENCE01_TEXT]
+ja = "『酔い度上限』が＋5される。"
+en = "Your max intoxication will be increased by 5."
+vi = "『Độ Say Tối Đa』 +5."
+
+[SOULS_UNIQUE_JUSTICE01_NAME]
+ja = "正義ある魂"
+en = "Just Soul"
+vi = "Linh Hồn Chính Nghĩa"
+
+[SOULS_UNIQUE_JUSTICE01_TEXT]
+ja = "『酔い度上限』が＋5される。"
+en = "Your max intoxication will be increased by 5."
+vi = "『Độ Say Tối Đa』 +5."
+
+[SOULS_UNIQUE_COURAGE01_NAME]
+ja = "勇気ある魂"
+en = "Courageous Soul"
+vi = "Linh Hồn Dũng Cảm"
+
+[SOULS_UNIQUE_COURAGE01_TEXT]
+ja = "『酔い度上限』が＋5される。"
+en = "Your max intoxication will be increased by 5."
+vi = "『Độ Say Tối Đa』 +5."
+
+[SOULS_UNIQUE_ORDER01_NAME]
+ja = "秩序ある魂"
+en = "Disciplined Soul"
+vi = "Linh Hồn Trật Tự"
+
+[SOULS_UNIQUE_ORDER01_TEXT]
+ja = "『酔い度上限』が＋5される。"
+en = "Your max intoxication will be increased by 5."
+vi = "『Độ Say Tối Đa』 +5."
+
+[SOULS_UNIQUE_ICE01_NAME]
+ja = "呪われた魂Ⅰ"
+en = "Cursed Soul Ⅰ"
+vi = "Linh Hồn Bị Nguyền Ⅰ"
+
+[SOULS_UNIQUE_ICE01_TEXT]
+ja = "『酔い度上限』が＋5される。\n毎ターン『チェンジ』をノーコストで＋1回行えるようになる。"
+en = "Your max intoxication will be increased by 5.\nYou can use \"Change\" one additional time per turn at no cost."
+vi = "『Độ Say Tối Đa』 +5.\nMỗi lượt được 『Đổi』 thêm 1 lần miễn phí."
+
+[SOULS_UNIQUE_ICE02_NAME]
+ja = "呪われた魂Ⅱ"
+en = "Cursed Soul Ⅱ"
+vi = "Linh Hồn Bị Nguyền Ⅱ"
+
+[SOULS_UNIQUE_ICE02_TEXT]
+ja = "『酔い度上限』が＋8される。\n毎ターン『チェンジ』をノーコストで＋1回行えるようになる。"
+en = "Your max intoxication will be increased by 8.\nYou can use \"Change\" one additional time per turn at no cost."
+vi = "『Độ Say Tối Đa』 +8.\nMỗi lượt được 『Đổi』 thêm 1 lần miễn phí."
+
+[SOULS_UNIQUE_ICE03_NAME]
+ja = "呪われた魂Ⅲ"
+en = "Cursed Soul Ⅲ"
+vi = "Linh Hồn Bị Nguyền Ⅲ"
+
+[SOULS_UNIQUE_ICE03_TEXT]
+ja = "『酔い度上限』が＋12される。\n毎ターン『チェンジ』をノーコストで＋1回行えるようになる。"
+en = "Your max intoxication will be increased by 12.\nYou can use \"Change\" one additional time per turn at no cost."
+vi = "『Độ Say Tối Đa』 +12.\nMỗi lượt được 『Đổi』 thêm 1 lần miễn phí."
+
+[SOULS_SPECIAL_SILVER01_NAME]
+ja = "白銀の魂"
+en = "Silver Soul"
+vi = "Linh Hồn Bạch Ngân"
+
+[SOULS_SPECIAL_SILVER01_TEXT]
+ja = "手札上限が＋1される。\nとくべつな鍵を導き出すことができる。"
+en = "Your max hand size will be increased by 1.\nYou will be able to bring forth a special key."
+vi = "Giới hạn bài trên tay +1.\nCó thể dẫn ra một Chìa Khoá đặc biệt."
+
+[SOULS_SPECIAL_GOLD01_NAME]
+ja = "黄金の魂"
+en = "Golden Soul"
+vi = "Linh Hồn Hoàng Kim"
+
+[SOULS_SPECIAL_GOLD01_TEXT]
+ja = "手札上限が＋1される。\nとくべつな鍵を導き出すことができる。"
+en = "Your max hand size will be increased by 1.\nYou will be able to bring forth a special key."
+vi = "Giới hạn bài trên tay +1.\nCó thể dẫn ra một Chìa Khoá đặc biệt."

@@ -1,0 +1,59 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (9 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_DAREKA01_000]
+ja = "ダレカの魂Ⅰ"
+en = "Lost Soul Ⅰ"
+vi = "Linh Hồn Vô Danh Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_DAREKA01_010]
+ja = "（ちからを望むならば、\n魂に眠る罪を告白するのだ。）"
+en = "(If you desire power,\nconfess the sin sleeping in your soul.)"
+vi = "（Nếu khao khát sức mạnh,\nhãy xưng ra tội lỗi đang ngủ yên trong linh hồn ngươi.）"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_DAREKA01_020]
+ja = "（罪を抱える者よ。ちからを取り戻すために、\nこの魂を一息に飲み干すのだ。）"
+en = "(You who bear sin. To take back your power,\ndrink this soul down in one breath.)"
+vi = "（Hỡi kẻ mang tội. Để lấy lại sức mạnh,\nhãy uống cạn linh hồn này một hơi.）"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_DAREKA02_000]
+ja = "ダレカの魂Ⅱ"
+en = "Lost Soul Ⅱ"
+vi = "Linh Hồn Vô Danh Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_DAREKA02_010]
+ja = "（ちからを望むならば、\n魂を蝕む罪を告白するのだ。）"
+en = "(If you desire power,\nconfess the sin eating away at your soul.)"
+vi = "（Nếu khao khát sức mạnh,\nhãy xưng ra tội lỗi đang gặm nhấm linh hồn ngươi.）"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_DAREKA02_020]
+ja = "（罪に呪われた者よ。ちからを取り戻すために、\nこの魂を一息に飲み干すのだ。）"
+en = "(You who are cursed by sin. To take back your power,\ndrink this soul down in one breath.)"
+vi = "（Hỡi kẻ bị tội lỗi nguyền rủa. Để lấy lại sức mạnh,\nhãy uống cạn linh hồn này một hơi.）"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_DAREKA03_000]
+ja = "ダレカの魂Ⅲ"
+en = "Lost Soul Ⅲ"
+vi = "Linh Hồn Vô Danh Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_DAREKA03_010]
+ja = "（ちからを望むならば、\n己を証明するために罪を告白するのだ。）"
+en = "(If you desire power,\nconfess your sin to prove who you are.)"
+vi = "（Nếu khao khát sức mạnh,\nhãy xưng tội để chứng minh ngươi là ai.）"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_DAREKA03_020]
+ja = "（罪とともに存在する者よ。ちからを取り戻すために、\nこの魂を一息に飲み干すのだ。）"
+en = "(You who exist alongside sin. To take back your power,\ndrink this soul down in one breath.)"
+vi = "（Hỡi kẻ tồn tại cùng tội lỗi. Để lấy lại sức mạnh,\nhãy uống cạn linh hồn này một hơi.）"
+nguoi_noi = "Linh hồn"

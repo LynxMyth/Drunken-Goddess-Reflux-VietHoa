@@ -1,0 +1,50 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (7 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END03_000]
+ja = "あれ。ちょっと待って――。\nあなた、ほんとうにダーリン？"
+en = "Huh. Wait a second...\nAre you really my Darling?"
+vi = "Ủa. Khoan đã――.\n{{Goi}} thật sự là {{yeu}} của tôi sao?"
+"Tui (kiểu 2)" = "Ủa. Khoan đã――.\n{{Goi}} có thiệt là {{yeu}} của tui hông vậy?"
+"Chị" = "Ủa. Khoan đã――.\n{{Goi}} thật sự là {{yeu}} của chị à?"
+"Em" = "Ủa. Khoan đã――.\n{{Goi}} thật sự là {{yeu}} của em hả?"
+
+[EVE_END03_010]
+ja = "……違う誰かの魂を感じるけど……。"
+en = "I can sense someone else's soul..."
+vi = "……Sao tôi cảm thấy có linh hồn của ai khác ở đây nhỉ……"
+"Tui (kiểu 2)" = "……Sao tui cảm thấy có linh hồn của ai khác ở đây nhỉ……"
+"Chị" = "……Sao chị cảm thấy có linh hồn của ai khác ở đây nhỉ……"
+"Em" = "……Sao em cảm thấy có linh hồn của ai khác ở đây nhỉ……"
+
+[EVE_END03_020]
+ja = "はいれたはいれたはいれたはいれたはいれたはいれた。\nはいれたはいれたはいれたはいれたはいれたはいれた。"
+en = "I'm in I'm in I'm in I'm in I'm in I'm in.\nI'm in I'm in I'm in I'm in I'm in I'm in."
+vi = "Vào được rồi vào được rồi vào được rồi vào được rồi vào được rồi vào được rồi.\nVào được rồi vào được rồi vào được rồi vào được rồi vào được rồi vào được rồi."
+nguoi_noi = "Linh hồn"
+
+[EVE_END03_030]
+ja = "……あーあ。\n救いようのない魂に、とり憑かれちゃってる……。"
+en = "Oh, great.\nYou've been possessed by a soul beyond saving..."
+vi = "……Hầy.\nBị cái linh hồn hết thuốc chữa nhập vào rồi kìa……"
+
+[EVE_END03_040]
+ja = "……まったく。ダーリンったら、\n貪欲過ぎるのも困りものだよ……。"
+en = "Honestly. Darling,\nbeing too greedy is a real problem, you know..."
+vi = "……Thật tình. {{Yeu}} ơi,\ntham lam quá cũng phiền lắm đấy……"
+
+[EVE_END03_050]
+ja = "しょうがないなぁ。"
+en = "Oh well, I guess it can't be helped."
+vi = "Hết cách với {{goi}} thật mà."
+
+[EVE_END03_060]
+ja = "わたしの愛で、ちゃーんと消毒してあげるから。\n目を覚ましてね。"
+en = "I'll disinfect you nice and thoroughly with my love.\nSo wake up, okay?"
+vi = "Tôi sẽ khử trùng cho {{goi}} thật sạch sẽ bằng tình yêu của tôi.\nNên tỉnh lại đi nhé~"
+"Tui (kiểu 2)" = "Tui sẽ khử trùng {{goi}} sạch bong bằng tình yêu của tui.\nDậy đi nha!"
+"Chị" = "Chị sẽ khử trùng {{goi}} thật sạch bằng tình yêu của chị.\nTỉnh lại đi nhé."
+"Em" = "Em sẽ khử trùng {{goi}} thật kỹ bằng tình yêu của em á.\nTỉnh dậy đi nha."

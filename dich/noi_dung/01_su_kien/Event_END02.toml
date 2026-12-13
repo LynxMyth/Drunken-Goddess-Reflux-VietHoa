@@ -1,0 +1,57 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (9 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END02_000]
+ja = "……ねぇ……。"
+en = "Hey..."
+vi = "……Này……"
+
+[EVE_END02_010]
+ja = "ダーリン。無駄だよ。"
+en = "It's no use, Darling."
+vi = "{{Yeu}} ơi, vô ích thôi mà."
+
+[EVE_END02_020]
+ja = "あなたを幸せにできるのは、わたしだけ。\nだから……。"
+en = "I'm the only one who can make you happy.\nSo..."
+vi = "Người làm {{goi}} hạnh phúc được, chỉ có mình tôi thôi.\nCho nên……"
+"Tui (kiểu 2)" = "Làm {{goi}} sung sướng được chỉ có mình tui thôi.\nCho nên……"
+"Chị" = "Làm {{goi}} hạnh phúc được chỉ có mình chị thôi.\nCho nên……"
+"Em" = "Làm {{goi}} hạnh phúc được chỉ có mình em thôi á.\nCho nên……"
+
+[EVE_END02_030]
+ja = "あなたは、きっと、ここに戻ってくる。絶対に。"
+en = "You'll come back here. I'm sure of it. Absolutely."
+vi = "{{Goi}} sẽ quay lại đây, nhất định là vậy. Tuyệt đối."
+
+[EVE_END02_040]
+ja = "現実は、地獄よりも理不尽で苦しいんだから。"
+en = "Because reality is crueler and more painful than Hell."
+vi = "Vì đời thực còn phi lý và khổ sở hơn cả Địa Ngục kia mà."
+
+[EVE_END02_045]
+ja = "私は、この地獄から逃れられない。\n何度も、何度も。また、ここに帰ってくるだろう。"
+en = "I can't escape this Hell.\nAgain and again, I'll find myself back here."
+vi = "Tôi không thoát khỏi Địa Ngục này được.\nHết lần này đến lần khác, tôi lại trở về đây."
+nguoi_noi = "Người chơi"
+
+[EVE_END02_050]
+ja = "ニンゲンは二度死ねる。"
+en = "Humans can die twice."
+vi = "Con người có thể chết hai lần."
+
+[EVE_END02_060]
+ja = "一度目は生きるのを辞めたときに、\n二度目は存在がなくなったときに。"
+en = "The first is when they stop living,\nand the second is when they cease to exist."
+vi = "Lần đầu là khi thôi sống,\nlần thứ hai là khi sự tồn tại cũng không còn."
+
+[EVE_END02_070]
+ja = "ダーリン――生きるのを辞めたくなったら、\nいつでも会いに来てね。"
+en = "Darling, if you ever want to stop living,\ncome see me anytime."
+vi = "Nếu có lúc nào không muốn sống nữa――\nthì cứ đến tìm {{xung}}, bất cứ lúc nào nhé, {{yeu_nghiem}}."
+"Tui (kiểu 2)" = "{{Yeu}} của {{xung}} ơi, lỡ có lúc hông thiết sống nữa\nthì cứ ghé tìm {{xung}} bất cứ lúc nào nha."
+"Chị" = "{{Yeu}} của {{xung}} à, nếu có lúc nào không muốn sống nữa\nthì cứ đến tìm {{xung}}, lúc nào cũng được nhé."
+"Em" = "{{Yeu}} của {{xung}} ơi, khi nào hổng muốn sống nữa\nthì đến tìm {{xung}} liền nha."

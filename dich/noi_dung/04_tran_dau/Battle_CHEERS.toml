@@ -1,0 +1,105 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (18 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_CHEERS_PHASE000_000]
+ja = "かんぱい。"
+en = "Cheers."
+vi = "Cạn ly."
+"Tui (kiểu 2)" = "Dzô."
+
+[BATTLE_CHEERS_PHASE000_010]
+ja = "愛と運命に。"
+en = "To love and fate."
+vi = "Cạn vì tình yêu và duyên số của mình."
+
+[BATTLE_CHEERS_PHASE000_020]
+ja = "ダーリンとわたしに。"
+en = "To you and me, Darling."
+vi = "Cạn vì {{goi}} và tôi."
+"Tui (kiểu 2)" = "Dzô vì {{goi}} và tui nha."
+"Chị" = "Cạn vì {{goi}} và chị."
+"Em" = "Cạn vì {{goi}} và em nhé~"
+
+[BATTLE_CHEERS_PHASE000_030]
+ja = "たくさん酔わせてね。"
+en = "Get me good and drunk, okay?"
+vi = "Chuốc tôi say mềm nhé?"
+"Tui (kiểu 2)" = "Chuốc tui xỉn quắc cần câu luôn nha?"
+"Chị" = "Chuốc chị say mềm đi nhé?"
+"Em" = "Chuốc em say mềm đi nha~?"
+
+[BATTLE_CHEERS_PHASE000_040]
+ja = "飲むか、死ぬか。"
+en = "Drink, or die."
+vi = "Uống, hoặc chết."
+
+[BATTLE_CHEERS_PHASE020_000]
+ja = "かんぱぁい！"
+en = "Cheeers!"
+vi = "Cạn lyyy!"
+"Tui (kiểu 2)" = "Dzôôô!"
+
+[BATTLE_CHEERS_PHASE020_010]
+ja = "ドキドキするね！"
+en = "My heart's racing!"
+vi = "Tim đập thình thịch ghê!"
+
+[BATTLE_CHEERS_PHASE020_020]
+ja = "愛と運命に！"
+en = "To love and fate!"
+vi = "Cạn vì tình yêu và duyên số của mình!"
+
+[BATTLE_CHEERS_PHASE020_030]
+ja = "とろけちゃお！"
+en = "Let's melt away!"
+vi = "Tan chảy luôn đi!"
+
+[BATTLE_CHEERS_PHASE020_040]
+ja = "いぇーーい！"
+en = "Yaaay!"
+vi = "Yeahhh!"
+
+[BATTLE_CHEERS_PHASE020_050]
+ja = "うぇいうぇい！"
+en = "Whoo whoo!"
+vi = "Hú hú!"
+
+[BATTLE_CHEERS_PHASE040_000]
+ja = "飲むぞ〜〜〜！！"
+en = "Let's driiink!"
+vi = "Uống thôi~~~!!"
+"Tui (kiểu 2)" = "Dzô~~~!!"
+
+[BATTLE_CHEERS_PHASE040_010]
+ja = "ドキドキするね！！"
+en = "My heart's racing!"
+vi = "Tim đập thình thịch ghê!!"
+
+[BATTLE_CHEERS_PHASE040_020]
+ja = "愛と運命に！！"
+en = "To love and fate!"
+vi = "Cạn vì tình yêu và duyên số của mình!!"
+
+[BATTLE_CHEERS_PHASE040_030]
+ja = "ダーリンに、死を！！"
+en = "To your death, Darling!"
+vi = "Cạn ly cho cái chết của {{goi}}!!"
+"Tui (kiểu 2)" = "Chúc {{goi}} đi đời nhà ma!!"
+
+[BATTLE_CHEERS_PHASE040_040]
+ja = "あはははは！！"
+en = "Ahahaha!"
+vi = "A ha ha ha!!"
+
+[BATTLE_CHEERS_PHASE040_050]
+ja = "ふたりの永遠に！！"
+en = "To our eternity!"
+vi = "Cho hai đứa mình dính nhau mãi mãi!!"
+
+[BATTLE_CHEERS_PHASE999_000]
+ja = "ダーリンの幸せに。"
+en = "To your happiness, Darling."
+vi = "Vì hạnh phúc của {{goi}}."

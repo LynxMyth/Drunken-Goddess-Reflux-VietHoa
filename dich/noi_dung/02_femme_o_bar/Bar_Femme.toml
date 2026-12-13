@@ -1,0 +1,266 @@
+# Ngữ cảnh: Femme nói ở quầy bar lúc bắt đầu / trước trận kế tiếp.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Bar_Femme (36 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BAR_F_START000_PHASE000_000]
+ja = "……ダーリン。刺激的なラウンドだったね……。\n次もたくさん愉しもうね……。"
+en = "Darling, what a thrilling round that was.\nLet's have lots of fun next time too..."
+vi = "……Hiệp vừa rồi kích thích thật đó, {{yeu_tan}}……\nLần sau mình cũng vui thật nhiều nhé……"
+"Tui (kiểu 2)" = "……{{Yeu}} của {{xung}} ơi, hiệp vừa rồi cháy dữ dội luôn á……\nHiệp sau tụi mình quẩy tới bến nha……"
+"Chị" = "……{{Yeu}} của {{xung}}, hiệp vừa rồi kích thích ghê nhỉ……\nLần sau chị với {{goi}} lại vui thật nhiều nhé……"
+"Em" = "……{{Yeu}} của {{xung}} ơi, hiệp vừa rồi kích thích quá trời luôn á……\nLần sau mình cũng chơi thiệt vui nha……"
+
+[BAR_F_START000_PHASE000_010]
+ja = "……負けちゃったぁ……。でもダーリンとなら、\nまだまだ何回だって、できちゃうかも……？"
+en = "I lost... But with you, Darling,\nI could probably go again and again... as many times as you want?"
+vi = "……Thua mất tiêu rồi…… Mà nếu là với {{goi}} thì\nlàm thêm bao nhiêu lần nữa chắc tôi cũng chịu được……?"
+"Tui (kiểu 2)" = "……Thua rồi trời ơi…… Mà với {{goi}} thì\nlàm thêm mấy hiệp nữa tui cũng chơi tới bến nha……?"
+"Chị" = "……Chị thua mất rồi…… Nhưng với {{goi}} thì\nchị làm thêm bao nhiêu lần nữa cũng được đó nha……?"
+"Em" = "……Em thua rồi huhu…… Mà với {{goi}} thì\nem làm thêm bao nhiêu lần nữa cũng được á……?"
+
+[BAR_F_START000_PHASE000_020]
+ja = "……またダーリンに負かされちゃった……。\n吐き出すの、くせになっちゃうかも……？"
+en = "You beat me again, Darling.\nI could get hooked on letting it all out..."
+vi = "……Lại bị {{goi}} hạ gục nữa rồi……\nNôn ra hết thế này, chắc tôi nghiện mất thôi……?"
+"Tui (kiểu 2)" = "……Lại bị {{goi}} đè bẹp nữa rồi……\nÓi riết chắc tui ghiền luôn quá……?"
+"Chị" = "……Lại bị {{goi}} hạ gục nữa rồi……\nNôn ra hết thế này, chị nghiện mất thôi……?"
+"Em" = "……Lại bị {{goi}} đánh bại nữa rồi……\nÓi ra hết thế này, chắc em ghiền luôn á……?"
+
+[BAR_F_START000_PHASE000_030]
+ja = "……負けても、死んでも、堕ちても。\n……ダーリンといっしょにいれるなら……。"
+en = "Losing, dying, falling from grace...\nNone of it matters if I get to be with you, Darling."
+vi = "……Thua cũng được, chết cũng được, sa ngã cũng được.\n……Miễn là còn được ở bên {{goi}} thì sao cũng được……"
+"Tui (kiểu 2)" = "……Thua, chết, hay sa đoạ cũng kệ.\n……Miễn được dính với {{goi}} là tui chịu hết……"
+"Chị" = "……Thua, chết, hay sa ngã cũng được.\n……Miễn là còn ở bên {{goi}}……"
+"Em" = "……Thua cũng được, chết cũng được, sa ngã cũng được.\n……Miễn là được ở bên {{goi}}……"
+
+[BAR_F_START000_PHASE000_040]
+ja = "……わたしの負け……。だけど、ぜったい、\nあなたが死ぬまで、終わらせないからね……。"
+en = "I lost... But I swear,\nI won't let this end until you die..."
+vi = "……Tôi thua rồi…… Nhưng mà nói trước nha,\n{{goi}} chưa chết thì tôi chưa chịu dừng đâu……"
+"Tui (kiểu 2)" = "……Tui thua…… Nhưng mà nói trước nha,\n{{goi}} chưa chết thì tui chưa cho dừng đâu……"
+"Chị" = "……Chị thua rồi…… Nhưng mà nhớ nhé,\n{{goi}} chưa chết thì chị chưa chịu dừng đâu……"
+"Em" = "……Em thua rồi…… Nhưng mà em thề,\n{{goi}} chưa chết thì em không cho kết thúc đâu……"
+
+[BAR_F_START000_PHASE000_050]
+ja = "……負けちゃった。でも、夜はこれから……。\n……忘れられないワンナイトにしようね……。"
+en = "I lost. But the night's just getting started.\nLet's make it one hell of a night you'll never forget..."
+vi = "……Tôi thua mất rồi. Mà đêm mới bắt đầu thôi mà……\n……Mình làm một đêm nhớ đời luôn nha……"
+"Tui (kiểu 2)" = "……Thua rồi. Mà đêm còn dài lắm……\n……Làm một đêm nhớ đời luôn nha……"
+"Chị" = "……Chị thua rồi. Nhưng đêm mới bắt đầu thôi……\n……Để chị cho {{goi}} một đêm không bao giờ quên nhé……"
+"Em" = "……Em thua rồi. Nhưng mà đêm mới bắt đầu thôi mà……\n……Mình làm một đêm không quên được nha……"
+
+[BAR_F_START000_PHASE000_060]
+ja = "……お酒で吐いたらどうなるか……？\n……ふふ。また、カンパイがはじまるだけだよ……。"
+en = "What happens when the liquor makes you puke?\nHee hee. Another toast begins, that's all..."
+vi = "……Nôn vì rượu rồi thì sao ư……?\n……Hì hì. Chỉ là một lần cạn ly nữa bắt đầu thôi mà……"
+"Tui (kiểu 2)" = "……Ói ra rồi thì sao hả……?\n……Hì hì. Thì dzô tiếp chứ sao……"
+"Chị" = "……Nôn vì rượu rồi thì sao à……?\n……Hì hì. Thì lại cạn ly tiếp thôi……"
+"Em" = "……Nôn vì rượu rồi thì sao hả……?\n……Hì hì. Thì lại cạn ly tiếp thôi mà……"
+
+[BAR_F_START000_PHASE000_070]
+ja = "……次はぜったい、\nダーリンを満足させてあげるから……。"
+en = "Next time, I promise,\nI'll satisfy you, Darling..."
+vi = "……Lần sau nhất định,\ntôi sẽ làm {{goi}} thỏa mãn cho coi……"
+"Tui (kiểu 2)" = "……Lần sau chắc chắn\ntui cho {{goi}} sướng tới nóc nhà……"
+"Chị" = "……Lần sau nhất định,\nchị sẽ làm {{goi}} thỏa mãn……"
+"Em" = "……Lần sau nhất định\nem sẽ làm {{goi}} thỏa mãn cho coi……"
+
+[BAR_F_START000_PHASE000_080]
+ja = "……ダーリンも、そろそろ吐き出したくない？\n楽になるよ……魂ごと、ぜーんぶ……。"
+en = "Darling, aren't you about ready to let it all out too?\nIt'll be such a relief... everything, soul and all..."
+vi = "……{{Goi}} cũng muốn nôn hết ra rồi đúng không?\nNhẹ nhõm lắm đó…… cả linh hồn, tất tần tật……"
+"Tui (kiểu 2)" = "……{{Goi}} cũng muốn ói ra cho đã chưa?\nNhẹ người liền đó…… ói luôn cả linh hồn, hổng chừa gì hết……"
+"Chị" = "……{{Goi}} cũng muốn nôn hết ra rồi chứ?\nNhẹ người lắm đó…… cả linh hồn, tất tần tật……"
+"Em" = "……{{Goi}} cũng muốn nôn hết ra rồi hông?\nNhẹ lắm đó…… ra luôn cả linh hồn, hết trơn……"
+
+[BAR_F_START000_PHASE000_090]
+ja = "……ふふ。まだまだ序の口。吐いてからが本番……。\n……ダーリンが死ぬまで、飲むんだから……"
+en = "Hee hee. Just the warm-up. It gets good after puking.\nWe're drinking until you die, Darling..."
+vi = "……Hì hì. Mới khởi động thôi. Nôn xong mới là màn chính……\n……Mình uống tới khi {{goi}} chết luôn mới thôi nha……"
+"Tui (kiểu 2)" = "……Hì hì. Mới khai vị thôi. Ói xong mới vô đề……\n……Nhậu tới khi {{goi}} đi đời mới thôi nha……"
+"Chị" = "……Hì hì. Mới khởi động thôi. Nôn xong mới là màn chính……\n……Mình uống đến khi {{goi}} chết mới thôi đó……"
+"Em" = "……Hì hì. Mới khởi động thôi à. Nôn xong mới tới màn chính……\n……Mình uống tới khi {{goi}} chết luôn nha……"
+
+[BAR_F_START000_PHASE000_100]
+ja = "……もっと……もっと……もぉ〜っと。\nダーリンと、死ぬまで一緒にカンパイしたいな……。"
+en = "More... more... mo-o-ore.\nI want to keep toasting with you till death, Darling..."
+vi = "……Thêm nữa…… thêm nữa…… thêm nữa cơ~\nTôi muốn cạn ly với {{goi}} cho đến chết cơ……"
+"Tui (kiểu 2)" = "……Nữa đi…… nữa đi…… nữa điii~\nTui muốn dzô với {{goi}} tới chết luôn á……"
+"Chị" = "……Thêm nữa…… thêm nữa…… thêm nữa cơ~\nChị muốn cạn ly cùng {{goi}} cho đến chết……"
+"Em" = "……Thêm nữa…… thêm nữa…… thêm nữa cơ~\nEm muốn cạn ly với {{goi}} tới chết luôn……"
+
+[BAR_F_START010_PHASE000_000]
+ja = "続き――したくなったら、声をかけてね。"
+en = "When you want more, come talk to me."
+vi = "Khi nào muốn tiếp tục thì gọi tôi nhé."
+"Tui (kiểu 2)" = "Muốn chơi tiếp thì hú tui một tiếng nha."
+"Chị" = "Muốn chơi tiếp thì gọi chị nhé."
+"Em" = "Muốn chơi tiếp thì gọi em nha."
+
+[BAR_F_START010_PHASE000_010]
+ja = "ダーリンの準備ができたら、教えてね。"
+en = "Let me know when you're ready, Darling."
+vi = "Khi nào {{goi}} sẵn sàng thì báo tôi nhé."
+"Tui (kiểu 2)" = "{{Goi}} sẵn sàng rồi thì hú tui nha."
+"Chị" = "Khi nào {{goi}} sẵn sàng thì báo chị nhé."
+"Em" = "{{Goi}} sẵn sàng rồi thì nói em biết nha."
+
+[BAR_F_START010_PHASE000_020]
+ja = "わかるよ〜。ぜんぜん、満足してないよね？\nもっとたくさん一緒に飲もうよ。"
+en = "Oh, I can tell. You're not satisfied at all, are you?\nLet's drink lots more together."
+vi = "Tôi biết mà~ {{Goi}} vẫn chưa đã chút nào, đúng không?\nMình uống với nhau thêm thật nhiều nữa đi mà."
+"Tui (kiểu 2)" = "Tui biết tỏng à~ Chưa đã tí nào hết đúng hông?\nNhậu thêm với tui đi, nhậu cho đã luôn."
+"Chị" = "Chị biết mà~ {{Goi}} vẫn chưa thỏa mãn chút nào, đúng không?\nUống với chị thêm thật nhiều nữa nào."
+"Em" = "Em biết mà~ {{Goi}} vẫn chưa đã chút nào hết, đúng hông?\nMình uống chung thêm thiệt nhiều nữa đi mà."
+
+[BAR_F_START010_PHASE000_030]
+ja = "ダーリン。ダーリン。ダーリン。\n早くあなたが――あなたの魂が、欲しいの。"
+en = "Darling, Darling, Darling.\nHurry, I want you... I want your soul."
+vi = "{{Yeu_tan}} ơi. {{Yeu_tan}} ơi. {{Yeu_tan}} ơi.\nTôi muốn có {{goi}} —— muốn có linh hồn của {{goi}}, mau lên mà."
+"Tui (kiểu 2)" = "{{Yeu}} ơi. {{Yeu}} ơi. {{Yeu}} ơi.\nTui thèm {{goi}} —— thèm linh hồn của {{goi}} muốn xỉu rồi nè."
+"Chị" = "{{Yeu}} ơi. {{Yeu}} ơi. {{Yeu}} ơi.\nChị muốn {{goi}} —— muốn linh hồn của {{goi}}, mau lên nào."
+"Em" = "{{Yeu}} ơi. {{Yeu}} ơi. {{Yeu}} ơi.\nEm muốn {{goi}} —— muốn linh hồn của {{goi}}, nhanh lên mà."
+
+[BAR_F_START010_PHASE000_040]
+ja = "シラフじゃ生きていけないなら、\n飲んで死んじゃえばいいんだよ！！"
+en = "If you can't live sober,\nthen just drink yourself to death!"
+vi = "Tỉnh táo mà không sống nổi á?\nVậy thì uống cho chết luôn đi nè!!"
+"Tui (kiểu 2)" = "Tỉnh queo mà sống hổng nổi\nthì nhậu cho đã rồi đi luôn đi!!"
+"Em" = "Tỉnh táo mà sống hông nổi á,\nthì uống cho chết luôn đi mà!!"
+
+[BAR_F_START010_PHASE000_050]
+ja = "生きなくていい分、地獄のほうが現実よりも優しいよ。\nだから、ダーリンも早く死のうよ。堕ちちゃおうよ。"
+en = "Hell is kinder than reality. You don't even have to live.\nSo hurry up and die too, Darling. Let's fall together."
+vi = "Khỏi cần sống nữa nên Địa Ngục hiền hơn đời thực nhiều lắm đó.\nNên {{goi}} mau chết đi nha, mình sa ngã chung nè, {{yeu_tan}}."
+"Tui (kiểu 2)" = "Khỏi cần sống nên Địa Ngục hiền hơn đời thực nhiều.\nVậy {{goi}} đi chầu sớm đi, sa đoạ chung với tui nè."
+"Chị" = "Khỏi cần phải sống nên Địa Ngục dịu dàng hơn đời thực nhiều đó.\nVậy nên {{goi}} cũng mau chết đi. Cùng sa ngã với chị nào."
+"Em" = "Khỏi cần sống nữa nên Địa Ngục hiền hơn đời thực nhiều á.\nVậy nên {{goi}} cũng chết sớm đi. Mình cùng sa ngã nha."
+
+[BAR_F_START010_PHASE000_060]
+ja = "生きてなくても、存在しているだけではなまるだよ。\nだから、地獄でたくさん乾杯しようよ。"
+en = "You don't have to live. Just existing earns a gold star.\nSo let's toast again and again in Hell."
+vi = "Không sống cũng chẳng sao, chỉ cần còn tồn tại là được điểm mười rồi á.\nNên mình xuống Địa Ngục cụng ly thật nhiều đi nha."
+"Tui (kiểu 2)" = "Hổng sống cũng được, còn tồn tại là được điểm mười rồi á.\nNên xuống Địa Ngục dzô thả ga đi!"
+"Em" = "Không sống cũng hông sao, chỉ cần tồn tại thôi là được điểm mười rồi á.\nNên mình cạn ly thiệt nhiều ở Địa Ngục nha."
+
+[BAR_F_NEXTBATTLE_PHASE000_000]
+ja = "ふふ。それじゃあ、さっきの続きをしよう？"
+en = "Hee hee. So, shall we pick up where we left off?"
+vi = "Hì hì. Vậy mình tiếp tục chuyện lúc nãy nhé?"
+"Tui (kiểu 2)" = "Hì hì. Dzậy mình làm tiếp vụ hồi nãy nha?"
+"Chị" = "Hì hì. Nào, mình tiếp tục chuyện lúc nãy nhé?"
+"Em" = "Hì hì. Vậy mình làm tiếp chuyện hồi nãy nha?"
+
+[BAR_F_NEXTBATTLE_PHASE000_010]
+ja = "地獄のお酒で、死ぬほど気持ちよくなりたいんだよね？"
+en = "Want Hell's liquor to make you feel good enough to die?"
+vi = "{{Goi}} muốn được Rượu Địa Ngục làm cho sướng muốn chết luôn, đúng không?"
+"Tui (kiểu 2)" = "Muốn để Rượu Địa Ngục chiêu cho sướng muốn chết luôn hả?"
+"Em" = "{{Goi}} muốn Rượu Địa Ngục làm cho sướng muốn chết luôn, đúng hông?"
+
+[BAR_F_NEXTBATTLE_PHASE000_020]
+ja = "ダーリン。乾杯の準備はいい？"
+en = "Ready to say cheers, Darling?"
+vi = "Sẵn sàng cạn ly chưa, {{yeu}}?"
+"Tui (kiểu 2)" = "{{Yeu}} của {{xung}} ơi, sẵn sàng dzô chưa?"
+"Em" = "{{Yeu}} của {{xung}} ơi, sẵn sàng cạn ly chưa nè?"
+
+[BAR_F_NEXTBATTLE_PHASE000_030]
+ja = "飲むわよ。"
+en = "Bottoms up."
+vi = "Uống nào."
+"Tui (kiểu 2)" = "Dzô nè."
+
+[BAR_F_NEXTBATTLE_PHASE000_040]
+ja = "飲むぞ！　飲むぞ！　飲むぞー！！"
+en = "Drink! Drink! Driiink!"
+vi = "Uống thôi! Uống thôi! Uống thôiii!!"
+"Tui (kiểu 2)" = "Nhậu thôi! Nhậu thôi! Dzô dzô dzôooo!!"
+
+[BAR_F_NEXTBATTLE_PHASE000_050]
+ja = "生きるべきか死ぬべきか？　飲むべきでしょ？"
+en = "To be, or not to be? Oh, to drink, obviously."
+vi = "Sống hay là chết? Uống chứ còn gì nữa!"
+"Tui (kiểu 2)" = "Sống hay chết, đó là câu hỏi? Hỏi gì kỳ, nhậu đi chứ!"
+
+[BAR_F_NEXTBATTLE_PHASE000_060]
+ja = "ふふ。わたしと、したくなっちゃった？"
+en = "Hee hee. In the mood to do it with me?"
+vi = "Hì hì. {{Goi}} muốn làm chuyện đó với tôi rồi hả?"
+"Tui (kiểu 2)" = "Hì hì. Muốn làm chuyện ấy với tui rồi đúng hôn?"
+"Chị" = "Hì hì. {{Goi}} muốn làm chuyện đó với chị rồi à?"
+"Em" = "Hì hì. {{Goi}} muốn làm chuyện đó với em rồi hả?"
+
+[BAR_F_NEXTBATTLE_PHASE000_070]
+ja = "ダーリン。地獄のお酒で、\n死んじゃうくらいに酔わせてあげる。"
+en = "Darling, I'll get you drunk on Hell's liquor.\nDrunk enough to die."
+vi = "Để Rượu Địa Ngục chuốc {{goi}} say\nđến chết đi sống lại luôn nhé, {{yeu_tan}}."
+"Tui (kiểu 2)" = "{{Yeu}} của {{xung}} ơi, Rượu Địa Ngục sẽ chuốc {{goi}}\nxỉn quắc cần câu tới chết luôn."
+"Em" = "{{Yeu}} của {{xung}} ơi, Rượu Địa Ngục sẽ chuốc {{goi}}\nsay tới chết luôn đó nha."
+
+[BAR_F_NEXTBATTLE_PHASE000_080]
+ja = "早く、しよう。ドキドキとふわふわのなかで、\n幸せに逝かせてあげるから。"
+en = "Hurry, let's do it. Hearts racing, heads floating,\nI'll let you finish happy."
+vi = "Làm thôi nào. Giữa tim đập thình thịch với đầu óc lâng lâng,\ntôi sẽ tiễn {{goi}} đi thật hạnh phúc nha."
+"Tui (kiểu 2)" = "Lẹ lên, làm đi. Tim đập thình thịch, đầu lâng lâng,\ntui cho {{goi}} lên đỉnh rồi đi luôn, hạnh phúc chết liền."
+"Chị" = "Mau làm thôi nào. Giữa lúc tim đập thình thịch, đầu óc lâng lâng,\nchị sẽ cho {{goi}} ra đi thật hạnh phúc."
+"Em" = "Nhanh nhanh làm đi mà. Tim đập thình thịch, đầu lâng lâng,\nem sẽ cho {{goi}} đi thiệt hạnh phúc á."
+
+[BAR_F_NEXTBATTLE_PHASE000_090]
+ja = "お手洗いはすませた？　神様にお祈りは？\n地獄のお酒でゲロゲロしちゃう心の準備はＯＫ？"
+en = "Been to the restroom? Said your prayers?\nAll set to puke your guts out on Hell's liquor?"
+vi = "Đi vệ sinh chưa? Cầu nguyện thần linh chưa?\nTinh thần ói tùm lum vì Rượu Địa Ngục sẵn sàng chưa nè?"
+"Tui (kiểu 2)" = "Đi toilet chưa? Khấn thần khấn thánh chưa?\nTinh thần ói tùm lum vì Rượu Địa Ngục chuẩn bị xong chưa?"
+
+[BAR_F_NEXTBATTLE_PHASE000_100]
+ja = "鍵は、こっちだよ。"
+en = "The key's over here."
+vi = "Chìa khoá ở bên này nè."
+
+[BAR_F_NEXTBATTLE_PHASE000_110]
+ja = "……準備、できた……？"
+en = "Are you ready?"
+vi = "……Sẵn sàng chưa……?"
+
+[BAR_F_NEXTBATTLE_PHASE000_115]
+ja = "出来た"
+en = "I'm ready"
+vi = "Xong rồi"
+nguoi_noi = "Người chơi"
+
+[BAR_F_NEXTBATTLE_PHASE000_120]
+ja = "……わかった。それじゃあ、\nふたりでたくさん背徳的なこと、しようね……。"
+en = "Okay. Let's do\nlots of sinful things together..."
+vi = "……Ừm, hiểu rồi. Vậy thì,\nmình làm thật nhiều chuyện hư hỏng với nhau nha……"
+"Tui (kiểu 2)" = "……Ok. Dzậy thì,\nhai đứa mình làm thiệt nhiều chuyện hư hỏng nha……"
+"Chị" = "……Được rồi. Vậy thì,\nchị với {{goi}} cùng làm thật nhiều chuyện hư hỏng nhé……"
+"Em" = "……Dạ. Vậy thì,\nhai đứa mình làm thiệt nhiều chuyện hư hỏng nha……"
+
+[BAR_F_NEXTBATTLE_PHASE000_125]
+ja = "まだ"
+en = "Not yet"
+vi = "Chưa"
+nguoi_noi = "Người chơi"
+
+[BAR_F_NEXTBATTLE_PHASE000_130]
+ja = "……えー。……焦らすなんて、いじわる……。"
+en = "Aww... Making me wait? You're so mean..."
+vi = "……Hứ. ……Bắt tôi chờ, xấu tính quá đi……"
+"Tui (kiểu 2)" = "……Hừ. ……Làm tui sốt ruột, ác dữ vậy trời……"
+"Chị" = "……Ơ kìa. ……Bắt chị chờ, {{goi}} xấu tính quá……"
+"Em" = "……Hứ. ……Bắt em chờ, ác quá hà……"
+
+[BAR_F_NEXTBATTLE_PHASE000_135]
+ja = "部屋に入る"
+en = "Enter the room"
+vi = "Vào phòng"
+nguoi_noi = "Người chơi"
+
+[BAR_F_NEXTBATTLE_PHASE020_000]
+ja = "……ダーリン。扉の鍵はここにあるよ……。"
+en = "Darling... The key to the door is right here..."
+vi = "……Chìa khoá cửa ở đây nè, {{yeu_tan}}……"
+"Tui (kiểu 2)" = "……{{Yeu}} của {{xung}} ơi, chìa khoá cửa nằm đây nè……"

@@ -1,0 +1,42 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (6 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_050_000]
+ja = "……黄金の鍵も、見つけちゃったんだ……？"
+en = "So you found the Golden Key too..."
+vi = "……Cả Chìa Khoá Vàng cũng tìm ra rồi hả……?"
+
+[EVE_050_010]
+ja = "ダーリンにとって鍵は運命を開けるもの？\nそれとも、閉ざすもの？"
+en = "Darling, is a key something that unlocks your fate?\nOr perhaps something that seals it away?"
+vi = "{{Yeu}} ơi, theo {{goi}} thì chìa khoá là để mở số phận ra?\nHay là để khoá chặt nó lại?"
+"Tui (kiểu 2)" = "{{Yeu}} ơi, theo {{goi}} chìa khoá là để mở số phận ra hả?\nHay để khoá chặt nó lại?"
+
+[EVE_050_013]
+ja = "開けるもの"
+en = "Something that unlocks it"
+vi = "Thứ mở ra"
+nguoi_noi = "Người chơi"
+
+[EVE_050_015]
+ja = "閉じるもの"
+en = "Something that seals it away"
+vi = "Thứ khoá lại"
+nguoi_noi = "Người chơi"
+
+[EVE_050_020]
+ja = "違うよ。\nダーリンの運命は開かれも閉ざされもしない。"
+en = "No.\nYour fate can't be unlocked or sealed away, Darling."
+vi = "Không phải đâu.\nSố của {{goi}} á, chẳng mở ra mà cũng chẳng khoá lại được đâu."
+"Tui (kiểu 2)" = "Sai bét.\nSố phận của {{goi}} đâu có mở hay khoá được gì đâu."
+
+[EVE_050_030]
+ja = "あなたはこの地獄で、\n永遠にわたしと在り続ける運命なんだから。"
+en = "Because you're fated to stay here in Hell,\nwith me, for all eternity."
+vi = "Vì {{goi}} sinh ra là để ở lì trong Địa Ngục này\nvới tôi tới đời đời mà."
+"Tui (kiểu 2)" = "Vì {{goi}} có số phận ở lì trong Địa Ngục này\nvới tui tới đời đời."
+"Chị" = "Vì {{goi}} có số phận ở lại Địa Ngục này\nbên chị mãi mãi."
+"Em" = "Vì {{goi}} có số phận ở lại Địa Ngục này\nbên em mãi mãi đó."

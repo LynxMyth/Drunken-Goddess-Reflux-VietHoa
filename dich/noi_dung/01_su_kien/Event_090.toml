@@ -1,0 +1,64 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (10 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_090_000]
+ja = "あれぇ……？　ダーリンがわたしの部屋に……？"
+en = "Huuuh? You're in my room, Darling?"
+vi = "Ơ kìa……? {{Goi}} ở trong phòng của tôi hả……?"
+"Tui (kiểu 2)" = "Hả……? {{Goi}} ở trong phòng của tui hả……?"
+"Chị" = "Hả……? {{Goi}} ở trong phòng của chị sao……?"
+"Em" = "Hả……? {{Goi}} ở trong phòng của em hả……?"
+
+[EVE_090_010]
+ja = "もしかして……わたし、夢みてる？"
+en = "Wait, could it be... Am I dreaming?"
+vi = "Hay là…… tôi đang nằm mơ?"
+"Tui (kiểu 2)" = "Hay là…… tui đang nằm mơ?"
+"Chị" = "Chẳng lẽ…… chị đang mơ?"
+"Em" = "Chẳng lẽ…… em đang mơ?"
+
+[EVE_090_020]
+ja = "でも、夢だったら……。\nなにしても、いいよね？"
+en = "But if this is a dream,\nI can do whatever I want, right?"
+vi = "Mà nếu là mơ thì……\nlàm gì cũng được, đúng không?"
+
+[EVE_090_030]
+ja = "……。"
+en = "..."
+vi = "……"
+
+[EVE_090_035]
+ja = "ヒヒヒ。\nアナタ、『色欲の罪』を犯したわね……。"
+en = "Hee hee!\nYou've committed the Sin of Lust, dear..."
+vi = "Hí hí hí!\nNgươi đã phạm “Tội Dục Vọng” rồi……"
+nguoi_noi = "Linh hồn"
+
+[EVE_090_033]
+ja = "バーに戻る"
+en = "Go back to the bar"
+vi = "Quay lại quán bar"
+nguoi_noi = "Người chơi"
+
+[EVE_090_036]
+ja = "まだここにいる"
+en = "Stay here a little longer"
+vi = "Ở lại thêm chút nữa"
+nguoi_noi = "Người chơi"
+
+[EVE_090_040]
+ja = "ダーリン、良い夢はみれた？"
+en = "Darling, did you have sweet dreams?"
+vi = "{{Yeu_tan}} ơi, có thấy giấc mơ nào đẹp không nè?"
+
+[EVE_090_050]
+ja = "……でも、あんまり夢に酔って浸っちゃダメだよ？\n目覚められなくなっちゃうかもしれないから……。"
+en = "Just don't get too drunk on dreams and lose yourself in them, okay?\nYou might never be able to wake up..."
+vi = "……Nhưng đừng say mơ quá nha?\nKẻo không tỉnh lại được luôn đó……"
+
+[EVE_090_060]
+ja = "夢に溺れないように、注意してね？"
+en = "Be careful not to drown in your dreams, okay?"
+vi = "Coi chừng chết chìm trong giấc mơ đó nha?"

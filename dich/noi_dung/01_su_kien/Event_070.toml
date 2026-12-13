@@ -1,0 +1,18 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (2 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_070_000]
+ja = "ダーリン。ダーリン。ダーリン。ダーリン。ダーリン！\nあなたはわたしが幸せにする。救ってあげる。だから。"
+en = "Darling. Darling. Darling. Darling. Darling!\nI'll make you happy. I'll save you. So..."
+vi = "{{Yeu_tan}} ơi. {{Yeu_tan}} à. {{Yeu_tan}} ơi. {{Yeu_tan}}. {{Yeu_tan}} ơi!\nĐể tôi làm {{goi}} hạnh phúc. Để tôi cứu {{goi}}. Nên là……"
+"Tui (kiểu 2)" = "{{Yeu}} ơi. {{Yeu}} à. {{Yeu}} ơi. {{Yeu}}. {{Yeu}} ơi!\nĐể tui làm {{goi}} hạnh phúc. Để tui cứu {{goi}}. Cho nên……"
+"Chị" = "{{Yeu}} ơi. {{Yeu}} à. {{Yeu}} ơi. {{Yeu}}. {{Yeu}} ơi!\nĐể chị làm {{goi}} hạnh phúc. Để chị cứu {{goi}}. Cho nên……"
+"Em" = "{{Yeu}} ơi. {{Yeu}} à. {{Yeu}} ơi. {{Yeu}}. {{Yeu}} ơi!\nĐể em làm {{goi}} hạnh phúc. Để em cứu {{goi}}. Cho nên……"
+
+[EVE_070_010]
+ja = "――ふたりっきりの地獄で幸せになろうね。"
+en = "Let's be happy together in a Hell all our own."
+vi = "――Mình hạnh phúc bên nhau nha, trong Địa Ngục chỉ có hai đứa mình thôi."

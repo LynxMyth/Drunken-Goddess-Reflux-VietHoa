@@ -1,0 +1,21 @@
+# Ngữ cảnh: Cảnh sự kiện / cốt truyện (có lựa chọn, các kết thúc END).
+# Người nói chủ yếu: Femme (chủ yếu)
+# Nguồn trong game: DA_LocalizeTextData_Event (2 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[EVE_END09_000]
+ja = "ダーリン。わたしね。"
+en = "Darling, you know, I..."
+vi = "{{Yeu_nghiem}} của {{xung}} à…… thật ra, {{xung}}……"
+"Tui (kiểu 2)" = "{{Yeu}} của {{xung}} ơi, nói thiệt nha, {{xung}}……"
+"Chị" = "{{Yeu}} của {{xung}} à…… nghe {{xung}} nói này……"
+"Em" = "{{Yeu}} của {{xung}} ơi, thật ra là {{xung}}……"
+
+[EVE_END09_010]
+ja = "あなたを救えるのはわたししかいないって、\n信じたかった。"
+en = "I wanted to believe that I was the only one\nwho could save you."
+vi = "Tôi đã muốn tin rằng,\nchỉ có mình tôi mới cứu được {{goi}}."
+"Tui (kiểu 2)" = "Tui đã muốn tin rằng,\nchỉ có mình tui mới cứu được {{goi}}."
+"Chị" = "Chị đã muốn tin rằng,\nchỉ có mình chị mới cứu được {{goi}}."
+"Em" = "Em đã muốn tin rằng,\nchỉ có mình em mới cứu được {{goi}}."

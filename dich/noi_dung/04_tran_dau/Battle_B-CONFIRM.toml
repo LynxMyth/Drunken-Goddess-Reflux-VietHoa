@@ -1,0 +1,79 @@
+# Ngữ cảnh: Thoại trong ván đấu rượu (rót, huỷ, chọn, cạn ly, thắng/thua...). Chia theo loại tình huống.
+# Người nói chủ yếu: Femme
+# Nguồn trong game: DA_LocalizeTextData_Battle (14 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[BATTLE_B-CONFIRM_PHASE000_000]
+ja = "ふふ。"
+en = "Hee hee."
+vi = "Hì hì."
+
+[BATTLE_B-CONFIRM_PHASE000_010]
+ja = "愉しも。"
+en = "Let's have some fun."
+vi = "Vui thôi nào."
+"Tui (kiểu 2)" = "Quẩy thôi!"
+
+[BATTLE_B-CONFIRM_PHASE000_020]
+ja = "いいね！"
+en = "Nice!"
+vi = "Hay đó!"
+
+[BATTLE_B-CONFIRM_PHASE000_030]
+ja = "オッケー！"
+en = "Okay!"
+vi = "Okê!"
+
+[BATTLE_B-CONFIRM_PHASE020_000]
+ja = "よし！"
+en = "All right!"
+vi = "Được!"
+
+[BATTLE_B-CONFIRM_PHASE020_010]
+ja = "いくよ！"
+en = "Here we go!"
+vi = "Tới luôn!"
+
+[BATTLE_B-CONFIRM_PHASE020_020]
+ja = "飲むぞ！"
+en = "Let's drink!"
+vi = "Uống thôi!"
+"Tui (kiểu 2)" = "Dzô thôi!"
+
+[BATTLE_B-CONFIRM_PHASE020_030]
+ja = "いぇい！"
+en = "Yay!"
+vi = "Yeah!"
+
+[BATTLE_B-CONFIRM_PHASE040_000]
+ja = "一緒に溺れよ。"
+en = "Let's drown together."
+vi = "Cùng nhau chìm nghỉm đi."
+
+[BATTLE_B-CONFIRM_PHASE040_010]
+ja = "わかった。"
+en = "Got it."
+vi = "Rõ rồi."
+
+[BATTLE_B-CONFIRM_PHASE040_020]
+ja = "ダーリンの選択だから。"
+en = "It's your choice, Darling."
+vi = "Tại {{goi}} chọn mà, đâu phải {{xung}}."
+"Tui (kiểu 2)" = "Tại {{goi}} chọn mà, đâu phải tui."
+
+[BATTLE_B-CONFIRM_PHASE040_030]
+ja = "決定。"
+en = "Done deal."
+vi = "Chốt."
+
+[BATTLE_B-CONFIRM_PHASE040_040]
+ja = "後悔しない？"
+en = "No regrets?"
+vi = "Không hối hận chứ?"
+"Tui (kiểu 2)" = "Hổng hối hận hen?"
+
+[BATTLE_B-CONFIRM_PHASE040_050]
+ja = "美味しい地獄を。"
+en = "Here's to a tasty Hell."
+vi = "Mời dùng Địa Ngục thật ngon."

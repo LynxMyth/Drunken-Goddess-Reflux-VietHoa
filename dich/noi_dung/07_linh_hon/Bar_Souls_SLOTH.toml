@@ -1,0 +1,95 @@
+# Ngữ cảnh: Lời của các Linh hồn (Souls) mà người chơi uống. _000 là tên, _010/_020 là lời nói.
+# Người nói chủ yếu: Linh hồn
+# Nguồn trong game: DA_LocalizeTextData_Bar_Souls (15 dòng)
+# Cách điền: xem dich/HUONG_DAN_DICH.md. Chỉ sửa 'vi', 'ghi_chu', 'nguoi_noi' và thêm dòng quy tắc preset.
+# 'ja' (bản gốc) và 'en' chỉ để tham khảo, sửa cũng không có tác dụng.
+
+[SOULS_UNIQUE_SLOTH01_000]
+ja = "怠惰の魂Ⅰ"
+en = "Slothful Soul Ⅰ"
+vi = "Linh Hồn Lười Biếng Ⅰ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_SLOTH01_010]
+ja = "わたしのちからを望むならば……。\n『怠惰の罪』を認め、告白をしたまえ……。"
+en = "If you desire my power...\nAdmit the Sin of Sloth and confess..."
+vi = "Nếu ngươi khao khát sức mạnh của ta……\nhãy thừa nhận 『Tội Lười Biếng』 và xưng tội đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_SLOTH01_020]
+ja = "罪を抱える者よ。その罪に免じて、わたしの魂を委ねよう。\n一息に飲み干しなさい……。"
+en = "You who bear sin. In deference to that sin, I shall entrust my soul to you.\nDrink it down in one breath, if you would..."
+vi = "Hỡi kẻ mang tội. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_SLOTH02_000]
+ja = "怠惰の魂Ⅱ"
+en = "Slothful Soul Ⅱ"
+vi = "Linh Hồn Lười Biếng Ⅱ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_SLOTH02_010]
+ja = "わたしのちからを望むならば……。\n『怠惰の罪』に甘え、告白をしたまえ……。"
+en = "If you desire my power...\nIndulge in the Sin of Sloth and confess..."
+vi = "Nếu ngươi khao khát sức mạnh của ta……\nhãy buông thả theo 『Tội Lười Biếng』 và xưng tội đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_SLOTH02_020]
+ja = "罪を重ねる者よ。その罪に免じて、わたしの魂を委ねよう。\n一息に飲み干しなさい……。"
+en = "You who pile sin upon sin. In deference to that sin, I shall entrust my soul to you.\nDrink it down in one breath, if you would..."
+vi = "Hỡi kẻ chồng chất tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_SLOTH03_000]
+ja = "怠惰の魂Ⅲ"
+en = "Slothful Soul Ⅲ"
+vi = "Linh Hồn Lười Biếng Ⅲ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_SLOTH03_010]
+ja = "わたしのちからを望むならば……。\n『怠惰の罪』に耽り、告白をしたまえ……。"
+en = "If you desire my power...\nWallow in the Sin of Sloth and confess..."
+vi = "Nếu ngươi khao khát sức mạnh của ta……\nhãy đắm chìm trong 『Tội Lười Biếng』 và xưng tội đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_SLOTH03_020]
+ja = "罪に耽る者よ。その罪に免じて、わたしの魂を委ねよう。\n一息に飲み干しなさい……。"
+en = "You who wallow in sin. In deference to that sin, I shall entrust my soul to you.\nDrink it down in one breath, if you would..."
+vi = "Hỡi kẻ đắm chìm trong tội. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_SLOTH04_000]
+ja = "怠惰の魂Ⅳ"
+en = "Slothful Soul Ⅳ"
+vi = "Linh Hồn Lười Biếng Ⅳ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_UNIQUE_SLOTH04_010]
+ja = "わたしのちからを望むならば……。\nもはや贖えぬ『怠惰の罪』を告白したまえ……。"
+en = "If you desire my power...\nConfess the Sin of Sloth that can no longer be redeemed..."
+vi = "Nếu ngươi khao khát sức mạnh của ta……\nhãy xưng ra 『Tội Lười Biếng』 đã không thể chuộc lại……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_UNIQUE_SLOTH04_020]
+ja = "罪を信仰する者よ。その罪に免じて、わたしの魂を委ねよ。\n一息に飲み干しなさい……。"
+en = "You who make a faith of sin. In deference to that sin, I shall entrust my soul to you.\nDrink it down in one breath, if you would..."
+vi = "Hỡi kẻ tôn thờ tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi đi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_SLOTH05_000]
+ja = "怠惰の魂Ⅴ"
+en = "Slothful Soul Ⅴ"
+vi = "Linh Hồn Lười Biếng Ⅴ"
+nguoi_noi = "Hệ thống"
+
+[SOULS_COMMON_SLOTH05_010]
+ja = "わたしのちからを望むならば……。\n魂に刻まれた『怠惰の罪』を告白したまえ……。"
+en = "If you desire my power...\nConfess the Sin of Sloth carved into your soul..."
+vi = "Nếu ngươi khao khát sức mạnh của ta……\nhãy xưng ra 『Tội Lười Biếng』 khắc sâu trong linh hồn ngươi……"
+nguoi_noi = "Linh hồn"
+
+[SOULS_COMMON_SLOTH05_020]
+ja = "罪の崇拝者よ。その罪に免じて、わたしの魂を委ねよう。\n一息に飲み干しなさい……。"
+en = "You who worship sin. In deference to that sin, I shall entrust my soul to you.\nDrink it down in one breath, if you would..."
+vi = "Hỡi kẻ sùng bái tội lỗi. Nể tội ấy, ta sẽ trao linh hồn của ta cho ngươi.\nHãy uống cạn một hơi đi……"
+nguoi_noi = "Linh hồn"
